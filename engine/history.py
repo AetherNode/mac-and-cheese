@@ -1,5 +1,5 @@
 # history.py: keeps one row per asset per day in history/scores.csv and writes out/history.json for the page.
-# On first run (or if fewer than 40 days are saved) it rebuilds the past 90 weekdays by scoring each day with only
+# It rebuilds any weekday in the past year (260 weekdays, matching the 1Y price chart) that has no saved row, scoring each day with only
 # the data that was published by then. Never fails the build: problems are printed as warnings.
 import csv, json, os, sys, datetime, shutil, subprocess, tempfile
 from zoneinfo import ZoneInfo
@@ -29,19 +29,22 @@ def hist(sym):
 def psv_line(s,pts):
     v=[p[1] for p in pts]; n=len(v); avg=lambda k:sum(v[-k:])/min(k,n); f=lambda x:f'{x:.5f}' if x<20 else f'{x:.2f}'; yr=v[-252:]
     return '|'.join([s,pts[-1][0],f(v[-1]),f(v[-2]),f(v[-6]),f(v[-21]),f(avg(50)),f(avg(200)),f(max(yr)),f(min(yr))])
-if len(dates)<40 and os.path.isdir(K+'data/hist'):
+WINDOW=260
+want=[];_d=today-datetime.timedelta(days=1)
+while len(want)<WINDOW:
+    if _d.weekday()<5: want.append(_d)
+    _d-=datetime.timedelta(days=1)
+missing=[d for d in want if d.isoformat() not in dates]
+if missing and os.path.isdir(K+'data/hist'):
     try:
         S=[l.split('|')[0] for l in open(K+'data/yahoo_1y.psv').read().strip().split('\n')[1:]]
         H={s:hist(s) for s in S}
-        if min(len(v) for v in H.values())<300: raise RuntimeError('price history too short for 200-day averages back in time')
+        
         fred={f[:-4]:list(csv.reader(open(K+'data/'+f))) for f in os.listdir(K+'data') if f.endswith('.csv')}
         cots={f:json.load(open(K+'data/'+f)) for f in os.listdir(K+'data') if f.startswith('cot_')}
         try: W=json.load(open(K+'data/eia_weekly.json'))
         except Exception: W=None
-        days=[]; d=today-datetime.timedelta(days=1)
-        while len(days)<90:
-            if d.weekday()<5 and d.isoformat() not in dates: days.append(d)
-            d-=datetime.timedelta(days=1)
+        days=missing
         lag={'ICSA':5,'NFCI':5}
         for d in sorted(days):
             base=tempfile.mkdtemp(prefix='mc-asof-')+'/'
@@ -56,7 +59,9 @@ if len(dates)<40 and os.path.isdir(K+'data/hist'):
                     json.dump(jj,open(base+'data/'+k,'w'))
                 lines=['sym|date|last|d1|d5|d20|sma50|sma200|hi|lo']
                 for s in S:
-                    pts=[p for p in H[s] if p[0]<=d.isoformat()]; lines.append(psv_line(s,pts))
+                    pts=[p for p in H[s] if p[0]<=d.isoformat()]
+                    if len(pts)<200: raise RuntimeError(f'not enough price history for {s} before this day')
+                    lines.append(psv_line(s,pts))
                 open(base+'data/yahoo_1y.psv','w').write('\n'.join(lines)+'\n')
                 if W:
                     ww=[x for x in W if x[0]<=(d-datetime.timedelta(days=5)).isoformat()]
@@ -78,11 +83,11 @@ try:
     rows=[r for r in rows if r['date']!=today.isoformat()]+board_rows(B,today.isoformat(),'live')
     write(rows)
 except Exception as e: print('WARNING history: today not saved:',e)
-# ---- page data: last 130 days per asset
+# ---- page data: last 270 days per asset (covers the 1Y chart)
 per={}
 for r in sorted(rows,key=lambda r:r['date']):
     per.setdefault(r['key'],[]).append([r['date'],int(r['mac']),int(r['cheese'])])
-json.dump({k:v[-130:] for k,v in per.items()},open(K+'out/history.json','w'),separators=(',',':'))
+json.dump({k:v[-270:] for k,v in per.items()},open(K+'out/history.json','w'),separators=(',',':'))
 # ---- should this run save the history to the repository? Once a day: first run after 9 PM London on weekdays,
 # or the weekend run; plus any run that rebuilt past days.
 due=(not had_today and (now.hour>=21 or today.weekday()>=5)) or backfilled>0

@@ -93,40 +93,54 @@ function mdate(iso,y){var d=new Date(iso+'T12:00:00Z');return d.getUTCDate()+' '
 function hideSec(box,cls){box.hidden=true;var s=box.previousElementSibling;if(s&&s.classList.contains(cls))s.hidden=true;}
 function charts(sh,k){
 var gp=sh.querySelector('.gp'),sc=sh.querySelector('.shc'),ct=sh.querySelector('.ctc');
-var px=(MD.px||{})[k];if(gp){if(px&&px.length>20)price(gp,px,260);else hideSec(gp,'gps');}
-var hs=(MD.hist||{})[k];if(sc){if(hs&&hs.length>=3)scores(sc,hs);else hideSec(sc,'shs');}
+var px=(MD.px||{})[k],hs=(MD.hist||{})[k];if(!(hs&&hs.length>=2))hs=null;
+if(gp){if(px&&px.length>20){price(gp,px,260,sc,hs);}else{hideSec(gp,'gps');if(sc){if(hs)scoresOnly(sc,hs);else hideSec(sc,'shs');}}}
 var cs=(MD.cot||{})[k];if(ct){if(cs&&cs.series&&cs.series.length>2)cot(ct,cs);else hideSec(ct,'cts');}}
-function price(box,all,n){
+/* price and score history share one date window: each day sits in the same place in both charts */
+function price(box,all,n,sc,hs){
 var R=[['1M',22],['3M',66],['6M',130],['1Y',260]];
-box.innerHTML='<div class="rgb" role="group" aria-label="Chart range">'+R.map(function(r){return'<button data-n="'+r[1]+'"'+(r[1]===n?' class="on"':'')+'>'+r[0]+'</button>'}).join('')+'</div><div class="pl2"><span><i class="ly"></i>50-day</span><span><i class="lc2"></i>200-day</span></div><div class="pcw"></div><div class="pst"></div>';
-box.querySelectorAll('[data-n]').forEach(function(b){b.onclick=function(){price(box,all,+b.dataset.n)}});
+box.innerHTML='<div class="rgb" role="group" aria-label="Chart range for price and scores">'+R.map(function(r){return'<button data-n="'+r[1]+'"'+(r[1]===n?' class="on"':'')+'>'+r[0]+'</button>'}).join('')+'</div><div class="pl2"><span><i class="ly"></i>50-day</span><span><i class="lc2"></i>200-day</span></div><div class="pcw"></div>';
+box.querySelectorAll('[data-n]').forEach(function(b){b.onclick=function(){var t=sh.scrollTop;price(box,all,+b.dataset.n,sc,hs);sh.scrollTop=t;var nb=box.querySelector('[data-n="'+b.dataset.n+'"]');if(nb)nb.focus({preventScroll:true})}});
 var d=all.slice(-n),W=520,H=210,pad=6,vals=[];d.forEach(function(r){[r[1],r[2],r[3]].forEach(function(v){if(v!=null)vals.push(v)})});
 var lo=Math.min.apply(0,vals),hi=Math.max.apply(0,vals),sp=(hi-lo)||1;lo-=sp*.06;hi+=sp*.06;
 var X=function(i){return(i/(d.length-1))*W},Y=function(v){return pad+(hi-v)/(hi-lo)*(H-pad*2)};
 function line(j){var p=[];d.forEach(function(r,i){if(r[j]!=null)p.push(X(i).toFixed(1)+','+Y(r[j]).toFixed(1))});return p.join(' ')}
 var last=d[d.length-1],up=last[1]>=d[0][1],col=up?'#4EE3AE':'#FF6A3D';
-var ticks='';[0,.5,1].forEach(function(f){var i=Math.round(f*(d.length-1));ticks+='<text x="'+Math.min(W-2,Math.max(2,X(i)))+'" y="'+(H+16)+'" text-anchor="'+(f===0?'start':f===1?'end':'middle')+'">'+mdate(d[i][0],n>130)+'</text>'});
+function ticks(h){var t='';[0,.5,1].forEach(function(f){var i=Math.round(f*(d.length-1));t+='<text x="'+Math.min(W-2,Math.max(2,X(i)))+'" y="'+(h+16)+'" text-anchor="'+(f===0?'start':f===1?'end':'middle')+'">'+mdate(d[i][0],n>130)+'</text>'});return t}
+/* scores on the same dates */
+var idx={};d.forEach(function(r,i){idx[r[0]]=i});
+var sp2=[];if(hs)hs.forEach(function(r){if(idx[r[0]]!=null)sp2.push([idx[r[0]],r[1],r[2]])});
+var withScores=!!(sc&&hs);
 var gid='pg'+k2();
-box.querySelector('.pcw').innerHTML='<svg viewBox="0 0 '+W+' '+(H+22)+'" class="pc" role="img" aria-label="Price over '+d.length+' trading days with 50-day and 200-day averages"><defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+col+'" stop-opacity=".22"/><stop offset="1" stop-color="'+col+'" stop-opacity="0"/></linearGradient></defs>'+
+box.querySelector('.pcw').innerHTML='<svg viewBox="0 0 '+W+' '+(H+(withScores?4:22))+'" class="pc" role="img" aria-label="Price over '+d.length+' trading days with 50-day and 200-day averages"><defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+col+'" stop-opacity=".22"/><stop offset="1" stop-color="'+col+'" stop-opacity="0"/></linearGradient></defs>'+
 '<g class="gl"><line x1="0" y1="'+(H*.25)+'" x2="'+W+'" y2="'+(H*.25)+'"/><line x1="0" y1="'+(H*.5)+'" x2="'+W+'" y2="'+(H*.5)+'"/><line x1="0" y1="'+(H*.75)+'" x2="'+W+'" y2="'+(H*.75)+'"/></g>'+
 '<path d="M0,'+H+' L'+line(1).replace(/ /g,' L')+' L'+W+','+H+' Z" fill="url(#'+gid+')"/>'+
 '<polyline points="'+line(3)+'" class="a2"/><polyline points="'+line(2)+'" class="a1"/><polyline points="'+line(1)+'" class="pr" style="stroke:'+col+'"/>'+
-'<circle cx="'+X(d.length-1)+'" cy="'+Y(last[1])+'" r="4" fill="'+col+'" stroke="#000" stroke-width="2"/><g class="tx">'+ticks+'</g>'+
+'<line class="td" x1="'+W+'" x2="'+W+'" y1="0" y2="'+H+'"/><circle cx="'+X(d.length-1)+'" cy="'+Y(last[1])+'" r="4" fill="'+col+'" stroke="#000" stroke-width="2"/>'+(withScores?'':'<g class="tx">'+ticks(H)+'</g>')+
 '<line class="xh" x1="0" x2="0" y1="0" y2="'+H+'" hidden/></svg><div class="tip" hidden></div>';
 var yr=all.slice(-252).map(function(r){return r[1]}),hi52=Math.max.apply(0,yr),lo52=Math.min.apply(0,yr),chg=(last[1]/d[0][1]-1)*100;
-box.querySelector('.pst').innerHTML='<div><span>Change</span><b class="'+(chg>=0?'u':'d')+'">'+(chg>=0?'+':'−')+Math.abs(chg).toFixed(1)+'%</b></div><div><span>52-week high</span><b>'+fmt(hi52)+'</b></div><div><span>52-week low</span><b>'+fmt(lo52)+'</b></div>';
-var svg=box.querySelector('svg'),xh=svg.querySelector('.xh'),tip=box.querySelector('.tip');
-svg.addEventListener('pointermove',function(ev){var r=svg.getBoundingClientRect(),f=(ev.clientX-r.left)/r.width,i=Math.max(0,Math.min(d.length-1,Math.round(f*(d.length-1)))),x=X(i);
-xh.setAttribute('x1',x);xh.setAttribute('x2',x);xh.hidden=false;tip.hidden=false;tip.textContent=mdate(d[i][0],true)+' · '+fmt(d[i][1]);tip.style.left=Math.min(r.width-150,Math.max(0,f*r.width-70))+'px';});
-svg.addEventListener('pointerleave',function(){xh.hidden=true;tip.hidden=true});}
+var stats='<div class="pst"><div><span>Change</span><b class="'+(chg>=0?'u':'d')+'">'+(chg>=0?'+':'−')+Math.abs(chg).toFixed(1)+'%</b></div><div><span>52-week high</span><b>'+fmt(hi52)+'</b></div><div><span>52-week low</span><b>'+fmt(lo52)+'</b></div></div>';
+var HS=150,YS=function(v){return HS/2-v*(HS/2-6)/10},bySc={};sp2.forEach(function(p){bySc[p[0]]=p});
+if(withScores){
+function pl(j){return sp2.map(function(p){return X(p[0]).toFixed(1)+','+YS(p[j]).toFixed(1)}).join(' ')}
+var note=sp2.length<2?'<p class="pp ctn">No saved scores for these dates yet.</p>':(sp2.length&&sp2[0][0]>d.length*.1?'<p class="pp ctn">Scores start '+mdate(d[sp2[0][0]][0],true)+'.</p>':'');
+sc.innerHTML='<div class="pl2"><span><i class="lm"></i>Mac</span><span><i class="lch"></i>Cheese</span><span class="rt2">Shaded: ±4 and beyond</span></div><svg viewBox="0 0 '+W+' '+(HS+22)+'" class="hc" role="img" aria-label="Mac and Cheese scores on the same dates as the price chart"><rect x="0" y="0" width="'+W+'" height="'+YS(4)+'" class="zl"/><rect x="0" y="'+YS(-4)+'" width="'+W+'" height="'+(HS-YS(-4))+'" class="zs"/>'+
+'<line x1="0" x2="'+W+'" y1="'+YS(0)+'" y2="'+YS(0)+'" class="z0"/>'+(sp2.length>1?'<polyline points="'+pl(2)+'" class="hcc"/><polyline points="'+pl(1)+'" class="hcm"/>':'')+
+'<line class="td" x1="'+W+'" x2="'+W+'" y1="0" y2="'+HS+'"/><g class="tx">'+ticks(HS)+'</g><line class="xh" x1="0" x2="0" y1="0" y2="'+HS+'" hidden/></svg>'+note+stats;}
+else box.insertAdjacentHTML('beforeend',stats);
+var svgs=[box.querySelector('svg')];if(withScores)svgs.push(sc.querySelector('svg'));var tip=box.querySelector('.tip');
+function show(ev,s){var r=s.getBoundingClientRect(),f=(ev.clientX-r.left)/r.width,i=Math.max(0,Math.min(d.length-1,Math.round(f*(d.length-1)))),x=X(i);
+svgs.forEach(function(v){var l=v.querySelector('.xh');l.setAttribute('x1',x);l.setAttribute('x2',x);l.hidden=false});
+var p=bySc[i];tip.hidden=false;tip.textContent=mdate(d[i][0],true)+' · '+fmt(d[i][1])+(p?' · Mac '+sn(p[1])+' · Cheese '+sn(p[2]):'');var bw=box.getBoundingClientRect().width,tw=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(bw-tw-18,f*bw-tw/2))+'px';}
+function hide(){svgs.forEach(function(v){v.querySelector('.xh').hidden=true});tip.hidden=true}
+svgs.forEach(function(s){s.addEventListener('pointermove',function(ev){show(ev,s)});s.addEventListener('pointerleave',hide)});}
 var kc=0;function k2(){return ++kc}
-function scores(box,h){
+function scoresOnly(box,h){
 var W=520,H=150,X=function(i){return h.length<2?0:i/(h.length-1)*W},Y=function(v){return H/2-v*(H/2-6)/10};
 function pl(j){return h.map(function(r,i){return X(i).toFixed(1)+','+Y(r[j]).toFixed(1)}).join(' ')}
 var t='<text x="2" y="'+(H+16)+'">'+mdate(h[0][0])+'</text><text x="'+W+'" y="'+(H+16)+'" text-anchor="end">'+mdate(h[h.length-1][0])+'</text>';
-box.innerHTML='<svg viewBox="0 0 '+W+' '+(H+22)+'" class="hc" role="img" aria-label="Mac and Cheese scores, last '+h.length+' days"><rect x="0" y="0" width="'+W+'" height="'+(Y(4))+'" class="zl"/><rect x="0" y="'+Y(-4)+'" width="'+W+'" height="'+(H-Y(-4))+'" class="zs"/>'+
-'<line x1="0" x2="'+W+'" y1="'+Y(0)+'" y2="'+Y(0)+'" class="z0"/><polyline points="'+pl(2)+'" class="hcc"/><polyline points="'+pl(1)+'" class="hcm"/><g class="tx">'+t+'</g></svg>'+
-'<div class="pl2"><span><i class="lm"></i>Mac</span><span><i class="lch"></i>Cheese</span><span class="rt2">Shaded: ±4 and beyond</span></div>';}
+box.innerHTML='<div class="pl2"><span><i class="lm"></i>Mac</span><span><i class="lch"></i>Cheese</span><span class="rt2">Shaded: ±4 and beyond</span></div><svg viewBox="0 0 '+W+' '+(H+22)+'" class="hc" role="img" aria-label="Mac and Cheese scores, last '+h.length+' days"><rect x="0" y="0" width="'+W+'" height="'+(Y(4))+'" class="zl"/><rect x="0" y="'+Y(-4)+'" width="'+W+'" height="'+(H-Y(-4))+'" class="zs"/>'+
+'<line x1="0" x2="'+W+'" y1="'+Y(0)+'" y2="'+Y(0)+'" class="z0"/><polyline points="'+pl(2)+'" class="hcc"/><polyline points="'+pl(1)+'" class="hcm"/><g class="tx">'+t+'</g></svg>';}
 function cot(box,c){
 var s=c.series.slice(-26),m=Math.max.apply(0,s.map(function(r){return Math.abs(r[1])}).concat([1])),W=520,H=110,bw=W/s.length;
 var b=s.map(function(r,i){var h=Math.abs(r[1])/m*(H/2-4),y=r[1]>=0?H/2-h:H/2;return'<rect x="'+(i*bw+1.5).toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+(bw-3).toFixed(1)+'" height="'+Math.max(1,h).toFixed(1)+'" rx="2" class="'+(r[1]>=0?'cl2':'cs2')+'"/>'}).join('');

@@ -354,3 +354,6 @@ i.ly{border-color:var(--yellow)}i.lc2{border-top:2px dashed rgba(244,241,230,.5)
 .ea{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
 }
 @media(min-width:1000px){.cmd{margin-top:22px}}
+.td{stroke:rgba(255,210,63,.35);stroke-dasharray:2 3}
+.hc .xh{stroke:rgba(244,241,230,.4)}
+.shc .pst{margin-top:14px}

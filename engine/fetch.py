@@ -28,8 +28,8 @@ for s in CORE+EXTRA:
         if t.count('\n')<5: raise RuntimeError('too few rows')
         save(D+s+'.csv',t)
     except Exception as e: (fails if s in CORE else notes).append(f'FRED {s}: {e}')
-# CFTC: 26 weeks so the page can chart positioning
-q='$order=report_date_as_yyyy_mm_dd%20DESC&$limit=26'
+# CFTC: 60 weeks, enough to rebuild a year of scores and chart positioning
+q='$order=report_date_as_yyyy_mm_dd%20DESC&$limit=60'
 for kind,ds,codes in [('d','72hh-3qpy',['088691','084691','067651']),('t','gpe5-46if',['13874A','209742','239742','124603','133741','099741','096742','097741','232741'])]:
     for c in codes:
         try:
