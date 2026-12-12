@@ -287,12 +287,37 @@
    "time": "1:15 PM"
   },
   {
+   "date": "2027-06-10",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
    "date": "2027-06-17",
    "name": "Quarterly expiry"
   },
   {
+   "date": "2027-07-22",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-09-09",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
    "date": "2027-09-17",
    "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-10-28",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "ECB decision",
+   "time": "1:15 PM"
   },
   {
    "date": "2027-12-17",

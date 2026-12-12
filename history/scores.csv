@@ -1,0 +1,1548 @@
+date,key,name,mac,cheese,state,price,kind
+2026-08-10,audusd,AUDUSD,8,10,Aligned,0.70553,rebuilt
+2026-08-10,brent,Brent crude,2,10,Aligned,87.72,rebuilt
+2026-08-10,btc,Bitcoin,5,-4,Conflict,63910.6,rebuilt
+2026-08-10,de,DE40 (DAX),2,8,Aligned,26323.9,rebuilt
+2026-08-10,dow,US30 (Dow),8,6,Aligned,53976,rebuilt
+2026-08-10,eu,EU50 (Euro Stoxx 50),2,10,Aligned,6535.62,rebuilt
+2026-08-10,eurusd,EURUSD,8,-2,Conflict,1.15464,rebuilt
+2026-08-10,gbpusd,GBPUSD,2,2,Aligned,1.35113,rebuilt
+2026-08-10,gold,Gold,2,2,Aligned,4419.7,rebuilt
+2026-08-10,jp,JP225 (Nikkei),4,4,Aligned,66970.2,rebuilt
+2026-08-10,ndx,USTEC (Nasdaq 100),8,8,Aligned,29621.8,rebuilt
+2026-08-10,rut,US2000 (Russell 2000),7,6,Aligned,3017.4,rebuilt
+2026-08-10,silver,Silver,5,2,Aligned,65.11,rebuilt
+2026-08-10,sp,US500 (S&P 500),8,10,Aligned,7753.11,rebuilt
+2026-08-10,uk,UK100 (FTSE 100),7,8,Aligned,10862.5,rebuilt
+2026-08-10,usdjpy,USDJPY,-2,2,Conflict,159.16,rebuilt
+2026-08-10,wti,WTI crude,2,10,Aligned,82.13,rebuilt
+2026-08-11,audusd,AUDUSD,7,6,Aligned,0.7064,rebuilt
+2026-08-11,brent,Brent crude,2,10,Aligned,88.91,rebuilt
+2026-08-11,btc,Bitcoin,5,-4,Conflict,63551.9,rebuilt
+2026-08-11,de,DE40 (DAX),2,8,Aligned,26391.4,rebuilt
+2026-08-11,dow,US30 (Dow),8,6,Aligned,53791.8,rebuilt
+2026-08-11,eu,EU50 (Euro Stoxx 50),2,8,Aligned,6551.22,rebuilt
+2026-08-11,eurusd,EURUSD,5,-2,Conflict,1.15437,rebuilt
+2026-08-11,gbpusd,GBPUSD,0,2,Trend only,1.35099,rebuilt
+2026-08-11,gold,Gold,2,2,Aligned,4441.1,rebuilt
+2026-08-11,jp,JP225 (Nikkei),4,4,Aligned,66970.2,rebuilt
+2026-08-11,ndx,USTEC (Nasdaq 100),8,6,Aligned,29525.5,rebuilt
+2026-08-11,rut,US2000 (Russell 2000),7,6,Aligned,3027.12,rebuilt
+2026-08-11,silver,Silver,5,2,Aligned,64.77,rebuilt
+2026-08-11,sp,US500 (S&P 500),8,6,Aligned,7728.2,rebuilt
+2026-08-11,uk,UK100 (FTSE 100),3,6,Aligned,10844.2,rebuilt
+2026-08-11,usdjpy,USDJPY,0,2,Trend only,159.26,rebuilt
+2026-08-11,wti,WTI crude,2,10,Aligned,83.2,rebuilt
+2026-08-12,audusd,AUDUSD,7,6,Aligned,0.70639,rebuilt
+2026-08-12,brent,Brent crude,2,10,Aligned,88.98,rebuilt
+2026-08-12,btc,Bitcoin,5,-4,Conflict,63402.4,rebuilt
+2026-08-12,de,DE40 (DAX),2,8,Aligned,26331.1,rebuilt
+2026-08-12,dow,US30 (Dow),8,6,Aligned,53770.3,rebuilt
+2026-08-12,eu,EU50 (Euro Stoxx 50),2,8,Aligned,6533.99,rebuilt
+2026-08-12,eurusd,EURUSD,5,-2,Conflict,1.153,rebuilt
+2026-08-12,gbpusd,GBPUSD,0,2,Trend only,1.34978,rebuilt
+2026-08-12,gold,Gold,2,2,Aligned,4467.5,rebuilt
+2026-08-12,jp,JP225 (Nikkei),4,8,Aligned,67524.1,rebuilt
+2026-08-12,ndx,USTEC (Nasdaq 100),8,6,Aligned,29742.6,rebuilt
+2026-08-12,rut,US2000 (Russell 2000),7,6,Aligned,3045.48,rebuilt
+2026-08-12,silver,Silver,5,2,Aligned,65.56,rebuilt
+2026-08-12,sp,US500 (S&P 500),8,6,Aligned,7748.5,rebuilt
+2026-08-12,uk,UK100 (FTSE 100),5,8,Aligned,10833.2,rebuilt
+2026-08-12,usdjpy,USDJPY,0,2,Trend only,159.33,rebuilt
+2026-08-12,wti,WTI crude,2,10,Aligned,83.27,rebuilt
+2026-08-13,audusd,AUDUSD,7,6,Aligned,0.70637,rebuilt
+2026-08-13,brent,Brent crude,2,10,Aligned,87.07,rebuilt
+2026-08-13,btc,Bitcoin,5,-4,Conflict,63402.2,rebuilt
+2026-08-13,de,DE40 (DAX),4,8,Aligned,26299.7,rebuilt
+2026-08-13,dow,US30 (Dow),8,6,Aligned,53840,rebuilt
+2026-08-13,eu,EU50 (Euro Stoxx 50),4,8,Aligned,6545.47,rebuilt
+2026-08-13,eurusd,EURUSD,5,-2,Conflict,1.15354,rebuilt
+2026-08-13,gbpusd,GBPUSD,0,2,Trend only,1.34907,rebuilt
+2026-08-13,gold,Gold,2,2,Aligned,4420.4,rebuilt
+2026-08-13,jp,JP225 (Nikkei),4,8,Aligned,68308.6,rebuilt
+2026-08-13,ndx,USTEC (Nasdaq 100),8,10,Aligned,30084.5,rebuilt
+2026-08-13,rut,US2000 (Russell 2000),7,8,Aligned,3052.85,rebuilt
+2026-08-13,silver,Silver,5,2,Aligned,64.87,rebuilt
+2026-08-13,sp,US500 (S&P 500),8,8,Aligned,7798.99,rebuilt
+2026-08-13,uk,UK100 (FTSE 100),5,6,Aligned,10772.7,rebuilt
+2026-08-13,usdjpy,USDJPY,0,0,Neutral,159.43,rebuilt
+2026-08-13,wti,WTI crude,2,8,Aligned,81.25,rebuilt
+2026-08-14,audusd,AUDUSD,8,6,Aligned,0.70637,rebuilt
+2026-08-14,brent,Brent crude,2,8,Aligned,88.52,rebuilt
+2026-08-14,btc,Bitcoin,5,-8,Conflict,62975.6,rebuilt
+2026-08-14,de,DE40 (DAX),4,8,Aligned,26440.3,rebuilt
+2026-08-14,dow,US30 (Dow),8,8,Aligned,53732.4,rebuilt
+2026-08-14,eu,EU50 (Euro Stoxx 50),4,8,Aligned,6539.59,rebuilt
+2026-08-14,eurusd,EURUSD,2,-2,Conflict,1.15354,rebuilt
+2026-08-14,gbpusd,GBPUSD,5,2,Aligned,1.34907,rebuilt
+2026-08-14,gold,Gold,2,0,Macro only,4437.3,rebuilt
+2026-08-14,jp,JP225 (Nikkei),4,8,Aligned,68713.8,rebuilt
+2026-08-14,ndx,USTEC (Nasdaq 100),8,8,Aligned,30046.1,rebuilt
+2026-08-14,rut,US2000 (Russell 2000),7,8,Aligned,3068.42,rebuilt
+2026-08-14,silver,Silver,3,2,Aligned,64.99,rebuilt
+2026-08-14,sp,US500 (S&P 500),8,8,Aligned,7785.76,rebuilt
+2026-08-14,uk,UK100 (FTSE 100),5,6,Aligned,10750.1,rebuilt
+2026-08-14,usdjpy,USDJPY,-2,0,Macro only,159.43,rebuilt
+2026-08-14,wti,WTI crude,2,8,Aligned,82.4,rebuilt
+2026-08-17,audusd,AUDUSD,7,8,Aligned,0.71082,rebuilt
+2026-08-17,brent,Brent crude,2,8,Aligned,90.87,rebuilt
+2026-08-17,btc,Bitcoin,5,0,Macro only,64506.2,rebuilt
+2026-08-17,de,DE40 (DAX),2,8,Aligned,26338.6,rebuilt
+2026-08-17,dow,US30 (Dow),8,8,Aligned,53459.8,rebuilt
+2026-08-17,eu,EU50 (Euro Stoxx 50),2,8,Aligned,6530.45,rebuilt
+2026-08-17,eurusd,EURUSD,0,-2,Trend only,1.15828,rebuilt
+2026-08-17,gbpusd,GBPUSD,2,2,Aligned,1.35503,rebuilt
+2026-08-17,gold,Gold,2,0,Macro only,4473.7,rebuilt
+2026-08-17,jp,JP225 (Nikkei),4,10,Aligned,69220.2,rebuilt
+2026-08-17,ndx,USTEC (Nasdaq 100),8,8,Aligned,29995.4,rebuilt
+2026-08-17,rut,US2000 (Russell 2000),7,8,Aligned,3057.54,rebuilt
+2026-08-17,silver,Silver,3,2,Aligned,66.12,rebuilt
+2026-08-17,sp,US500 (S&P 500),8,8,Aligned,7745.06,rebuilt
+2026-08-17,uk,UK100 (FTSE 100),5,6,Aligned,10720.3,rebuilt
+2026-08-17,usdjpy,USDJPY,0,0,Neutral,159.34,rebuilt
+2026-08-17,wti,WTI crude,2,8,Aligned,84.5,rebuilt
+2026-08-18,audusd,AUDUSD,5,6,Aligned,0.70815,rebuilt
+2026-08-18,brent,Brent crude,2,8,Aligned,91.02,rebuilt
+2026-08-18,btc,Bitcoin,5,0,Macro only,64680.7,rebuilt
+2026-08-18,de,DE40 (DAX),2,8,Aligned,26128.4,rebuilt
+2026-08-18,dow,US30 (Dow),8,6,Aligned,53343.4,rebuilt
+2026-08-18,eu,EU50 (Euro Stoxx 50),2,6,Aligned,6468.17,rebuilt
+2026-08-18,eurusd,EURUSD,0,0,Neutral,1.15794,rebuilt
+2026-08-18,gbpusd,GBPUSD,2,2,Aligned,1.35367,rebuilt
+2026-08-18,gold,Gold,2,0,Macro only,4420.6,rebuilt
+2026-08-18,jp,JP225 (Nikkei),4,8,Aligned,67460.7,rebuilt
+2026-08-18,ndx,USTEC (Nasdaq 100),8,6,Aligned,29491,rebuilt
+2026-08-18,rut,US2000 (Russell 2000),7,6,Aligned,3017.89,rebuilt
+2026-08-18,silver,Silver,3,0,Macro only,63.94,rebuilt
+2026-08-18,sp,US500 (S&P 500),8,6,Aligned,7691.76,rebuilt
+2026-08-18,uk,UK100 (FTSE 100),3,6,Aligned,10728,rebuilt
+2026-08-18,usdjpy,USDJPY,0,0,Neutral,159.55,rebuilt
+2026-08-18,wti,WTI crude,2,8,Aligned,84.94,rebuilt
+2026-08-19,audusd,AUDUSD,5,10,Aligned,0.7125,rebuilt
+2026-08-19,brent,Brent crude,3,8,Aligned,91.62,rebuilt
+2026-08-19,btc,Bitcoin,7,6,Aligned,69266.2,rebuilt
+2026-08-19,de,DE40 (DAX),4,8,Aligned,26091.3,rebuilt
+2026-08-19,dow,US30 (Dow),8,6,Aligned,53463.1,rebuilt
+2026-08-19,eu,EU50 (Euro Stoxx 50),4,6,Aligned,6444.46,rebuilt
+2026-08-19,eurusd,EURUSD,2,6,Aligned,1.16738,rebuilt
+2026-08-19,gbpusd,GBPUSD,5,6,Aligned,1.35999,rebuilt
+2026-08-19,gold,Gold,5,6,Aligned,4545.3,rebuilt
+2026-08-19,jp,JP225 (Nikkei),4,0,Macro only,65326.4,rebuilt
+2026-08-19,ndx,USTEC (Nasdaq 100),8,6,Aligned,29426,rebuilt
+2026-08-19,rut,US2000 (Russell 2000),7,6,Aligned,3032.94,rebuilt
+2026-08-19,silver,Silver,5,0,Macro only,65.73,rebuilt
+2026-08-19,sp,US500 (S&P 500),8,6,Aligned,7707.98,rebuilt
+2026-08-19,uk,UK100 (FTSE 100),3,6,Aligned,10743.4,rebuilt
+2026-08-19,usdjpy,USDJPY,-2,0,Macro only,158.28,rebuilt
+2026-08-19,wti,WTI crude,3,8,Aligned,85.83,rebuilt
+2026-08-20,audusd,AUDUSD,2,10,Aligned,0.71194,rebuilt
+2026-08-20,brent,Brent crude,0,6,Trend only,93.78,rebuilt
+2026-08-20,btc,Bitcoin,3,6,Aligned,73032.8,rebuilt
+2026-08-20,de,DE40 (DAX),0,8,Trend only,25983,rebuilt
+2026-08-20,dow,US30 (Dow),4,4,Aligned,52759.2,rebuilt
+2026-08-20,eu,EU50 (Euro Stoxx 50),0,6,Trend only,6422.06,rebuilt
+2026-08-20,eurusd,EURUSD,0,6,Trend only,1.16878,rebuilt
+2026-08-20,gbpusd,GBPUSD,2,6,Aligned,1.36435,rebuilt
+2026-08-20,gold,Gold,5,6,Aligned,4571.4,rebuilt
+2026-08-20,jp,JP225 (Nikkei),0,0,Neutral,66216.8,rebuilt
+2026-08-20,ndx,USTEC (Nasdaq 100),4,0,Macro only,29213.2,rebuilt
+2026-08-20,rut,US2000 (Russell 2000),3,4,Aligned,2992.43,rebuilt
+2026-08-20,silver,Silver,2,2,Aligned,68.03,rebuilt
+2026-08-20,sp,US500 (S&P 500),4,6,Aligned,7641.16,rebuilt
+2026-08-20,uk,UK100 (FTSE 100),0,6,Trend only,10748.2,rebuilt
+2026-08-20,usdjpy,USDJPY,-5,0,Macro only,158.88,rebuilt
+2026-08-20,wti,WTI crude,0,6,Trend only,87.83,rebuilt
+2026-08-21,audusd,AUDUSD,7,10,Aligned,0.71194,rebuilt
+2026-08-21,brent,Brent crude,3,8,Aligned,94.39,rebuilt
+2026-08-21,btc,Bitcoin,7,6,Aligned,78335.2,rebuilt
+2026-08-21,de,DE40 (DAX),4,8,Aligned,26136.6,rebuilt
+2026-08-21,dow,US30 (Dow),8,6,Aligned,53277,rebuilt
+2026-08-21,eu,EU50 (Euro Stoxx 50),4,6,Aligned,6462.22,rebuilt
+2026-08-21,eurusd,EURUSD,5,6,Aligned,1.16878,rebuilt
+2026-08-21,gbpusd,GBPUSD,5,6,Aligned,1.36435,rebuilt
+2026-08-21,gold,Gold,5,6,Aligned,4680.6,rebuilt
+2026-08-21,jp,JP225 (Nikkei),4,0,Macro only,66016.4,rebuilt
+2026-08-21,ndx,USTEC (Nasdaq 100),8,2,Aligned,29308.9,rebuilt
+2026-08-21,rut,US2000 (Russell 2000),7,4,Aligned,3017.87,rebuilt
+2026-08-21,silver,Silver,5,2,Aligned,69.47,rebuilt
+2026-08-21,sp,US500 (S&P 500),8,8,Aligned,7674.37,rebuilt
+2026-08-21,uk,UK100 (FTSE 100),3,6,Aligned,10816.6,rebuilt
+2026-08-21,usdjpy,USDJPY,2,0,Macro only,158.88,rebuilt
+2026-08-21,wti,WTI crude,3,8,Aligned,87.06,rebuilt
+2026-08-24,audusd,AUDUSD,7,8,Aligned,0.71548,rebuilt
+2026-08-24,brent,Brent crude,3,8,Aligned,92.17,rebuilt
+2026-08-24,btc,Bitcoin,7,6,Aligned,78964.5,rebuilt
+2026-08-24,de,DE40 (DAX),4,6,Aligned,26106.6,rebuilt
+2026-08-24,dow,US30 (Dow),8,6,Aligned,53417.2,rebuilt
+2026-08-24,eu,EU50 (Euro Stoxx 50),4,6,Aligned,6447.98,rebuilt
+2026-08-24,eurusd,EURUSD,5,4,Aligned,1.16683,rebuilt
+2026-08-24,gbpusd,GBPUSD,5,4,Aligned,1.36383,rebuilt
+2026-08-24,gold,Gold,5,6,Aligned,4697.8,rebuilt
+2026-08-24,jp,JP225 (Nikkei),4,0,Macro only,65528.1,rebuilt
+2026-08-24,ndx,USTEC (Nasdaq 100),8,2,Aligned,29023.2,rebuilt
+2026-08-24,rut,US2000 (Russell 2000),7,4,Aligned,2995.08,rebuilt
+2026-08-24,silver,Silver,5,2,Aligned,68.54,rebuilt
+2026-08-24,sp,US500 (S&P 500),8,8,Aligned,7652.86,rebuilt
+2026-08-24,uk,UK100 (FTSE 100),3,6,Aligned,10854.3,rebuilt
+2026-08-24,usdjpy,USDJPY,2,0,Macro only,159.14,rebuilt
+2026-08-24,wti,WTI crude,3,6,Aligned,85.01,rebuilt
+2026-08-25,audusd,AUDUSD,7,10,Aligned,0.71653,rebuilt
+2026-08-25,brent,Brent crude,3,6,Aligned,88.58,rebuilt
+2026-08-25,btc,Bitcoin,7,6,Aligned,78565,rebuilt
+2026-08-25,de,DE40 (DAX),4,8,Aligned,26266.1,rebuilt
+2026-08-25,dow,US30 (Dow),8,6,Aligned,53577.4,rebuilt
+2026-08-25,eu,EU50 (Euro Stoxx 50),4,6,Aligned,6455.63,rebuilt
+2026-08-25,eurusd,EURUSD,5,6,Aligned,1.16747,rebuilt
+2026-08-25,gbpusd,GBPUSD,5,6,Aligned,1.3647,rebuilt
+2026-08-25,gold,Gold,2,6,Aligned,4694.5,rebuilt
+2026-08-25,jp,JP225 (Nikkei),4,0,Macro only,65856.4,rebuilt
+2026-08-25,ndx,USTEC (Nasdaq 100),8,4,Aligned,29209.2,rebuilt
+2026-08-25,rut,US2000 (Russell 2000),7,6,Aligned,3010.02,rebuilt
+2026-08-25,silver,Silver,5,2,Aligned,68.64,rebuilt
+2026-08-25,sp,US500 (S&P 500),8,8,Aligned,7677.28,rebuilt
+2026-08-25,uk,UK100 (FTSE 100),3,6,Aligned,10886.2,rebuilt
+2026-08-25,usdjpy,USDJPY,2,0,Macro only,159.22,rebuilt
+2026-08-25,wti,WTI crude,3,6,Aligned,82.36,rebuilt
+2026-08-26,audusd,AUDUSD,7,10,Aligned,0.71815,rebuilt
+2026-08-26,brent,Brent crude,5,2,Aligned,87.84,rebuilt
+2026-08-26,btc,Bitcoin,7,4,Aligned,79027.4,rebuilt
+2026-08-26,de,DE40 (DAX),4,8,Aligned,26286,rebuilt
+2026-08-26,dow,US30 (Dow),8,8,Aligned,53463.9,rebuilt
+2026-08-26,eu,EU50 (Euro Stoxx 50),4,8,Aligned,6470.74,rebuilt
+2026-08-26,eurusd,EURUSD,5,4,Aligned,1.16549,rebuilt
+2026-08-26,gbpusd,GBPUSD,5,4,Aligned,1.35969,rebuilt
+2026-08-26,gold,Gold,2,6,Aligned,4653.3,rebuilt
+2026-08-26,jp,JP225 (Nikkei),4,4,Aligned,66262.2,rebuilt
+2026-08-26,ndx,USTEC (Nasdaq 100),8,4,Aligned,29224.5,rebuilt
+2026-08-26,rut,US2000 (Russell 2000),7,8,Aligned,3005.9,rebuilt
+2026-08-26,silver,Silver,5,2,Aligned,67.99,rebuilt
+2026-08-26,sp,US500 (S&P 500),8,8,Aligned,7675.7,rebuilt
+2026-08-26,uk,UK100 (FTSE 100),3,6,Aligned,10878.1,rebuilt
+2026-08-26,usdjpy,USDJPY,2,0,Macro only,159.26,rebuilt
+2026-08-26,wti,WTI crude,5,4,Aligned,82.23,rebuilt
+2026-08-27,audusd,AUDUSD,5,10,Aligned,0.71951,rebuilt
+2026-08-27,brent,Brent crude,5,4,Aligned,89.7,rebuilt
+2026-08-27,btc,Bitcoin,7,6,Aligned,80257.5,rebuilt
+2026-08-27,de,DE40 (DAX),4,6,Aligned,26367.2,rebuilt
+2026-08-27,dow,US30 (Dow),8,8,Aligned,53569.4,rebuilt
+2026-08-27,eu,EU50 (Euro Stoxx 50),4,6,Aligned,6424.73,rebuilt
+2026-08-27,eurusd,EURUSD,5,2,Aligned,1.16564,rebuilt
+2026-08-27,gbpusd,GBPUSD,5,2,Aligned,1.35971,rebuilt
+2026-08-27,gold,Gold,2,6,Aligned,4664,rebuilt
+2026-08-27,jp,JP225 (Nikkei),4,4,Aligned,66132,rebuilt
+2026-08-27,ndx,USTEC (Nasdaq 100),8,8,Aligned,29641.6,rebuilt
+2026-08-27,rut,US2000 (Russell 2000),7,6,Aligned,3014.34,rebuilt
+2026-08-27,silver,Silver,5,2,Aligned,69.43,rebuilt
+2026-08-27,sp,US500 (S&P 500),8,8,Aligned,7730.99,rebuilt
+2026-08-27,uk,UK100 (FTSE 100),3,6,Aligned,10792.5,rebuilt
+2026-08-27,usdjpy,USDJPY,2,2,Aligned,159.32,rebuilt
+2026-08-27,wti,WTI crude,5,4,Aligned,83.53,rebuilt
+2026-08-28,audusd,AUDUSD,3,10,Aligned,0.71951,rebuilt
+2026-08-28,brent,Brent crude,3,4,Aligned,89.31,rebuilt
+2026-08-28,btc,Bitcoin,5,4,Aligned,77830.3,rebuilt
+2026-08-28,de,DE40 (DAX),2,10,Aligned,26570,rebuilt
+2026-08-28,dow,US30 (Dow),8,6,Aligned,53560,rebuilt
+2026-08-28,eu,EU50 (Euro Stoxx 50),2,6,Aligned,6485.67,rebuilt
+2026-08-28,eurusd,EURUSD,5,2,Aligned,1.16564,rebuilt
+2026-08-28,gbpusd,GBPUSD,5,2,Aligned,1.35971,rebuilt
+2026-08-28,gold,Gold,0,-2,Trend only,4529.9,rebuilt
+2026-08-28,jp,JP225 (Nikkei),6,4,Aligned,66405.6,rebuilt
+2026-08-28,ndx,USTEC (Nasdaq 100),8,8,Aligned,29433.4,rebuilt
+2026-08-28,rut,US2000 (Russell 2000),7,0,Macro only,2972.37,rebuilt
+2026-08-28,silver,Silver,7,-2,Conflict,67,rebuilt
+2026-08-28,sp,US500 (S&P 500),8,6,Aligned,7711.76,rebuilt
+2026-08-28,uk,UK100 (FTSE 100),3,6,Aligned,10824.3,rebuilt
+2026-08-28,usdjpy,USDJPY,5,2,Aligned,159.32,rebuilt
+2026-08-28,wti,WTI crude,3,4,Aligned,83.4,rebuilt
+2026-08-31,audusd,AUDUSD,2,8,Aligned,0.7173,rebuilt
+2026-08-31,brent,Brent crude,3,6,Aligned,90.49,rebuilt
+2026-08-31,btc,Bitcoin,5,4,Aligned,78548.6,rebuilt
+2026-08-31,de,DE40 (DAX),4,6,Aligned,26258.1,rebuilt
+2026-08-31,dow,US30 (Dow),8,6,Aligned,53185.9,rebuilt
+2026-08-31,eu,EU50 (Euro Stoxx 50),4,6,Aligned,6420.16,rebuilt
+2026-08-31,eurusd,EURUSD,2,-2,Conflict,1.16176,rebuilt
+2026-08-31,gbpusd,GBPUSD,2,2,Aligned,1.35501,rebuilt
+2026-08-31,gold,Gold,0,-2,Trend only,4481.5,rebuilt
+2026-08-31,jp,JP225 (Nikkei),6,4,Aligned,66311.9,rebuilt
+2026-08-31,ndx,USTEC (Nasdaq 100),8,6,Aligned,29457,rebuilt
+2026-08-31,rut,US2000 (Russell 2000),7,2,Aligned,2956.45,rebuilt
+2026-08-31,silver,Silver,5,-2,Conflict,66.22,rebuilt
+2026-08-31,sp,US500 (S&P 500),8,6,Aligned,7686.14,rebuilt
+2026-08-31,uk,UK100 (FTSE 100),7,6,Aligned,10824.3,rebuilt
+2026-08-31,usdjpy,USDJPY,8,2,Aligned,159.75,rebuilt
+2026-08-31,wti,WTI crude,3,8,Aligned,85.76,rebuilt
+2026-09-01,audusd,AUDUSD,-2,6,Conflict,0.71471,rebuilt
+2026-09-01,brent,Brent crude,0,10,Trend only,94.65,rebuilt
+2026-09-01,btc,Bitcoin,2,2,Aligned,77403.6,rebuilt
+2026-09-01,de,DE40 (DAX),0,6,Trend only,25970.1,rebuilt
+2026-09-01,dow,US30 (Dow),4,0,Macro only,52766.9,rebuilt
+2026-09-01,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6368.98,rebuilt
+2026-09-01,eurusd,EURUSD,0,-2,Trend only,1.15955,rebuilt
+2026-09-01,gbpusd,GBPUSD,0,0,Neutral,1.35153,rebuilt
+2026-09-01,gold,Gold,0,-2,Trend only,4396.4,rebuilt
+2026-09-01,jp,JP225 (Nikkei),4,4,Aligned,66215.3,rebuilt
+2026-09-01,ndx,USTEC (Nasdaq 100),4,2,Aligned,29077.2,rebuilt
+2026-09-01,rut,US2000 (Russell 2000),3,-2,Conflict,2920.13,rebuilt
+2026-09-01,silver,Silver,2,-2,Conflict,64.62,rebuilt
+2026-09-01,sp,US500 (S&P 500),4,6,Aligned,7631.47,rebuilt
+2026-09-01,uk,UK100 (FTSE 100),3,6,Aligned,10789.3,rebuilt
+2026-09-01,usdjpy,USDJPY,5,4,Aligned,160.2,rebuilt
+2026-09-01,wti,WTI crude,0,10,Trend only,90.22,rebuilt
+2026-09-02,audusd,AUDUSD,0,8,Trend only,0.71636,rebuilt
+2026-09-02,brent,Brent crude,5,10,Aligned,95.63,rebuilt
+2026-09-02,btc,Bitcoin,3,4,Aligned,77300.5,rebuilt
+2026-09-02,de,DE40 (DAX),4,4,Aligned,25839.3,rebuilt
+2026-09-02,dow,US30 (Dow),8,6,Aligned,53061.9,rebuilt
+2026-09-02,eu,EU50 (Euro Stoxx 50),4,0,Macro only,6362.15,rebuilt
+2026-09-02,eurusd,EURUSD,2,-2,Conflict,1.15853,rebuilt
+2026-09-02,gbpusd,GBPUSD,2,4,Aligned,1.34836,rebuilt
+2026-09-02,gold,Gold,-2,-4,Aligned,4414.6,rebuilt
+2026-09-02,jp,JP225 (Nikkei),8,0,Macro only,64325.6,rebuilt
+2026-09-02,ndx,USTEC (Nasdaq 100),8,2,Aligned,29143.3,rebuilt
+2026-09-02,rut,US2000 (Russell 2000),5,0,Macro only,2953.17,rebuilt
+2026-09-02,silver,Silver,3,-2,Conflict,64.72,rebuilt
+2026-09-02,sp,US500 (S&P 500),8,6,Aligned,7666.6,rebuilt
+2026-09-02,uk,UK100 (FTSE 100),5,6,Aligned,10756.5,rebuilt
+2026-09-02,usdjpy,USDJPY,8,2,Aligned,158.92,rebuilt
+2026-09-02,wti,WTI crude,5,10,Aligned,91.01,rebuilt
+2026-09-03,audusd,AUDUSD,2,8,Aligned,0.72013,rebuilt
+2026-09-03,brent,Brent crude,7,10,Aligned,95.52,rebuilt
+2026-09-03,btc,Bitcoin,5,6,Aligned,81271.7,rebuilt
+2026-09-03,de,DE40 (DAX),6,6,Aligned,26003.3,rebuilt
+2026-09-03,dow,US30 (Dow),8,6,Aligned,53686.1,rebuilt
+2026-09-03,eu,EU50 (Euro Stoxx 50),6,6,Aligned,6382.59,rebuilt
+2026-09-03,eurusd,EURUSD,5,-2,Conflict,1.16283,rebuilt
+2026-09-03,gbpusd,GBPUSD,5,6,Aligned,1.35318,rebuilt
+2026-09-03,gold,Gold,0,2,Trend only,4539.9,rebuilt
+2026-09-03,jp,JP225 (Nikkei),6,-2,Conflict,64214.5,rebuilt
+2026-09-03,ndx,USTEC (Nasdaq 100),8,6,Aligned,29482.3,rebuilt
+2026-09-03,rut,US2000 (Russell 2000),5,0,Macro only,2968.27,rebuilt
+2026-09-03,silver,Silver,5,-2,Conflict,66.97,rebuilt
+2026-09-03,sp,US500 (S&P 500),8,6,Aligned,7747.71,rebuilt
+2026-09-03,uk,UK100 (FTSE 100),7,6,Aligned,10831.5,rebuilt
+2026-09-03,usdjpy,USDJPY,5,-6,Conflict,155.66,rebuilt
+2026-09-03,wti,WTI crude,7,10,Aligned,91.3,rebuilt
+2026-09-04,audusd,AUDUSD,0,8,Trend only,0.72013,rebuilt
+2026-09-04,brent,Brent crude,7,10,Aligned,96.28,rebuilt
+2026-09-04,btc,Bitcoin,7,6,Aligned,79672,rebuilt
+2026-09-04,de,DE40 (DAX),6,4,Aligned,26046.4,rebuilt
+2026-09-04,dow,US30 (Dow),8,6,Aligned,53414.2,rebuilt
+2026-09-04,eu,EU50 (Euro Stoxx 50),6,6,Aligned,6392.93,rebuilt
+2026-09-04,eurusd,EURUSD,2,-2,Conflict,1.16283,rebuilt
+2026-09-04,gbpusd,GBPUSD,0,6,Trend only,1.35318,rebuilt
+2026-09-04,gold,Gold,0,-2,Trend only,4476.6,rebuilt
+2026-09-04,jp,JP225 (Nikkei),4,0,Macro only,65020.9,rebuilt
+2026-09-04,ndx,USTEC (Nasdaq 100),8,6,Aligned,29544.2,rebuilt
+2026-09-04,rut,US2000 (Russell 2000),7,2,Aligned,2975.65,rebuilt
+2026-09-04,silver,Silver,3,0,Macro only,66.05,rebuilt
+2026-09-04,sp,US500 (S&P 500),8,6,Aligned,7718.6,rebuilt
+2026-09-04,uk,UK100 (FTSE 100),5,6,Aligned,10831.1,rebuilt
+2026-09-04,usdjpy,USDJPY,5,-6,Conflict,155.66,rebuilt
+2026-09-04,wti,WTI crude,7,10,Aligned,91.48,rebuilt
+2026-09-07,audusd,AUDUSD,2,8,Aligned,0.72209,rebuilt
+2026-09-07,brent,Brent crude,7,10,Aligned,96.28,rebuilt
+2026-09-07,btc,Bitcoin,7,6,Aligned,79115.9,rebuilt
+2026-09-07,de,DE40 (DAX),6,6,Aligned,26006.5,rebuilt
+2026-09-07,dow,US30 (Dow),8,6,Aligned,53414.2,rebuilt
+2026-09-07,eu,EU50 (Euro Stoxx 50),6,6,Aligned,6403.99,rebuilt
+2026-09-07,eurusd,EURUSD,5,-2,Conflict,1.16276,rebuilt
+2026-09-07,gbpusd,GBPUSD,2,6,Aligned,1.35468,rebuilt
+2026-09-07,gold,Gold,0,-2,Trend only,4476.6,rebuilt
+2026-09-07,jp,JP225 (Nikkei),6,2,Aligned,66399.8,rebuilt
+2026-09-07,ndx,USTEC (Nasdaq 100),8,6,Aligned,29544.2,rebuilt
+2026-09-07,rut,US2000 (Russell 2000),7,2,Aligned,2975.65,rebuilt
+2026-09-07,silver,Silver,3,0,Macro only,66.05,rebuilt
+2026-09-07,sp,US500 (S&P 500),8,6,Aligned,7718.6,rebuilt
+2026-09-07,uk,UK100 (FTSE 100),5,6,Aligned,10822.1,rebuilt
+2026-09-07,usdjpy,USDJPY,2,-6,Conflict,153.85,rebuilt
+2026-09-07,wti,WTI crude,7,10,Aligned,91.48,rebuilt
+2026-09-08,audusd,AUDUSD,2,10,Aligned,0.72204,rebuilt
+2026-09-08,brent,Brent crude,7,10,Aligned,97.92,rebuilt
+2026-09-08,btc,Bitcoin,7,6,Aligned,78438.6,rebuilt
+2026-09-08,de,DE40 (DAX),6,6,Aligned,26007.6,rebuilt
+2026-09-08,dow,US30 (Dow),8,2,Aligned,52786.1,rebuilt
+2026-09-08,eu,EU50 (Euro Stoxx 50),6,6,Aligned,6413.17,rebuilt
+2026-09-08,eurusd,EURUSD,5,-2,Conflict,1.16274,rebuilt
+2026-09-08,gbpusd,GBPUSD,2,6,Aligned,1.35446,rebuilt
+2026-09-08,gold,Gold,0,-2,Trend only,4439,rebuilt
+2026-09-08,jp,JP225 (Nikkei),6,2,Aligned,65269.3,rebuilt
+2026-09-08,ndx,USTEC (Nasdaq 100),8,6,Aligned,29507.7,rebuilt
+2026-09-08,rut,US2000 (Russell 2000),7,2,Aligned,2960.2,rebuilt
+2026-09-08,silver,Silver,3,-2,Conflict,66.3,rebuilt
+2026-09-08,sp,US500 (S&P 500),8,6,Aligned,7673.52,rebuilt
+2026-09-08,uk,UK100 (FTSE 100),5,6,Aligned,10811.7,rebuilt
+2026-09-08,usdjpy,USDJPY,2,-6,Conflict,153.48,rebuilt
+2026-09-08,wti,WTI crude,7,10,Aligned,93.03,rebuilt
+2026-09-09,audusd,AUDUSD,-2,10,Conflict,0.72209,rebuilt
+2026-09-09,brent,Brent crude,2,10,Aligned,101.21,rebuilt
+2026-09-09,btc,Bitcoin,3,6,Aligned,78259.5,rebuilt
+2026-09-09,de,DE40 (DAX),2,2,Aligned,25576.5,rebuilt
+2026-09-09,dow,US30 (Dow),4,2,Aligned,52380.7,rebuilt
+2026-09-09,eu,EU50 (Euro Stoxx 50),2,0,Macro only,6311.56,rebuilt
+2026-09-09,eurusd,EURUSD,2,2,Aligned,1.16339,rebuilt
+2026-09-09,gbpusd,GBPUSD,0,6,Trend only,1.3552,rebuilt
+2026-09-09,gold,Gold,2,-2,Conflict,4460.7,rebuilt
+2026-09-09,jp,JP225 (Nikkei),0,0,Neutral,65142.8,rebuilt
+2026-09-09,ndx,USTEC (Nasdaq 100),4,6,Aligned,29421.5,rebuilt
+2026-09-09,rut,US2000 (Russell 2000),3,0,Macro only,2921.24,rebuilt
+2026-09-09,silver,Silver,0,2,Trend only,67.94,rebuilt
+2026-09-09,sp,US500 (S&P 500),4,6,Aligned,7636.36,rebuilt
+2026-09-09,uk,UK100 (FTSE 100),2,2,Aligned,10670.1,rebuilt
+2026-09-09,usdjpy,USDJPY,0,-6,Trend only,153.57,rebuilt
+2026-09-09,wti,WTI crude,2,10,Aligned,96.05,rebuilt
+2026-09-10,audusd,AUDUSD,-2,6,Conflict,0.7156,rebuilt
+2026-09-10,brent,Brent crude,2,10,Aligned,107.63,rebuilt
+2026-09-10,btc,Bitcoin,3,4,Aligned,76568.1,rebuilt
+2026-09-10,de,DE40 (DAX),2,-2,Conflict,25361.2,rebuilt
+2026-09-10,dow,US30 (Dow),4,-2,Conflict,52064.1,rebuilt
+2026-09-10,eu,EU50 (Euro Stoxx 50),2,-2,Conflict,6268.97,rebuilt
+2026-09-10,eurusd,EURUSD,2,-2,Conflict,1.161,rebuilt
+2026-09-10,gbpusd,GBPUSD,0,6,Trend only,1.35093,rebuilt
+2026-09-10,gold,Gold,0,-2,Trend only,4407.3,rebuilt
+2026-09-10,jp,JP225 (Nikkei),0,2,Trend only,65270.9,rebuilt
+2026-09-10,ndx,USTEC (Nasdaq 100),4,2,Aligned,29103.5,rebuilt
+2026-09-10,rut,US2000 (Russell 2000),3,-2,Conflict,2890.95,rebuilt
+2026-09-10,silver,Silver,0,-2,Trend only,64.28,rebuilt
+2026-09-10,sp,US500 (S&P 500),4,2,Aligned,7591.7,rebuilt
+2026-09-10,uk,UK100 (FTSE 100),2,0,Macro only,10608.9,rebuilt
+2026-09-10,usdjpy,USDJPY,0,-6,Trend only,154.48,rebuilt
+2026-09-10,wti,WTI crude,2,10,Aligned,102.48,rebuilt
+2026-09-11,audusd,AUDUSD,2,6,Aligned,0.7156,rebuilt
+2026-09-11,brent,Brent crude,3,10,Aligned,104.61,rebuilt
+2026-09-11,btc,Bitcoin,5,4,Aligned,77173.8,rebuilt
+2026-09-11,de,DE40 (DAX),4,-2,Conflict,25568.6,rebuilt
+2026-09-11,dow,US30 (Dow),8,0,Macro only,52573.3,rebuilt
+2026-09-11,eu,EU50 (Euro Stoxx 50),4,0,Macro only,6325.13,rebuilt
+2026-09-11,eurusd,EURUSD,0,-2,Trend only,1.161,rebuilt
+2026-09-11,gbpusd,GBPUSD,-2,6,Conflict,1.35093,rebuilt
+2026-09-11,gold,Gold,2,-4,Conflict,4408.9,rebuilt
+2026-09-11,jp,JP225 (Nikkei),4,-2,Conflict,64011.3,rebuilt
+2026-09-11,ndx,USTEC (Nasdaq 100),8,6,Aligned,29368.4,rebuilt
+2026-09-11,rut,US2000 (Russell 2000),5,-2,Conflict,2903.94,rebuilt
+2026-09-11,silver,Silver,5,-4,Conflict,64.55,rebuilt
+2026-09-11,sp,US500 (S&P 500),8,6,Aligned,7656.98,rebuilt
+2026-09-11,uk,UK100 (FTSE 100),5,0,Macro only,10650.4,rebuilt
+2026-09-11,usdjpy,USDJPY,2,-6,Conflict,154.48,rebuilt
+2026-09-11,wti,WTI crude,3,10,Aligned,100.05,rebuilt
+2026-09-14,audusd,AUDUSD,-3,4,Conflict,0.71378,rebuilt
+2026-09-14,brent,Brent crude,0,10,Trend only,105.68,rebuilt
+2026-09-14,btc,Bitcoin,0,6,Trend only,78163.4,rebuilt
+2026-09-14,de,DE40 (DAX),0,-2,Trend only,25440.8,rebuilt
+2026-09-14,dow,US30 (Dow),4,0,Macro only,52421.2,rebuilt
+2026-09-14,eu,EU50 (Euro Stoxx 50),0,-2,Trend only,6260.38,rebuilt
+2026-09-14,eurusd,EURUSD,-2,-2,Aligned,1.15485,rebuilt
+2026-09-14,gbpusd,GBPUSD,-5,6,Conflict,1.35009,rebuilt
+2026-09-14,gold,Gold,-2,-4,Aligned,4351.9,rebuilt
+2026-09-14,jp,JP225 (Nikkei),0,-2,Trend only,63493,rebuilt
+2026-09-14,ndx,USTEC (Nasdaq 100),4,0,Macro only,29127.2,rebuilt
+2026-09-14,rut,US2000 (Russell 2000),2,-2,Conflict,2892.24,rebuilt
+2026-09-14,silver,Silver,0,-4,Trend only,63.51,rebuilt
+2026-09-14,sp,US500 (S&P 500),4,6,Aligned,7619.98,rebuilt
+2026-09-14,uk,UK100 (FTSE 100),2,2,Aligned,10697.6,rebuilt
+2026-09-14,usdjpy,USDJPY,0,-4,Trend only,154.38,rebuilt
+2026-09-14,wti,WTI crude,0,10,Trend only,101.39,rebuilt
+2026-09-15,audusd,AUDUSD,-3,4,Conflict,0.71255,rebuilt
+2026-09-15,brent,Brent crude,0,10,Trend only,108.75,rebuilt
+2026-09-15,btc,Bitcoin,0,4,Trend only,75612.5,rebuilt
+2026-09-15,de,DE40 (DAX),0,0,Neutral,25402.3,rebuilt
+2026-09-15,dow,US30 (Dow),4,2,Aligned,52093.1,rebuilt
+2026-09-15,eu,EU50 (Euro Stoxx 50),0,-2,Trend only,6236.5,rebuilt
+2026-09-15,eurusd,EURUSD,-2,-4,Aligned,1.15376,rebuilt
+2026-09-15,gbpusd,GBPUSD,-5,2,Conflict,1.34735,rebuilt
+2026-09-15,gold,Gold,-2,-6,Aligned,4332.8,rebuilt
+2026-09-15,jp,JP225 (Nikkei),0,-2,Trend only,63484.1,rebuilt
+2026-09-15,ndx,USTEC (Nasdaq 100),4,-2,Conflict,28937.8,rebuilt
+2026-09-15,rut,US2000 (Russell 2000),2,-2,Conflict,2870.29,rebuilt
+2026-09-15,silver,Silver,0,-6,Trend only,63.24,rebuilt
+2026-09-15,sp,US500 (S&P 500),4,2,Aligned,7585.73,rebuilt
+2026-09-15,uk,UK100 (FTSE 100),2,2,Aligned,10658.1,rebuilt
+2026-09-15,usdjpy,USDJPY,0,-2,Trend only,155.27,rebuilt
+2026-09-15,wti,WTI crude,0,10,Trend only,105.83,rebuilt
+2026-09-16,audusd,AUDUSD,-2,4,Conflict,0.70881,rebuilt
+2026-09-16,brent,Brent crude,0,10,Trend only,105.83,rebuilt
+2026-09-16,btc,Bitcoin,0,4,Trend only,76150.3,rebuilt
+2026-09-16,de,DE40 (DAX),0,2,Trend only,25537.8,rebuilt
+2026-09-16,dow,US30 (Dow),4,-2,Conflict,51461.9,rebuilt
+2026-09-16,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6266.5,rebuilt
+2026-09-16,eurusd,EURUSD,-2,-10,Aligned,1.14699,rebuilt
+2026-09-16,gbpusd,GBPUSD,-5,-6,Aligned,1.33829,rebuilt
+2026-09-16,gold,Gold,-2,-4,Aligned,4387.5,rebuilt
+2026-09-16,jp,JP225 (Nikkei),0,0,Neutral,63923,rebuilt
+2026-09-16,ndx,USTEC (Nasdaq 100),4,0,Macro only,28945.1,rebuilt
+2026-09-16,rut,US2000 (Russell 2000),2,-2,Conflict,2858.81,rebuilt
+2026-09-16,silver,Silver,0,-4,Trend only,64.29,rebuilt
+2026-09-16,sp,US500 (S&P 500),4,2,Aligned,7551.81,rebuilt
+2026-09-16,uk,UK100 (FTSE 100),2,2,Aligned,10688.5,rebuilt
+2026-09-16,usdjpy,USDJPY,0,0,Neutral,156.01,rebuilt
+2026-09-16,wti,WTI crude,0,10,Trend only,102.43,rebuilt
+2026-09-17,audusd,AUDUSD,2,6,Aligned,0.71155,rebuilt
+2026-09-17,brent,Brent crude,3,6,Aligned,104.82,rebuilt
+2026-09-17,btc,Bitcoin,3,6,Aligned,76403.8,rebuilt
+2026-09-17,de,DE40 (DAX),4,2,Aligned,25716.7,rebuilt
+2026-09-17,dow,US30 (Dow),8,0,Macro only,51778,rebuilt
+2026-09-17,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6322.9,rebuilt
+2026-09-17,eurusd,EURUSD,0,-10,Trend only,1.1476,rebuilt
+2026-09-17,gbpusd,GBPUSD,-2,-6,Aligned,1.3358,rebuilt
+2026-09-17,gold,Gold,-2,-4,Aligned,4399.7,rebuilt
+2026-09-17,jp,JP225 (Nikkei),4,-2,Conflict,64136.2,rebuilt
+2026-09-17,ndx,USTEC (Nasdaq 100),8,6,Aligned,29447,rebuilt
+2026-09-17,rut,US2000 (Russell 2000),5,0,Macro only,2874.63,rebuilt
+2026-09-17,silver,Silver,3,0,Macro only,65.47,rebuilt
+2026-09-17,sp,US500 (S&P 500),8,6,Aligned,7637.76,rebuilt
+2026-09-17,uk,UK100 (FTSE 100),5,8,Aligned,10816.1,rebuilt
+2026-09-17,usdjpy,USDJPY,2,-2,Conflict,156.13,rebuilt
+2026-09-17,wti,WTI crude,3,8,Aligned,101.91,rebuilt
+2026-09-18,audusd,AUDUSD,3,6,Aligned,0.71155,rebuilt
+2026-09-18,brent,Brent crude,3,8,Aligned,103.87,rebuilt
+2026-09-18,btc,Bitcoin,5,10,Aligned,80901.5,rebuilt
+2026-09-18,de,DE40 (DAX),6,0,Macro only,25304.1,rebuilt
+2026-09-18,dow,US30 (Dow),8,0,Macro only,51682.6,rebuilt
+2026-09-18,eu,EU50 (Euro Stoxx 50),6,0,Macro only,6236.2,rebuilt
+2026-09-18,eurusd,EURUSD,0,-10,Trend only,1.1476,rebuilt
+2026-09-18,gbpusd,GBPUSD,-2,-6,Aligned,1.3358,rebuilt
+2026-09-18,gold,Gold,-2,-4,Aligned,4424.9,rebuilt
+2026-09-18,jp,JP225 (Nikkei),4,4,Aligned,65018.9,rebuilt
+2026-09-18,ndx,USTEC (Nasdaq 100),8,6,Aligned,29644.2,rebuilt
+2026-09-18,rut,US2000 (Russell 2000),7,0,Macro only,2860.4,rebuilt
+2026-09-18,silver,Silver,2,0,Macro only,66.56,rebuilt
+2026-09-18,sp,US500 (S&P 500),8,6,Aligned,7650.5,rebuilt
+2026-09-18,uk,UK100 (FTSE 100),7,2,Aligned,10659.1,rebuilt
+2026-09-18,usdjpy,USDJPY,2,-2,Conflict,156.13,rebuilt
+2026-09-18,wti,WTI crude,3,8,Aligned,100.3,rebuilt
+2026-09-21,audusd,AUDUSD,3,6,Aligned,0.7119,rebuilt
+2026-09-21,brent,Brent crude,3,6,Aligned,100.34,rebuilt
+2026-09-21,btc,Bitcoin,5,10,Aligned,86602.9,rebuilt
+2026-09-21,de,DE40 (DAX),6,2,Aligned,25575,rebuilt
+2026-09-21,dow,US30 (Dow),8,2,Aligned,52048.8,rebuilt
+2026-09-21,eu,EU50 (Euro Stoxx 50),6,2,Aligned,6318.2,rebuilt
+2026-09-21,eurusd,EURUSD,0,-8,Trend only,1.14646,rebuilt
+2026-09-21,gbpusd,GBPUSD,-2,-6,Aligned,1.33709,rebuilt
+2026-09-21,gold,Gold,0,-4,Trend only,4383.9,rebuilt
+2026-09-21,jp,JP225 (Nikkei),4,4,Aligned,65018.9,rebuilt
+2026-09-21,ndx,USTEC (Nasdaq 100),8,10,Aligned,30482.3,rebuilt
+2026-09-21,rut,US2000 (Russell 2000),7,0,Macro only,2875.36,rebuilt
+2026-09-21,silver,Silver,2,-2,Conflict,65.82,rebuilt
+2026-09-21,sp,US500 (S&P 500),8,8,Aligned,7764.7,rebuilt
+2026-09-21,uk,UK100 (FTSE 100),5,2,Aligned,10739,rebuilt
+2026-09-21,usdjpy,USDJPY,2,0,Macro only,157.37,rebuilt
+2026-09-21,wti,WTI crude,3,6,Aligned,95.78,rebuilt
+2026-09-22,audusd,AUDUSD,3,6,Aligned,0.71121,rebuilt
+2026-09-22,brent,Brent crude,3,6,Aligned,99.25,rebuilt
+2026-09-22,btc,Bitcoin,5,10,Aligned,86172.3,rebuilt
+2026-09-22,de,DE40 (DAX),6,2,Aligned,25578.8,rebuilt
+2026-09-22,dow,US30 (Dow),8,2,Aligned,51863.7,rebuilt
+2026-09-22,eu,EU50 (Euro Stoxx 50),6,2,Aligned,6324.72,rebuilt
+2026-09-22,eurusd,EURUSD,0,-10,Trend only,1.14479,rebuilt
+2026-09-22,gbpusd,GBPUSD,-2,-6,Aligned,1.33431,rebuilt
+2026-09-22,gold,Gold,0,-4,Trend only,4376.4,rebuilt
+2026-09-22,jp,JP225 (Nikkei),6,4,Aligned,65018.9,rebuilt
+2026-09-22,ndx,USTEC (Nasdaq 100),8,10,Aligned,30732.4,rebuilt
+2026-09-22,rut,US2000 (Russell 2000),7,0,Macro only,2889.92,rebuilt
+2026-09-22,silver,Silver,2,-2,Conflict,65.93,rebuilt
+2026-09-22,sp,US500 (S&P 500),8,8,Aligned,7764.64,rebuilt
+2026-09-22,uk,UK100 (FTSE 100),5,2,Aligned,10708.3,rebuilt
+2026-09-22,usdjpy,USDJPY,2,0,Macro only,157.46,rebuilt
+2026-09-22,wti,WTI crude,3,6,Aligned,94.59,rebuilt
+2026-09-23,audusd,AUDUSD,5,-2,Conflict,0.70341,rebuilt
+2026-09-23,brent,Brent crude,0,6,Trend only,103.08,rebuilt
+2026-09-23,btc,Bitcoin,3,10,Aligned,84383,rebuilt
+2026-09-23,de,DE40 (DAX),4,0,Macro only,25410.6,rebuilt
+2026-09-23,dow,US30 (Dow),8,0,Macro only,51511.6,rebuilt
+2026-09-23,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6299.82,rebuilt
+2026-09-23,eurusd,EURUSD,0,-10,Trend only,1.13819,rebuilt
+2026-09-23,gbpusd,GBPUSD,-2,-6,Aligned,1.32415,rebuilt
+2026-09-23,gold,Gold,-2,-10,Aligned,4318.4,rebuilt
+2026-09-23,jp,JP225 (Nikkei),4,4,Aligned,65018.9,rebuilt
+2026-09-23,ndx,USTEC (Nasdaq 100),8,10,Aligned,30470.3,rebuilt
+2026-09-23,rut,US2000 (Russell 2000),7,0,Macro only,2838.66,rebuilt
+2026-09-23,silver,Silver,0,-4,Trend only,64.38,rebuilt
+2026-09-23,sp,US500 (S&P 500),8,8,Aligned,7706.03,rebuilt
+2026-09-23,uk,UK100 (FTSE 100),5,2,Aligned,10705.3,rebuilt
+2026-09-23,usdjpy,USDJPY,2,0,Macro only,158.26,rebuilt
+2026-09-23,wti,WTI crude,0,6,Trend only,92.16,rebuilt
+2026-09-24,audusd,AUDUSD,3,-6,Conflict,0.7008,rebuilt
+2026-09-24,brent,Brent crude,0,10,Trend only,106.6,rebuilt
+2026-09-24,btc,Bitcoin,3,10,Aligned,84379.1,rebuilt
+2026-09-24,de,DE40 (DAX),4,-2,Conflict,25266.5,rebuilt
+2026-09-24,dow,US30 (Dow),8,0,Macro only,51350,rebuilt
+2026-09-24,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6272.5,rebuilt
+2026-09-24,eurusd,EURUSD,-2,-10,Aligned,1.13748,rebuilt
+2026-09-24,gbpusd,GBPUSD,-5,-6,Aligned,1.32107,rebuilt
+2026-09-24,gold,Gold,-2,-10,Aligned,4298,rebuilt
+2026-09-24,jp,JP225 (Nikkei),6,4,Aligned,65514,rebuilt
+2026-09-24,ndx,USTEC (Nasdaq 100),8,10,Aligned,30478.9,rebuilt
+2026-09-24,rut,US2000 (Russell 2000),5,0,Macro only,2835.57,rebuilt
+2026-09-24,silver,Silver,0,-10,Trend only,63.46,rebuilt
+2026-09-24,sp,US500 (S&P 500),8,6,Aligned,7704.13,rebuilt
+2026-09-24,uk,UK100 (FTSE 100),5,2,Aligned,10680,rebuilt
+2026-09-24,usdjpy,USDJPY,5,8,Aligned,158.81,rebuilt
+2026-09-24,wti,WTI crude,0,6,Trend only,94.61,rebuilt
+2026-09-25,audusd,AUDUSD,2,-6,Conflict,0.7008,rebuilt
+2026-09-25,brent,Brent crude,0,8,Trend only,104.32,rebuilt
+2026-09-25,btc,Bitcoin,2,10,Aligned,84034.9,rebuilt
+2026-09-25,de,DE40 (DAX),4,0,Macro only,25408.6,rebuilt
+2026-09-25,dow,US30 (Dow),8,0,Macro only,51828.6,rebuilt
+2026-09-25,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6302.82,rebuilt
+2026-09-25,eurusd,EURUSD,-2,-10,Aligned,1.13748,rebuilt
+2026-09-25,gbpusd,GBPUSD,-5,-6,Aligned,1.32107,rebuilt
+2026-09-25,gold,Gold,-8,-10,Aligned,4321.2,rebuilt
+2026-09-25,jp,JP225 (Nikkei),6,8,Aligned,66364.2,rebuilt
+2026-09-25,ndx,USTEC (Nasdaq 100),8,10,Aligned,30608.1,rebuilt
+2026-09-25,rut,US2000 (Russell 2000),5,0,Macro only,2837.55,rebuilt
+2026-09-25,silver,Silver,0,-6,Trend only,64.25,rebuilt
+2026-09-25,sp,US500 (S&P 500),8,6,Aligned,7743.41,rebuilt
+2026-09-25,uk,UK100 (FTSE 100),5,2,Aligned,10695.3,rebuilt
+2026-09-25,usdjpy,USDJPY,10,8,Aligned,158.81,rebuilt
+2026-09-25,wti,WTI crude,0,6,Trend only,92.41,rebuilt
+2026-09-28,audusd,AUDUSD,-2,-6,Aligned,0.70164,rebuilt
+2026-09-28,brent,Brent crude,-5,10,Conflict,105.28,rebuilt
+2026-09-28,btc,Bitcoin,-3,8,Conflict,83502.6,rebuilt
+2026-09-28,de,DE40 (DAX),-2,0,Macro only,25374.4,rebuilt
+2026-09-28,dow,US30 (Dow),2,0,Macro only,51481.5,rebuilt
+2026-09-28,eu,EU50 (Euro Stoxx 50),-2,2,Conflict,6301.28,rebuilt
+2026-09-28,eurusd,EURUSD,-2,-10,Aligned,1.13727,rebuilt
+2026-09-28,gbpusd,GBPUSD,-5,-6,Aligned,1.32543,rebuilt
+2026-09-28,gold,Gold,-8,-10,Aligned,4168.4,rebuilt
+2026-09-28,jp,JP225 (Nikkei),-2,8,Conflict,65877.6,rebuilt
+2026-09-28,ndx,USTEC (Nasdaq 100),2,6,Aligned,30276.8,rebuilt
+2026-09-28,rut,US2000 (Russell 2000),0,-2,Trend only,2817.91,rebuilt
+2026-09-28,silver,Silver,-3,-10,Aligned,61.22,rebuilt
+2026-09-28,sp,US500 (S&P 500),2,6,Aligned,7683.69,rebuilt
+2026-09-28,uk,UK100 (FTSE 100),0,2,Trend only,10684.9,rebuilt
+2026-09-28,usdjpy,USDJPY,5,-2,Conflict,157.36,rebuilt
+2026-09-28,wti,WTI crude,-5,6,Conflict,92.6,rebuilt
+2026-09-29,audusd,AUDUSD,-3,-6,Aligned,0.6989,rebuilt
+2026-09-29,brent,Brent crude,-5,10,Conflict,102.59,rebuilt
+2026-09-29,btc,Bitcoin,-3,8,Conflict,83622.4,rebuilt
+2026-09-29,de,DE40 (DAX),-2,2,Conflict,25399.2,rebuilt
+2026-09-29,dow,US30 (Dow),2,0,Macro only,51349.9,rebuilt
+2026-09-29,eu,EU50 (Euro Stoxx 50),-2,2,Conflict,6320.26,rebuilt
+2026-09-29,eurusd,EURUSD,-5,-10,Aligned,1.13408,rebuilt
+2026-09-29,gbpusd,GBPUSD,-8,-6,Aligned,1.32328,rebuilt
+2026-09-29,gold,Gold,-8,-10,Aligned,4179.7,rebuilt
+2026-09-29,jp,JP225 (Nikkei),-2,4,Conflict,65481.3,rebuilt
+2026-09-29,ndx,USTEC (Nasdaq 100),2,6,Aligned,30339.3,rebuilt
+2026-09-29,rut,US2000 (Russell 2000),0,-2,Trend only,2807.92,rebuilt
+2026-09-29,silver,Silver,-3,-10,Aligned,60.67,rebuilt
+2026-09-29,sp,US500 (S&P 500),2,6,Aligned,7670.84,rebuilt
+2026-09-29,uk,UK100 (FTSE 100),-2,2,Conflict,10636.7,rebuilt
+2026-09-29,usdjpy,USDJPY,8,-8,Conflict,157.4,rebuilt
+2026-09-29,wti,WTI crude,-5,6,Conflict,89.38,rebuilt
+2026-09-30,audusd,AUDUSD,-3,-6,Aligned,0.69457,rebuilt
+2026-09-30,brent,Brent crude,-3,8,Conflict,103.53,rebuilt
+2026-09-30,btc,Bitcoin,-3,8,Conflict,83553.9,rebuilt
+2026-09-30,de,DE40 (DAX),-2,2,Conflict,25199.2,rebuilt
+2026-09-30,dow,US30 (Dow),2,0,Macro only,50906.1,rebuilt
+2026-09-30,eu,EU50 (Euro Stoxx 50),-2,2,Conflict,6269.02,rebuilt
+2026-09-30,eurusd,EURUSD,-5,-8,Aligned,1.13272,rebuilt
+2026-09-30,gbpusd,GBPUSD,-8,-4,Aligned,1.32644,rebuilt
+2026-09-30,gold,Gold,-8,-10,Aligned,4186.7,rebuilt
+2026-09-30,jp,JP225 (Nikkei),-2,8,Conflict,66753.7,rebuilt
+2026-09-30,ndx,USTEC (Nasdaq 100),2,8,Aligned,30408.5,rebuilt
+2026-09-30,rut,US2000 (Russell 2000),0,0,Neutral,2796.86,rebuilt
+2026-09-30,silver,Silver,-3,-10,Aligned,60.1,rebuilt
+2026-09-30,sp,US500 (S&P 500),2,6,Aligned,7651.54,rebuilt
+2026-09-30,uk,UK100 (FTSE 100),0,2,Trend only,10606,rebuilt
+2026-09-30,usdjpy,USDJPY,8,-6,Conflict,157.56,rebuilt
+2026-09-30,wti,WTI crude,-3,4,Conflict,90.42,rebuilt
+2026-10-01,audusd,AUDUSD,-2,-6,Aligned,0.69287,rebuilt
+2026-10-01,brent,Brent crude,-3,6,Conflict,102.31,rebuilt
+2026-10-01,btc,Bitcoin,-3,8,Conflict,84853.1,rebuilt
+2026-10-01,de,DE40 (DAX),-2,0,Macro only,24939.3,rebuilt
+2026-10-01,dow,US30 (Dow),2,0,Macro only,50926.6,rebuilt
+2026-10-01,eu,EU50 (Euro Stoxx 50),-2,-2,Aligned,6175.45,rebuilt
+2026-10-01,eurusd,EURUSD,-2,-10,Aligned,1.12499,rebuilt
+2026-10-01,gbpusd,GBPUSD,-5,-4,Aligned,1.31996,rebuilt
+2026-10-01,gold,Gold,-8,-10,Aligned,4202.3,rebuilt
+2026-10-01,jp,JP225 (Nikkei),-2,10,Conflict,68956.7,rebuilt
+2026-10-01,ndx,USTEC (Nasdaq 100),2,8,Aligned,30501.6,rebuilt
+2026-10-01,rut,US2000 (Russell 2000),0,0,Neutral,2806.63,rebuilt
+2026-10-01,silver,Silver,-3,-10,Aligned,60.72,rebuilt
+2026-10-01,sp,US500 (S&P 500),2,6,Aligned,7666.45,rebuilt
+2026-10-01,uk,UK100 (FTSE 100),0,-6,Trend only,10428.3,rebuilt
+2026-10-01,usdjpy,USDJPY,5,-6,Conflict,157.93,rebuilt
+2026-10-01,wti,WTI crude,-3,4,Conflict,92.87,rebuilt
+2026-10-02,audusd,AUDUSD,3,-6,Conflict,0.69287,rebuilt
+2026-10-02,brent,Brent crude,-2,6,Conflict,102.25,rebuilt
+2026-10-02,btc,Bitcoin,2,8,Aligned,84497.2,rebuilt
+2026-10-02,de,DE40 (DAX),2,0,Macro only,25231.2,rebuilt
+2026-10-02,dow,US30 (Dow),6,0,Macro only,51177,rebuilt
+2026-10-02,eu,EU50 (Euro Stoxx 50),2,2,Aligned,6238.5,rebuilt
+2026-10-02,eurusd,EURUSD,0,-10,Trend only,1.12499,rebuilt
+2026-10-02,gbpusd,GBPUSD,0,-4,Trend only,1.31996,rebuilt
+2026-10-02,gold,Gold,-5,-10,Aligned,4162.3,rebuilt
+2026-10-02,jp,JP225 (Nikkei),4,10,Aligned,68309.5,rebuilt
+2026-10-02,ndx,USTEC (Nasdaq 100),6,8,Aligned,30807.9,rebuilt
+2026-10-02,rut,US2000 (Russell 2000),5,0,Macro only,2832.9,rebuilt
+2026-10-02,silver,Silver,0,-10,Trend only,59.98,rebuilt
+2026-10-02,sp,US500 (S&P 500),6,6,Aligned,7722.72,rebuilt
+2026-10-02,uk,UK100 (FTSE 100),2,-2,Conflict,10462,rebuilt
+2026-10-02,usdjpy,USDJPY,5,-6,Conflict,157.93,rebuilt
+2026-10-02,wti,WTI crude,-2,6,Conflict,91.11,rebuilt
+2026-10-05,audusd,AUDUSD,3,-4,Conflict,0.69673,rebuilt
+2026-10-05,brent,Brent crude,0,6,Trend only,100.32,rebuilt
+2026-10-05,btc,Bitcoin,3,10,Aligned,85786.6,rebuilt
+2026-10-05,de,DE40 (DAX),4,2,Aligned,25254.2,rebuilt
+2026-10-05,dow,US30 (Dow),8,0,Macro only,51267.9,rebuilt
+2026-10-05,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6242.14,rebuilt
+2026-10-05,eurusd,EURUSD,-2,-10,Aligned,1.12171,rebuilt
+2026-10-05,gbpusd,GBPUSD,-2,-4,Aligned,1.32186,rebuilt
+2026-10-05,gold,Gold,-5,-8,Aligned,4156.8,rebuilt
+2026-10-05,jp,JP225 (Nikkei),8,10,Aligned,69946.9,rebuilt
+2026-10-05,ndx,USTEC (Nasdaq 100),8,10,Aligned,31076.4,rebuilt
+2026-10-05,rut,US2000 (Russell 2000),5,0,Macro only,2847.14,rebuilt
+2026-10-05,silver,Silver,0,-8,Trend only,60.87,rebuilt
+2026-10-05,sp,US500 (S&P 500),8,6,Aligned,7773.95,rebuilt
+2026-10-05,uk,UK100 (FTSE 100),3,0,Macro only,10497.9,rebuilt
+2026-10-05,usdjpy,USDJPY,8,0,Macro only,157.96,rebuilt
+2026-10-05,wti,WTI crude,0,4,Trend only,89.43,rebuilt
+2026-10-06,audusd,AUDUSD,5,-4,Conflict,0.69818,rebuilt
+2026-10-06,brent,Brent crude,0,4,Trend only,100.58,rebuilt
+2026-10-06,btc,Bitcoin,3,8,Aligned,85557.6,rebuilt
+2026-10-06,de,DE40 (DAX),4,2,Aligned,25449.2,rebuilt
+2026-10-06,dow,US30 (Dow),8,2,Aligned,51521.3,rebuilt
+2026-10-06,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6272.23,rebuilt
+2026-10-06,eurusd,EURUSD,0,-10,Trend only,1.12535,rebuilt
+2026-10-06,gbpusd,GBPUSD,0,-4,Trend only,1.32668,rebuilt
+2026-10-06,gold,Gold,-5,-8,Aligned,4187.1,rebuilt
+2026-10-06,jp,JP225 (Nikkei),8,10,Aligned,70684,rebuilt
+2026-10-06,ndx,USTEC (Nasdaq 100),8,10,Aligned,31224.5,rebuilt
+2026-10-06,rut,US2000 (Russell 2000),7,0,Macro only,2830.3,rebuilt
+2026-10-06,silver,Silver,0,-8,Trend only,61.17,rebuilt
+2026-10-06,sp,US500 (S&P 500),8,8,Aligned,7818.93,rebuilt
+2026-10-06,uk,UK100 (FTSE 100),3,2,Aligned,10541.7,rebuilt
+2026-10-06,usdjpy,USDJPY,5,0,Macro only,158.3,rebuilt
+2026-10-06,wti,WTI crude,0,4,Trend only,89.44,rebuilt
+2026-10-07,audusd,AUDUSD,3,-4,Conflict,0.6964,rebuilt
+2026-10-07,brent,Brent crude,2,4,Aligned,100.2,rebuilt
+2026-10-07,btc,Bitcoin,3,8,Aligned,83275.9,rebuilt
+2026-10-07,de,DE40 (DAX),4,2,Aligned,25104.4,rebuilt
+2026-10-07,dow,US30 (Dow),8,2,Aligned,51179.9,rebuilt
+2026-10-07,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6180.29,rebuilt
+2026-10-07,eurusd,EURUSD,0,-10,Trend only,1.12013,rebuilt
+2026-10-07,gbpusd,GBPUSD,0,-4,Trend only,1.32149,rebuilt
+2026-10-07,gold,Gold,-5,-8,Aligned,4140.7,rebuilt
+2026-10-07,jp,JP225 (Nikkei),8,10,Aligned,70035.7,rebuilt
+2026-10-07,ndx,USTEC (Nasdaq 100),8,10,Aligned,31160.1,rebuilt
+2026-10-07,rut,US2000 (Russell 2000),7,0,Macro only,2793.2,rebuilt
+2026-10-07,silver,Silver,-2,-8,Aligned,59.9,rebuilt
+2026-10-07,sp,US500 (S&P 500),8,8,Aligned,7801.77,rebuilt
+2026-10-07,uk,UK100 (FTSE 100),2,-2,Conflict,10458.5,rebuilt
+2026-10-07,usdjpy,USDJPY,5,0,Macro only,158.06,rebuilt
+2026-10-07,wti,WTI crude,2,-2,Conflict,88.28,rebuilt
+2026-10-08,audusd,AUDUSD,5,-4,Conflict,0.6959,rebuilt
+2026-10-08,brent,Brent crude,2,6,Aligned,104.28,rebuilt
+2026-10-08,btc,Bitcoin,3,4,Aligned,81676.3,rebuilt
+2026-10-08,de,DE40 (DAX),4,-2,Conflict,24807,rebuilt
+2026-10-08,dow,US30 (Dow),8,2,Aligned,51231.6,rebuilt
+2026-10-08,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6126.73,rebuilt
+2026-10-08,eurusd,EURUSD,0,-8,Trend only,1.1213,rebuilt
+2026-10-08,gbpusd,GBPUSD,0,-4,Trend only,1.32291,rebuilt
+2026-10-08,gold,Gold,-5,-8,Aligned,4157,rebuilt
+2026-10-08,jp,JP225 (Nikkei),8,8,Aligned,69042.1,rebuilt
+2026-10-08,ndx,USTEC (Nasdaq 100),8,8,Aligned,30725.8,rebuilt
+2026-10-08,rut,US2000 (Russell 2000),7,0,Macro only,2794.13,rebuilt
+2026-10-08,silver,Silver,0,-10,Trend only,59.06,rebuilt
+2026-10-08,sp,US500 (S&P 500),8,6,Aligned,7765.36,rebuilt
+2026-10-08,uk,UK100 (FTSE 100),2,-2,Conflict,10441.6,rebuilt
+2026-10-08,usdjpy,USDJPY,5,0,Macro only,158.06,rebuilt
+2026-10-08,wti,WTI crude,2,4,Aligned,91.49,rebuilt
+2026-10-09,audusd,AUDUSD,2,-4,Conflict,0.6959,rebuilt
+2026-10-09,brent,Brent crude,2,8,Aligned,104.72,rebuilt
+2026-10-09,btc,Bitcoin,3,4,Aligned,82546.3,rebuilt
+2026-10-09,de,DE40 (DAX),4,2,Aligned,25087.3,rebuilt
+2026-10-09,dow,US30 (Dow),8,2,Aligned,51654.9,rebuilt
+2026-10-09,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6173.37,rebuilt
+2026-10-09,eurusd,EURUSD,0,-8,Trend only,1.1213,rebuilt
+2026-10-09,gbpusd,GBPUSD,2,-4,Conflict,1.32291,rebuilt
+2026-10-09,gold,Gold,-5,-8,Aligned,4216.3,rebuilt
+2026-10-09,jp,JP225 (Nikkei),8,8,Aligned,69030.9,rebuilt
+2026-10-09,ndx,USTEC (Nasdaq 100),8,8,Aligned,30883.2,rebuilt
+2026-10-09,rut,US2000 (Russell 2000),7,0,Macro only,2806.98,rebuilt
+2026-10-09,silver,Silver,2,-8,Conflict,60.67,rebuilt
+2026-10-09,sp,US500 (S&P 500),8,6,Aligned,7811.54,rebuilt
+2026-10-09,uk,UK100 (FTSE 100),3,2,Aligned,10552.1,rebuilt
+2026-10-09,usdjpy,USDJPY,8,0,Macro only,158.06,rebuilt
+2026-10-09,wti,WTI crude,2,4,Aligned,91.85,rebuilt
+2026-10-12,audusd,AUDUSD,3,-4,Conflict,0.69561,rebuilt
+2026-10-12,brent,Brent crude,2,8,Aligned,106.65,rebuilt
+2026-10-12,btc,Bitcoin,3,2,Aligned,81762.6,rebuilt
+2026-10-12,de,DE40 (DAX),4,2,Aligned,25277.7,rebuilt
+2026-10-12,dow,US30 (Dow),8,2,Aligned,51850.6,rebuilt
+2026-10-12,eu,EU50 (Euro Stoxx 50),4,2,Aligned,6201.21,rebuilt
+2026-10-12,eurusd,EURUSD,0,-8,Trend only,1.11602,rebuilt
+2026-10-12,gbpusd,GBPUSD,2,-8,Conflict,1.32098,rebuilt
+2026-10-12,gold,Gold,-5,-8,Aligned,4190.6,rebuilt
+2026-10-12,jp,JP225 (Nikkei),8,8,Aligned,69030.9,rebuilt
+2026-10-12,ndx,USTEC (Nasdaq 100),8,8,Aligned,30664.7,rebuilt
+2026-10-12,rut,US2000 (Russell 2000),7,-2,Conflict,2794.48,rebuilt
+2026-10-12,silver,Silver,2,-8,Conflict,60.14,rebuilt
+2026-10-12,sp,US500 (S&P 500),8,6,Aligned,7807.24,rebuilt
+2026-10-12,uk,UK100 (FTSE 100),3,4,Aligned,10656.3,rebuilt
+2026-10-12,usdjpy,USDJPY,8,0,Macro only,158.52,rebuilt
+2026-10-12,wti,WTI crude,2,6,Aligned,93.74,rebuilt
+2026-10-13,audusd,AUDUSD,3,-4,Conflict,0.69852,rebuilt
+2026-10-13,brent,Brent crude,2,8,Aligned,105.69,rebuilt
+2026-10-13,btc,Bitcoin,3,8,Aligned,83095.1,rebuilt
+2026-10-13,de,DE40 (DAX),4,2,Aligned,25259.9,rebuilt
+2026-10-13,dow,US30 (Dow),8,2,Aligned,51670.1,rebuilt
+2026-10-13,eu,EU50 (Euro Stoxx 50),4,0,Macro only,6167.01,rebuilt
+2026-10-13,eurusd,EURUSD,0,-8,Trend only,1.12045,rebuilt
+2026-10-13,gbpusd,GBPUSD,2,-8,Conflict,1.32573,rebuilt
+2026-10-13,gold,Gold,-5,-8,Aligned,4177.3,rebuilt
+2026-10-13,jp,JP225 (Nikkei),8,6,Aligned,67777.5,rebuilt
+2026-10-13,ndx,USTEC (Nasdaq 100),8,6,Aligned,30569.5,rebuilt
+2026-10-13,rut,US2000 (Russell 2000),7,-6,Conflict,2783.37,rebuilt
+2026-10-13,silver,Silver,2,-10,Conflict,59.16,rebuilt
+2026-10-13,sp,US500 (S&P 500),8,6,Aligned,7805.45,rebuilt
+2026-10-13,uk,UK100 (FTSE 100),3,2,Aligned,10650.3,rebuilt
+2026-10-13,usdjpy,USDJPY,8,0,Macro only,158.32,rebuilt
+2026-10-13,wti,WTI crude,2,6,Aligned,94.14,rebuilt
+2026-10-14,audusd,AUDUSD,-2,-4,Aligned,0.69783,rebuilt
+2026-10-14,brent,Brent crude,-2,8,Conflict,106.06,rebuilt
+2026-10-14,btc,Bitcoin,0,4,Trend only,81562.5,rebuilt
+2026-10-14,de,DE40 (DAX),0,2,Trend only,25298.6,rebuilt
+2026-10-14,dow,US30 (Dow),4,2,Aligned,51621.5,rebuilt
+2026-10-14,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6190.37,rebuilt
+2026-10-14,eurusd,EURUSD,-2,-8,Aligned,1.11951,rebuilt
+2026-10-14,gbpusd,GBPUSD,0,-6,Trend only,1.32301,rebuilt
+2026-10-14,gold,Gold,-5,-8,Aligned,4107.9,rebuilt
+2026-10-14,jp,JP225 (Nikkei),4,6,Aligned,67744.3,rebuilt
+2026-10-14,ndx,USTEC (Nasdaq 100),4,6,Aligned,29950.8,rebuilt
+2026-10-14,rut,US2000 (Russell 2000),3,-6,Conflict,2729.53,rebuilt
+2026-10-14,silver,Silver,-3,-10,Aligned,55.55,rebuilt
+2026-10-14,sp,US500 (S&P 500),4,6,Aligned,7718.94,rebuilt
+2026-10-14,uk,UK100 (FTSE 100),-2,8,Conflict,10724.9,rebuilt
+2026-10-14,usdjpy,USDJPY,5,-2,Conflict,157.96,rebuilt
+2026-10-14,wti,WTI crude,-2,6,Conflict,95.09,rebuilt
+2026-10-15,audusd,AUDUSD,-2,-4,Aligned,0.69185,rebuilt
+2026-10-15,brent,Brent crude,-2,8,Conflict,105.92,rebuilt
+2026-10-15,btc,Bitcoin,0,6,Trend only,82141.5,rebuilt
+2026-10-15,de,DE40 (DAX),0,4,Trend only,25382.6,rebuilt
+2026-10-15,dow,US30 (Dow),4,4,Aligned,52177.7,rebuilt
+2026-10-15,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6168.26,rebuilt
+2026-10-15,eurusd,EURUSD,-2,-8,Aligned,1.12132,rebuilt
+2026-10-15,gbpusd,GBPUSD,0,-6,Trend only,1.32732,rebuilt
+2026-10-15,gold,Gold,-5,-8,Aligned,4170.1,rebuilt
+2026-10-15,jp,JP225 (Nikkei),4,0,Macro only,64425.9,rebuilt
+2026-10-15,ndx,USTEC (Nasdaq 100),4,4,Aligned,29935.6,rebuilt
+2026-10-15,rut,US2000 (Russell 2000),3,-4,Conflict,2767.27,rebuilt
+2026-10-15,silver,Silver,-3,-10,Aligned,56.84,rebuilt
+2026-10-15,sp,US500 (S&P 500),4,6,Aligned,7744.06,rebuilt
+2026-10-15,uk,UK100 (FTSE 100),0,8,Trend only,10840.4,rebuilt
+2026-10-15,usdjpy,USDJPY,5,-2,Conflict,158.14,rebuilt
+2026-10-15,wti,WTI crude,-2,6,Conflict,97.97,rebuilt
+2026-10-16,audusd,AUDUSD,-5,-4,Aligned,0.69185,rebuilt
+2026-10-16,brent,Brent crude,-3,10,Conflict,109.86,rebuilt
+2026-10-16,btc,Bitcoin,-2,2,Conflict,81500.8,rebuilt
+2026-10-16,de,DE40 (DAX),-4,4,Conflict,25622.6,rebuilt
+2026-10-16,dow,US30 (Dow),0,2,Trend only,52002.4,rebuilt
+2026-10-16,eu,EU50 (Euro Stoxx 50),-4,2,Conflict,6204.23,rebuilt
+2026-10-16,eurusd,EURUSD,-8,-8,Aligned,1.12132,rebuilt
+2026-10-16,gbpusd,GBPUSD,-5,-6,Aligned,1.32732,rebuilt
+2026-10-16,gold,Gold,0,-8,Trend only,4181.1,rebuilt
+2026-10-16,jp,JP225 (Nikkei),0,0,Neutral,65324.3,rebuilt
+2026-10-16,ndx,USTEC (Nasdaq 100),0,0,Neutral,29187.5,rebuilt
+2026-10-16,rut,US2000 (Russell 2000),2,-6,Conflict,2721.37,rebuilt
+2026-10-16,silver,Silver,-7,-10,Aligned,56.99,rebuilt
+2026-10-16,sp,US500 (S&P 500),0,0,Neutral,7659.44,rebuilt
+2026-10-16,uk,UK100 (FTSE 100),-3,8,Conflict,10881.9,rebuilt
+2026-10-16,usdjpy,USDJPY,2,-2,Conflict,158.14,rebuilt
+2026-10-16,wti,WTI crude,-3,8,Conflict,101.41,rebuilt
+2026-10-19,audusd,AUDUSD,-3,-4,Aligned,0.69828,rebuilt
+2026-10-19,brent,Brent crude,-2,10,Conflict,109.55,rebuilt
+2026-10-19,btc,Bitcoin,0,6,Trend only,81853.5,rebuilt
+2026-10-19,de,DE40 (DAX),-2,2,Conflict,25319.8,rebuilt
+2026-10-19,dow,US30 (Dow),2,2,Aligned,51966,rebuilt
+2026-10-19,eu,EU50 (Euro Stoxx 50),-2,2,Conflict,6144.81,rebuilt
+2026-10-19,eurusd,EURUSD,-5,-8,Aligned,1.12158,rebuilt
+2026-10-19,gbpusd,GBPUSD,-2,-6,Aligned,1.33085,rebuilt
+2026-10-19,gold,Gold,0,-8,Trend only,4160.1,rebuilt
+2026-10-19,jp,JP225 (Nikkei),2,0,Macro only,64916.7,rebuilt
+2026-10-19,ndx,USTEC (Nasdaq 100),2,-2,Conflict,29529.3,rebuilt
+2026-10-19,rut,US2000 (Russell 2000),3,-6,Conflict,2728.3,rebuilt
+2026-10-19,silver,Silver,-3,-10,Aligned,56.97,rebuilt
+2026-10-19,sp,US500 (S&P 500),2,2,Aligned,7690.73,rebuilt
+2026-10-19,uk,UK100 (FTSE 100),-2,6,Conflict,10764.7,rebuilt
+2026-10-19,usdjpy,USDJPY,5,-2,Conflict,158.52,rebuilt
+2026-10-19,wti,WTI crude,-2,10,Conflict,103.66,rebuilt
+2026-10-20,audusd,AUDUSD,-2,-2,Aligned,0.70066,rebuilt
+2026-10-20,brent,Brent crude,0,10,Trend only,108.79,rebuilt
+2026-10-20,btc,Bitcoin,2,6,Aligned,82941,rebuilt
+2026-10-20,de,DE40 (DAX),0,2,Trend only,25304.4,rebuilt
+2026-10-20,dow,US30 (Dow),4,8,Aligned,52495.9,rebuilt
+2026-10-20,eu,EU50 (Euro Stoxx 50),0,0,Neutral,6121.66,rebuilt
+2026-10-20,eurusd,EURUSD,-5,-8,Aligned,1.12267,rebuilt
+2026-10-20,gbpusd,GBPUSD,-2,-4,Aligned,1.33733,rebuilt
+2026-10-20,gold,Gold,0,-8,Trend only,4142.6,rebuilt
+2026-10-20,jp,JP225 (Nikkei),4,0,Macro only,64075.4,rebuilt
+2026-10-20,ndx,USTEC (Nasdaq 100),4,-2,Conflict,29490.3,rebuilt
+2026-10-20,rut,US2000 (Russell 2000),3,-4,Conflict,2773.42,rebuilt
+2026-10-20,silver,Silver,-3,-10,Aligned,57.71,rebuilt
+2026-10-20,sp,US500 (S&P 500),4,6,Aligned,7712.57,rebuilt
+2026-10-20,uk,UK100 (FTSE 100),0,6,Trend only,10733,rebuilt
+2026-10-20,usdjpy,USDJPY,5,-2,Conflict,158.27,rebuilt
+2026-10-20,wti,WTI crude,0,10,Trend only,101.79,rebuilt
+2026-10-21,audusd,AUDUSD,-2,-2,Aligned,0.70293,rebuilt
+2026-10-21,brent,Brent crude,0,10,Trend only,108.82,rebuilt
+2026-10-21,btc,Bitcoin,2,8,Aligned,84012,rebuilt
+2026-10-21,de,DE40 (DAX),0,2,Trend only,25645,rebuilt
+2026-10-21,dow,US30 (Dow),4,8,Aligned,52856.1,rebuilt
+2026-10-21,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6207.52,rebuilt
+2026-10-21,eurusd,EURUSD,-5,-6,Aligned,1.12347,rebuilt
+2026-10-21,gbpusd,GBPUSD,-2,-4,Aligned,1.33957,rebuilt
+2026-10-21,gold,Gold,0,-8,Trend only,4150,rebuilt
+2026-10-21,jp,JP225 (Nikkei),2,0,Macro only,64621.2,rebuilt
+2026-10-21,ndx,USTEC (Nasdaq 100),4,2,Aligned,29822.5,rebuilt
+2026-10-21,rut,US2000 (Russell 2000),3,0,Macro only,2781.02,rebuilt
+2026-10-21,silver,Silver,-3,-6,Aligned,57.42,rebuilt
+2026-10-21,sp,US500 (S&P 500),4,6,Aligned,7757.17,rebuilt
+2026-10-21,uk,UK100 (FTSE 100),2,6,Aligned,10752.9,rebuilt
+2026-10-21,usdjpy,USDJPY,5,-2,Conflict,158.13,rebuilt
+2026-10-21,wti,WTI crude,0,10,Trend only,97.15,rebuilt
+2026-10-22,audusd,AUDUSD,-3,0,Macro only,0.70198,rebuilt
+2026-10-22,brent,Brent crude,0,10,Trend only,113.17,rebuilt
+2026-10-22,btc,Bitcoin,0,0,Neutral,81311.9,rebuilt
+2026-10-22,de,DE40 (DAX),0,2,Trend only,25371.8,rebuilt
+2026-10-22,dow,US30 (Dow),4,6,Aligned,52868,rebuilt
+2026-10-22,eu,EU50 (Euro Stoxx 50),0,-2,Trend only,6087.01,rebuilt
+2026-10-22,eurusd,EURUSD,-5,-6,Aligned,1.12215,rebuilt
+2026-10-22,gbpusd,GBPUSD,-2,-4,Aligned,1.34039,rebuilt
+2026-10-22,gold,Gold,-2,-10,Aligned,4060.4,rebuilt
+2026-10-22,jp,JP225 (Nikkei),2,-2,Conflict,62907.8,rebuilt
+2026-10-22,ndx,USTEC (Nasdaq 100),4,-2,Conflict,28958.7,rebuilt
+2026-10-22,rut,US2000 (Russell 2000),3,-2,Conflict,2784.03,rebuilt
+2026-10-22,silver,Silver,-5,-10,Aligned,54.76,rebuilt
+2026-10-22,sp,US500 (S&P 500),4,2,Aligned,7663.43,rebuilt
+2026-10-22,uk,UK100 (FTSE 100),0,6,Trend only,10725,rebuilt
+2026-10-22,usdjpy,USDJPY,5,-8,Conflict,156.49,rebuilt
+2026-10-22,wti,WTI crude,0,10,Trend only,99.47,rebuilt
+2026-10-23,audusd,AUDUSD,0,0,Neutral,0.70198,rebuilt
+2026-10-23,brent,Brent crude,0,10,Trend only,116.72,rebuilt
+2026-10-23,btc,Bitcoin,2,0,Macro only,81074.2,rebuilt
+2026-10-23,de,DE40 (DAX),0,0,Neutral,25181.7,rebuilt
+2026-10-23,dow,US30 (Dow),4,2,Aligned,52215.2,rebuilt
+2026-10-23,eu,EU50 (Euro Stoxx 50),0,-6,Trend only,6068.22,rebuilt
+2026-10-23,eurusd,EURUSD,0,-6,Trend only,1.12215,rebuilt
+2026-10-23,gbpusd,GBPUSD,2,-4,Conflict,1.34039,rebuilt
+2026-10-23,gold,Gold,0,-10,Trend only,4007.9,rebuilt
+2026-10-23,jp,JP225 (Nikkei),2,-2,Conflict,62693.2,rebuilt
+2026-10-23,ndx,USTEC (Nasdaq 100),4,0,Macro only,28957.5,rebuilt
+2026-10-23,rut,US2000 (Russell 2000),5,0,Macro only,2775.9,rebuilt
+2026-10-23,silver,Silver,-3,-10,Aligned,53.71,rebuilt
+2026-10-23,sp,US500 (S&P 500),4,2,Aligned,7623.68,rebuilt
+2026-10-23,uk,UK100 (FTSE 100),0,0,Neutral,10690.4,rebuilt
+2026-10-23,usdjpy,USDJPY,-2,-8,Aligned,156.49,rebuilt
+2026-10-23,wti,WTI crude,0,10,Trend only,103.27,rebuilt
+2026-10-26,audusd,AUDUSD,0,0,Neutral,0.70297,rebuilt
+2026-10-26,brent,Brent crude,0,10,Trend only,115.81,rebuilt
+2026-10-26,btc,Bitcoin,0,-2,Trend only,80006.7,rebuilt
+2026-10-26,de,DE40 (DAX),0,2,Trend only,25410.8,rebuilt
+2026-10-26,dow,US30 (Dow),4,6,Aligned,52361.6,rebuilt
+2026-10-26,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6116.23,rebuilt
+2026-10-26,eurusd,EURUSD,-2,-6,Aligned,1.12176,rebuilt
+2026-10-26,gbpusd,GBPUSD,0,-6,Trend only,1.33777,rebuilt
+2026-10-26,gold,Gold,-2,-10,Aligned,4038.4,rebuilt
+2026-10-26,jp,JP225 (Nikkei),0,-2,Trend only,62189.7,rebuilt
+2026-10-26,ndx,USTEC (Nasdaq 100),4,0,Macro only,29273.4,rebuilt
+2026-10-26,rut,US2000 (Russell 2000),3,0,Macro only,2786.42,rebuilt
+2026-10-26,silver,Silver,-5,-10,Aligned,54.11,rebuilt
+2026-10-26,sp,US500 (S&P 500),4,2,Aligned,7676.77,rebuilt
+2026-10-26,uk,UK100 (FTSE 100),0,6,Trend only,10767.3,rebuilt
+2026-10-26,usdjpy,USDJPY,0,-6,Trend only,156.83,rebuilt
+2026-10-26,wti,WTI crude,0,6,Trend only,101.76,rebuilt
+2026-10-27,audusd,AUDUSD,2,-2,Conflict,0.70194,rebuilt
+2026-10-27,brent,Brent crude,0,10,Trend only,113.88,rebuilt
+2026-10-27,btc,Bitcoin,2,2,Aligned,80805.1,rebuilt
+2026-10-27,de,DE40 (DAX),0,2,Trend only,25590.8,rebuilt
+2026-10-27,dow,US30 (Dow),4,6,Aligned,52377.6,rebuilt
+2026-10-27,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6164.69,rebuilt
+2026-10-27,eurusd,EURUSD,0,-8,Trend only,1.11738,rebuilt
+2026-10-27,gbpusd,GBPUSD,2,-6,Conflict,1.33451,rebuilt
+2026-10-27,gold,Gold,0,-8,Trend only,4074.6,rebuilt
+2026-10-27,jp,JP225 (Nikkei),2,0,Macro only,63268.4,rebuilt
+2026-10-27,ndx,USTEC (Nasdaq 100),4,2,Aligned,29651.4,rebuilt
+2026-10-27,rut,US2000 (Russell 2000),5,4,Aligned,2818.87,rebuilt
+2026-10-27,silver,Silver,-3,-10,Aligned,54.29,rebuilt
+2026-10-27,sp,US500 (S&P 500),4,6,Aligned,7722.6,rebuilt
+2026-10-27,uk,UK100 (FTSE 100),2,2,Aligned,10686.5,rebuilt
+2026-10-27,usdjpy,USDJPY,-2,-2,Aligned,157.53,rebuilt
+2026-10-27,wti,WTI crude,0,6,Trend only,99.9,rebuilt
+2026-10-28,audusd,AUDUSD,2,-2,Conflict,0.70304,rebuilt
+2026-10-28,brent,Brent crude,-2,10,Conflict,115.32,rebuilt
+2026-10-28,btc,Bitcoin,2,2,Aligned,81267.6,rebuilt
+2026-10-28,de,DE40 (DAX),0,6,Trend only,25704,rebuilt
+2026-10-28,dow,US30 (Dow),4,8,Aligned,52475.1,rebuilt
+2026-10-28,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6167.81,rebuilt
+2026-10-28,eurusd,EURUSD,0,-10,Trend only,1.11297,rebuilt
+2026-10-28,gbpusd,GBPUSD,2,-6,Conflict,1.33063,rebuilt
+2026-10-28,gold,Gold,0,-10,Trend only,4051.6,rebuilt
+2026-10-28,jp,JP225 (Nikkei),2,2,Aligned,63954.2,rebuilt
+2026-10-28,ndx,USTEC (Nasdaq 100),4,2,Aligned,29813.2,rebuilt
+2026-10-28,rut,US2000 (Russell 2000),5,4,Aligned,2830.51,rebuilt
+2026-10-28,silver,Silver,-3,-10,Aligned,53.46,rebuilt
+2026-10-28,sp,US500 (S&P 500),4,6,Aligned,7743.98,rebuilt
+2026-10-28,uk,UK100 (FTSE 100),2,2,Aligned,10694.5,rebuilt
+2026-10-28,usdjpy,USDJPY,-2,-2,Aligned,157.99,rebuilt
+2026-10-28,wti,WTI crude,-2,10,Conflict,102.78,rebuilt
+2026-10-29,audusd,AUDUSD,2,4,Aligned,0.7058,rebuilt
+2026-10-29,brent,Brent crude,-2,10,Conflict,114.88,rebuilt
+2026-10-29,btc,Bitcoin,0,-2,Trend only,77775.1,rebuilt
+2026-10-29,de,DE40 (DAX),0,10,Trend only,26039.7,rebuilt
+2026-10-29,dow,US30 (Dow),4,6,Aligned,52342.6,rebuilt
+2026-10-29,eu,EU50 (Euro Stoxx 50),0,4,Trend only,6207.07,rebuilt
+2026-10-29,eurusd,EURUSD,0,-8,Trend only,1.11557,rebuilt
+2026-10-29,gbpusd,GBPUSD,2,-6,Conflict,1.3328,rebuilt
+2026-10-29,gold,Gold,-2,-8,Aligned,4031.4,rebuilt
+2026-10-29,jp,JP225 (Nikkei),2,2,Aligned,64659.5,rebuilt
+2026-10-29,ndx,USTEC (Nasdaq 100),4,2,Aligned,29402.5,rebuilt
+2026-10-29,rut,US2000 (Russell 2000),3,4,Aligned,2859.22,rebuilt
+2026-10-29,silver,Silver,-5,-10,Aligned,52.19,rebuilt
+2026-10-29,sp,US500 (S&P 500),4,6,Aligned,7720.39,rebuilt
+2026-10-29,uk,UK100 (FTSE 100),2,6,Aligned,10722.1,rebuilt
+2026-10-29,usdjpy,USDJPY,-2,-2,Aligned,157.83,rebuilt
+2026-10-29,wti,WTI crude,-2,10,Conflict,102,rebuilt
+2026-10-30,audusd,AUDUSD,-2,-2,Aligned,0.7027,rebuilt
+2026-10-30,brent,Brent crude,-2,8,Conflict,117.64,rebuilt
+2026-10-30,btc,Bitcoin,0,-2,Trend only,77198.2,rebuilt
+2026-10-30,de,DE40 (DAX),0,8,Trend only,25818.2,rebuilt
+2026-10-30,dow,US30 (Dow),4,2,Aligned,51770.3,rebuilt
+2026-10-30,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6131.31,rebuilt
+2026-10-30,eurusd,EURUSD,-2,-6,Aligned,1.11828,rebuilt
+2026-10-30,gbpusd,GBPUSD,-5,-6,Aligned,1.33786,rebuilt
+2026-10-30,gold,Gold,-2,-10,Aligned,3898.9,rebuilt
+2026-10-30,jp,JP225 (Nikkei),2,0,Macro only,63290.1,rebuilt
+2026-10-30,ndx,USTEC (Nasdaq 100),4,-2,Conflict,28384.8,rebuilt
+2026-10-30,rut,US2000 (Russell 2000),3,2,Aligned,2811.84,rebuilt
+2026-10-30,silver,Silver,-3,-10,Aligned,49.1,rebuilt
+2026-10-30,sp,US500 (S&P 500),4,2,Aligned,7580.07,rebuilt
+2026-10-30,uk,UK100 (FTSE 100),0,6,Trend only,10729.8,rebuilt
+2026-10-30,usdjpy,USDJPY,0,0,Neutral,157.8,rebuilt
+2026-10-30,wti,WTI crude,-2,8,Conflict,104.12,rebuilt
+2026-11-02,audusd,AUDUSD,0,-2,Trend only,0.70288,rebuilt
+2026-11-02,brent,Brent crude,0,6,Trend only,104.77,rebuilt
+2026-11-02,btc,Bitcoin,2,-2,Conflict,76677.3,rebuilt
+2026-11-02,de,DE40 (DAX),0,8,Trend only,25981.1,rebuilt
+2026-11-02,dow,US30 (Dow),4,2,Aligned,51984,rebuilt
+2026-11-02,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6176.06,rebuilt
+2026-11-02,eurusd,EURUSD,2,-6,Conflict,1.11569,rebuilt
+2026-11-02,gbpusd,GBPUSD,0,-2,Trend only,1.33856,rebuilt
+2026-11-02,gold,Gold,0,-10,Trend only,3969.6,rebuilt
+2026-11-02,jp,JP225 (Nikkei),2,0,Macro only,63081.9,rebuilt
+2026-11-02,ndx,USTEC (Nasdaq 100),4,-2,Conflict,27989.8,rebuilt
+2026-11-02,rut,US2000 (Russell 2000),3,2,Aligned,2805.88,rebuilt
+2026-11-02,silver,Silver,-2,-10,Aligned,50.72,rebuilt
+2026-11-02,sp,US500 (S&P 500),4,0,Macro only,7541.4,rebuilt
+2026-11-02,uk,UK100 (FTSE 100),0,6,Trend only,10761.3,rebuilt
+2026-11-02,usdjpy,USDJPY,-5,-2,Aligned,157.68,rebuilt
+2026-11-02,wti,WTI crude,0,6,Trend only,96.46,rebuilt
+2026-11-03,audusd,AUDUSD,-2,-2,Aligned,0.69999,rebuilt
+2026-11-03,brent,Brent crude,0,2,Trend only,103.6,rebuilt
+2026-11-03,btc,Bitcoin,2,0,Macro only,77345.1,rebuilt
+2026-11-03,de,DE40 (DAX),0,6,Trend only,25864.6,rebuilt
+2026-11-03,dow,US30 (Dow),4,2,Aligned,51786.7,rebuilt
+2026-11-03,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6144.56,rebuilt
+2026-11-03,eurusd,EURUSD,2,-6,Conflict,1.11921,rebuilt
+2026-11-03,gbpusd,GBPUSD,0,-2,Trend only,1.34099,rebuilt
+2026-11-03,gold,Gold,0,-10,Trend only,3940.4,rebuilt
+2026-11-03,jp,JP225 (Nikkei),2,0,Macro only,63081.9,rebuilt
+2026-11-03,ndx,USTEC (Nasdaq 100),4,-2,Conflict,28180.3,rebuilt
+2026-11-03,rut,US2000 (Russell 2000),3,2,Aligned,2812.45,rebuilt
+2026-11-03,silver,Silver,-2,-10,Aligned,49.59,rebuilt
+2026-11-03,sp,US500 (S&P 500),4,-2,Conflict,7568.92,rebuilt
+2026-11-03,uk,UK100 (FTSE 100),-2,2,Conflict,10638.4,rebuilt
+2026-11-03,usdjpy,USDJPY,-5,-2,Aligned,157.91,rebuilt
+2026-11-03,wti,WTI crude,0,6,Trend only,96.09,rebuilt
+2026-11-04,audusd,AUDUSD,-2,-4,Aligned,0.69684,rebuilt
+2026-11-04,brent,Brent crude,-2,-2,Aligned,94.62,rebuilt
+2026-11-04,btc,Bitcoin,0,4,Trend only,80405.3,rebuilt
+2026-11-04,de,DE40 (DAX),-2,10,Conflict,26437.7,rebuilt
+2026-11-04,dow,US30 (Dow),2,10,Aligned,53356.1,rebuilt
+2026-11-04,eu,EU50 (Euro Stoxx 50),-2,8,Conflict,6265.71,rebuilt
+2026-11-04,eurusd,EURUSD,2,-6,Conflict,1.12072,rebuilt
+2026-11-04,gbpusd,GBPUSD,0,4,Trend only,1.34342,rebuilt
+2026-11-04,gold,Gold,-2,-6,Aligned,4073,rebuilt
+2026-11-04,jp,JP225 (Nikkei),0,-2,Trend only,62188.6,rebuilt
+2026-11-04,ndx,USTEC (Nasdaq 100),2,-2,Conflict,28437.2,rebuilt
+2026-11-04,rut,US2000 (Russell 2000),2,6,Aligned,2856.95,rebuilt
+2026-11-04,silver,Silver,-2,-10,Aligned,52.12,rebuilt
+2026-11-04,sp,US500 (S&P 500),2,2,Aligned,7688.62,rebuilt
+2026-11-04,uk,UK100 (FTSE 100),-3,8,Conflict,10829.2,rebuilt
+2026-11-04,usdjpy,USDJPY,-5,-2,Aligned,158.47,rebuilt
+2026-11-04,wti,WTI crude,-2,0,Macro only,88.12,rebuilt
+2026-11-05,audusd,AUDUSD,-5,-8,Aligned,0.70043,rebuilt
+2026-11-05,brent,Brent crude,-3,-2,Aligned,98.29,rebuilt
+2026-11-05,btc,Bitcoin,-2,-2,Aligned,75942.1,rebuilt
+2026-11-05,de,DE40 (DAX),-4,8,Conflict,26325,rebuilt
+2026-11-05,dow,US30 (Dow),0,0,Neutral,51523.1,rebuilt
+2026-11-05,eu,EU50 (Euro Stoxx 50),-4,2,Conflict,6231.54,rebuilt
+2026-11-05,eurusd,EURUSD,0,-6,Trend only,1.12349,rebuilt
+2026-11-05,gbpusd,GBPUSD,-2,6,Conflict,1.34771,rebuilt
+2026-11-05,gold,Gold,-2,-4,Aligned,4113.5,rebuilt
+2026-11-05,jp,JP225 (Nikkei),-2,-6,Aligned,61077.9,rebuilt
+2026-11-05,ndx,USTEC (Nasdaq 100),0,-6,Trend only,26629.8,rebuilt
+2026-11-05,rut,US2000 (Russell 2000),2,-4,Conflict,2729.89,rebuilt
+2026-11-05,silver,Silver,-5,-8,Aligned,52.23,rebuilt
+2026-11-05,sp,US500 (S&P 500),0,-2,Trend only,7353.73,rebuilt
+2026-11-05,uk,UK100 (FTSE 100),-5,8,Conflict,10782.7,rebuilt
+2026-11-05,usdjpy,USDJPY,-8,-2,Aligned,158.36,rebuilt
+2026-11-05,wti,WTI crude,-3,0,Macro only,90.52,rebuilt
+2026-11-06,audusd,AUDUSD,-5,-8,Aligned,0.69311,rebuilt
+2026-11-06,brent,Brent crude,-7,-2,Aligned,98.32,rebuilt
+2026-11-06,btc,Bitcoin,-5,-2,Aligned,75746.9,rebuilt
+2026-11-06,de,DE40 (DAX),-8,6,Conflict,25820.4,rebuilt
+2026-11-06,dow,US30 (Dow),-2,2,Conflict,51285.7,rebuilt
+2026-11-06,eu,EU50 (Euro Stoxx 50),-8,2,Conflict,6170.49,rebuilt
+2026-11-06,eurusd,EURUSD,-2,-6,Aligned,1.12283,rebuilt
+2026-11-06,gbpusd,GBPUSD,0,4,Trend only,1.34561,rebuilt
+2026-11-06,gold,Gold,-5,-6,Aligned,4074.9,rebuilt
+2026-11-06,jp,JP225 (Nikkei),-4,-6,Aligned,57434.8,rebuilt
+2026-11-06,ndx,USTEC (Nasdaq 100),-2,-6,Aligned,26990,rebuilt
+2026-11-06,rut,US2000 (Russell 2000),0,-4,Trend only,2754.11,rebuilt
+2026-11-06,silver,Silver,-7,-6,Aligned,51.8,rebuilt
+2026-11-06,sp,US500 (S&P 500),-2,-2,Aligned,7376.86,rebuilt
+2026-11-06,uk,UK100 (FTSE 100),-7,2,Conflict,10673.9,rebuilt
+2026-11-06,usdjpy,USDJPY,-2,-2,Aligned,157.5,rebuilt
+2026-11-06,wti,WTI crude,-7,0,Macro only,90.83,rebuilt
+2026-11-09,audusd,AUDUSD,-2,-10,Aligned,0.68687,rebuilt
+2026-11-09,brent,Brent crude,0,-6,Trend only,92.57,rebuilt
+2026-11-09,btc,Bitcoin,2,-2,Conflict,75223.1,rebuilt
+2026-11-09,de,DE40 (DAX),0,8,Trend only,26267.2,rebuilt
+2026-11-09,dow,US30 (Dow),4,6,Aligned,52389.8,rebuilt
+2026-11-09,eu,EU50 (Euro Stoxx 50),0,8,Trend only,6290.45,rebuilt
+2026-11-09,eurusd,EURUSD,0,-6,Trend only,1.11473,rebuilt
+2026-11-09,gbpusd,GBPUSD,2,-6,Conflict,1.33604,rebuilt
+2026-11-09,gold,Gold,-2,-4,Aligned,4114.5,rebuilt
+2026-11-09,jp,JP225 (Nikkei),2,-6,Conflict,58775.5,rebuilt
+2026-11-09,ndx,USTEC (Nasdaq 100),4,-4,Conflict,27907.6,rebuilt
+2026-11-09,rut,US2000 (Russell 2000),3,6,Aligned,2840.81,rebuilt
+2026-11-09,silver,Silver,-2,-6,Aligned,52.56,rebuilt
+2026-11-09,sp,US500 (S&P 500),4,0,Macro only,7549.94,rebuilt
+2026-11-09,uk,UK100 (FTSE 100),-3,6,Conflict,10782.9,rebuilt
+2026-11-09,usdjpy,USDJPY,0,-2,Trend only,158.29,rebuilt
+2026-11-09,wti,WTI crude,0,-6,Trend only,86.85,rebuilt
+2026-11-10,audusd,AUDUSD,-2,-8,Aligned,0.69212,rebuilt
+2026-11-10,brent,Brent crude,-2,-6,Aligned,91.49,rebuilt
+2026-11-10,btc,Bitcoin,0,-2,Trend only,73720.1,rebuilt
+2026-11-10,de,DE40 (DAX),-2,10,Conflict,26347.5,rebuilt
+2026-11-10,dow,US30 (Dow),4,6,Aligned,52231.9,rebuilt
+2026-11-10,eu,EU50 (Euro Stoxx 50),-2,8,Conflict,6327.87,rebuilt
+2026-11-10,eurusd,EURUSD,-2,-6,Aligned,1.12225,rebuilt
+2026-11-10,gbpusd,GBPUSD,0,4,Trend only,1.34418,rebuilt
+2026-11-10,gold,Gold,-5,-6,Aligned,4030.2,rebuilt
+2026-11-10,jp,JP225 (Nikkei),2,-6,Conflict,60459.6,rebuilt
+2026-11-10,ndx,USTEC (Nasdaq 100),4,-6,Conflict,27740.8,rebuilt
+2026-11-10,rut,US2000 (Russell 2000),3,2,Aligned,2821.38,rebuilt
+2026-11-10,silver,Silver,-3,-6,Aligned,51.1,rebuilt
+2026-11-10,sp,US500 (S&P 500),4,0,Macro only,7520.93,rebuilt
+2026-11-10,uk,UK100 (FTSE 100),-3,6,Conflict,10751.6,rebuilt
+2026-11-10,usdjpy,USDJPY,2,-2,Conflict,157.98,rebuilt
+2026-11-10,wti,WTI crude,-2,-6,Aligned,86.04,rebuilt
+2026-11-11,audusd,AUDUSD,-3,-10,Aligned,0.68696,rebuilt
+2026-11-11,brent,Brent crude,-3,-6,Aligned,92.76,rebuilt
+2026-11-11,btc,Bitcoin,-2,-2,Aligned,73964.5,rebuilt
+2026-11-11,de,DE40 (DAX),-2,8,Conflict,26662.8,rebuilt
+2026-11-11,dow,US30 (Dow),4,4,Aligned,52486.5,rebuilt
+2026-11-11,eu,EU50 (Euro Stoxx 50),-2,10,Conflict,6393.39,rebuilt
+2026-11-11,eurusd,EURUSD,-5,-6,Aligned,1.11689,rebuilt
+2026-11-11,gbpusd,GBPUSD,-2,-6,Aligned,1.33486,rebuilt
+2026-11-11,gold,Gold,-8,-8,Aligned,4000.5,rebuilt
+2026-11-11,jp,JP225 (Nikkei),2,-6,Conflict,61248.6,rebuilt
+2026-11-11,ndx,USTEC (Nasdaq 100),4,0,Macro only,28374.2,rebuilt
+2026-11-11,rut,US2000 (Russell 2000),3,8,Aligned,2846.26,rebuilt
+2026-11-11,silver,Silver,-3,-8,Aligned,51.88,rebuilt
+2026-11-11,sp,US500 (S&P 500),4,2,Aligned,7619.38,rebuilt
+2026-11-11,uk,UK100 (FTSE 100),-2,6,Conflict,10835.5,rebuilt
+2026-11-11,usdjpy,USDJPY,5,2,Aligned,158.71,rebuilt
+2026-11-11,wti,WTI crude,-3,-6,Aligned,86.53,rebuilt
+2026-11-12,audusd,AUDUSD,-3,-10,Aligned,0.68428,rebuilt
+2026-11-12,brent,Brent crude,-3,-2,Aligned,95.82,rebuilt
+2026-11-12,btc,Bitcoin,-2,-6,Aligned,71343,rebuilt
+2026-11-12,de,DE40 (DAX),-2,10,Conflict,26771.9,rebuilt
+2026-11-12,dow,US30 (Dow),4,8,Aligned,52297.1,rebuilt
+2026-11-12,eu,EU50 (Euro Stoxx 50),-2,10,Conflict,6398.98,rebuilt
+2026-11-12,eurusd,EURUSD,-5,-8,Aligned,1.10952,rebuilt
+2026-11-12,gbpusd,GBPUSD,-2,-8,Aligned,1.32767,rebuilt
+2026-11-12,gold,Gold,-8,-10,Aligned,3885.3,rebuilt
+2026-11-12,jp,JP225 (Nikkei),2,-4,Conflict,60819.4,rebuilt
+2026-11-12,ndx,USTEC (Nasdaq 100),4,2,Aligned,28289.2,rebuilt
+2026-11-12,rut,US2000 (Russell 2000),3,0,Macro only,2799.06,rebuilt
+2026-11-12,silver,Silver,-5,-10,Aligned,49.97,rebuilt
+2026-11-12,sp,US500 (S&P 500),4,4,Aligned,7592.4,rebuilt
+2026-11-12,uk,UK100 (FTSE 100),-3,6,Conflict,10863.1,rebuilt
+2026-11-12,usdjpy,USDJPY,5,4,Aligned,159.73,rebuilt
+2026-11-12,wti,WTI crude,-3,-2,Aligned,88.74,rebuilt
+2026-11-13,audusd,AUDUSD,-2,-10,Aligned,0.68069,rebuilt
+2026-11-13,brent,Brent crude,-2,-2,Aligned,95.84,rebuilt
+2026-11-13,btc,Bitcoin,0,-6,Trend only,68249.3,rebuilt
+2026-11-13,de,DE40 (DAX),0,10,Trend only,26750,rebuilt
+2026-11-13,dow,US30 (Dow),6,8,Aligned,52347.6,rebuilt
+2026-11-13,eu,EU50 (Euro Stoxx 50),0,8,Trend only,6386.86,rebuilt
+2026-11-13,eurusd,EURUSD,-5,-8,Aligned,1.10502,rebuilt
+2026-11-13,gbpusd,GBPUSD,-2,-8,Aligned,1.32314,rebuilt
+2026-11-13,gold,Gold,-2,-10,Aligned,3886.3,rebuilt
+2026-11-13,jp,JP225 (Nikkei),4,-2,Conflict,61142.3,rebuilt
+2026-11-13,ndx,USTEC (Nasdaq 100),6,-2,Conflict,27943.7,rebuilt
+2026-11-13,rut,US2000 (Russell 2000),3,-2,Conflict,2790.49,rebuilt
+2026-11-13,silver,Silver,-5,-10,Aligned,49.03,rebuilt
+2026-11-13,sp,US500 (S&P 500),6,4,Aligned,7561.67,rebuilt
+2026-11-13,uk,UK100 (FTSE 100),-2,8,Conflict,10902.6,rebuilt
+2026-11-13,usdjpy,USDJPY,5,4,Aligned,159.88,rebuilt
+2026-11-13,wti,WTI crude,-2,-2,Aligned,88.56,rebuilt
+2026-11-16,audusd,AUDUSD,-3,-10,Aligned,0.6779,rebuilt
+2026-11-16,brent,Brent crude,-3,-4,Aligned,92.44,rebuilt
+2026-11-16,btc,Bitcoin,-2,-6,Aligned,64855.8,rebuilt
+2026-11-16,de,DE40 (DAX),0,8,Trend only,26598.6,rebuilt
+2026-11-16,dow,US30 (Dow),4,2,Aligned,51608.2,rebuilt
+2026-11-16,eu,EU50 (Euro Stoxx 50),0,8,Trend only,6348.35,rebuilt
+2026-11-16,eurusd,EURUSD,-5,-10,Aligned,1.10249,rebuilt
+2026-11-16,gbpusd,GBPUSD,-2,-8,Aligned,1.32165,rebuilt
+2026-11-16,gold,Gold,-2,-10,Aligned,3853,rebuilt
+2026-11-16,jp,JP225 (Nikkei),4,-2,Conflict,59662,rebuilt
+2026-11-16,ndx,USTEC (Nasdaq 100),4,-6,Conflict,27197.2,rebuilt
+2026-11-16,rut,US2000 (Russell 2000),2,-4,Conflict,2742.94,rebuilt
+2026-11-16,silver,Silver,-5,-10,Aligned,46.78,rebuilt
+2026-11-16,sp,US500 (S&P 500),4,-2,Conflict,7416.59,rebuilt
+2026-11-16,uk,UK100 (FTSE 100),-3,6,Conflict,10881.6,rebuilt
+2026-11-16,usdjpy,USDJPY,5,4,Aligned,159.78,rebuilt
+2026-11-16,wti,WTI crude,-3,-4,Aligned,85.72,rebuilt
+2026-11-17,audusd,AUDUSD,-7,-10,Aligned,0.67373,rebuilt
+2026-11-17,brent,Brent crude,-7,-2,Aligned,93.14,rebuilt
+2026-11-17,btc,Bitcoin,-5,-6,Aligned,64893.9,rebuilt
+2026-11-17,de,DE40 (DAX),-4,6,Conflict,26045.4,rebuilt
+2026-11-17,dow,US30 (Dow),0,-6,Trend only,50759.4,rebuilt
+2026-11-17,eu,EU50 (Euro Stoxx 50),-4,0,Macro only,6212.11,rebuilt
+2026-11-17,eurusd,EURUSD,-8,-10,Aligned,1.09982,rebuilt
+2026-11-17,gbpusd,GBPUSD,-5,-8,Aligned,1.31846,rebuilt
+2026-11-17,gold,Gold,-2,-10,Aligned,3864.2,rebuilt
+2026-11-17,jp,JP225 (Nikkei),0,-6,Trend only,58860.4,rebuilt
+2026-11-17,ndx,USTEC (Nasdaq 100),0,-6,Trend only,27001.8,rebuilt
+2026-11-17,rut,US2000 (Russell 2000),-2,-4,Aligned,2701.87,rebuilt
+2026-11-17,silver,Silver,-8,-10,Aligned,47.29,rebuilt
+2026-11-17,sp,US500 (S&P 500),0,-6,Trend only,7340.53,rebuilt
+2026-11-17,uk,UK100 (FTSE 100),-5,2,Conflict,10689.9,rebuilt
+2026-11-17,usdjpy,USDJPY,2,4,Aligned,159.52,rebuilt
+2026-11-17,wti,WTI crude,-7,-4,Aligned,86.01,rebuilt
+2026-11-18,audusd,AUDUSD,-7,-10,Aligned,0.67398,rebuilt
+2026-11-18,brent,Brent crude,-7,-4,Aligned,91.95,rebuilt
+2026-11-18,btc,Bitcoin,-5,-6,Aligned,62987.3,rebuilt
+2026-11-18,de,DE40 (DAX),-4,4,Conflict,25736.2,rebuilt
+2026-11-18,dow,US30 (Dow),0,-6,Trend only,50198.2,rebuilt
+2026-11-18,eu,EU50 (Euro Stoxx 50),-4,0,Macro only,6154.39,rebuilt
+2026-11-18,eurusd,EURUSD,-8,-10,Aligned,1.09929,rebuilt
+2026-11-18,gbpusd,GBPUSD,-5,-8,Aligned,1.3205,rebuilt
+2026-11-18,gold,Gold,-2,-10,Aligned,3741.9,rebuilt
+2026-11-18,jp,JP225 (Nikkei),-2,-6,Aligned,59024.3,rebuilt
+2026-11-18,ndx,USTEC (Nasdaq 100),0,-6,Trend only,27116.3,rebuilt
+2026-11-18,rut,US2000 (Russell 2000),-2,-8,Aligned,2714.31,rebuilt
+2026-11-18,silver,Silver,-8,-10,Aligned,45,rebuilt
+2026-11-18,sp,US500 (S&P 500),0,-6,Trend only,7323.63,rebuilt
+2026-11-18,uk,UK100 (FTSE 100),-7,-4,Aligned,10551.2,rebuilt
+2026-11-18,usdjpy,USDJPY,2,2,Aligned,159.5,rebuilt
+2026-11-18,wti,WTI crude,-7,-6,Aligned,83.26,rebuilt
+2026-11-19,audusd,AUDUSD,-5,-10,Aligned,0.67128,rebuilt
+2026-11-19,brent,Brent crude,-7,-6,Aligned,91.98,rebuilt
+2026-11-19,btc,Bitcoin,-5,-6,Aligned,61901.8,rebuilt
+2026-11-19,de,DE40 (DAX),-4,0,Macro only,25463.8,rebuilt
+2026-11-19,dow,US30 (Dow),0,-6,Trend only,49097.1,rebuilt
+2026-11-19,eu,EU50 (Euro Stoxx 50),-4,-4,Aligned,6113.86,rebuilt
+2026-11-19,eurusd,EURUSD,-5,-10,Aligned,1.0972,rebuilt
+2026-11-19,gbpusd,GBPUSD,-2,-10,Aligned,1.31467,rebuilt
+2026-11-19,gold,Gold,-2,-10,Aligned,3685.5,rebuilt
+2026-11-19,jp,JP225 (Nikkei),-2,-6,Aligned,59444.2,rebuilt
+2026-11-19,ndx,USTEC (Nasdaq 100),0,-6,Trend only,26517,rebuilt
+2026-11-19,rut,US2000 (Russell 2000),0,-10,Trend only,2655.11,rebuilt
+2026-11-19,silver,Silver,-8,-10,Aligned,44.32,rebuilt
+2026-11-19,sp,US500 (S&P 500),0,-6,Trend only,7175.83,rebuilt
+2026-11-19,uk,UK100 (FTSE 100),-5,-4,Aligned,10452.7,rebuilt
+2026-11-19,usdjpy,USDJPY,0,2,Trend only,159.38,rebuilt
+2026-11-19,wti,WTI crude,-7,-6,Aligned,83.21,rebuilt
+2026-11-20,audusd,AUDUSD,-7,-10,Aligned,0.66562,rebuilt
+2026-11-20,brent,Brent crude,-8,-6,Aligned,92.57,rebuilt
+2026-11-20,btc,Bitcoin,-5,-6,Aligned,58799,rebuilt
+2026-11-20,de,DE40 (DAX),-6,-4,Aligned,24802.8,rebuilt
+2026-11-20,dow,US30 (Dow),-2,-6,Aligned,48147.3,rebuilt
+2026-11-20,eu,EU50 (Euro Stoxx 50),-6,-4,Aligned,5941.95,rebuilt
+2026-11-20,eurusd,EURUSD,-2,-8,Aligned,1.09697,rebuilt
+2026-11-20,gbpusd,GBPUSD,-5,-10,Aligned,1.30864,rebuilt
+2026-11-20,gold,Gold,-8,-10,Aligned,3515.4,rebuilt
+2026-11-20,jp,JP225 (Nikkei),-2,-6,Aligned,56436.7,rebuilt
+2026-11-20,ndx,USTEC (Nasdaq 100),-2,-6,Aligned,25029,rebuilt
+2026-11-20,rut,US2000 (Russell 2000),-2,-10,Aligned,2581.79,rebuilt
+2026-11-20,silver,Silver,-8,-10,Aligned,41.03,rebuilt
+2026-11-20,sp,US500 (S&P 500),-2,-6,Aligned,6910.39,rebuilt
+2026-11-20,uk,UK100 (FTSE 100),-7,-6,Aligned,10346.3,rebuilt
+2026-11-20,usdjpy,USDJPY,0,4,Trend only,159.71,rebuilt
+2026-11-20,wti,WTI crude,-8,-6,Aligned,83.98,rebuilt
+2026-11-23,audusd,AUDUSD,-7,-10,Aligned,0.66409,rebuilt
+2026-11-23,brent,Brent crude,-8,-6,Aligned,89.37,rebuilt
+2026-11-23,btc,Bitcoin,-3,-6,Aligned,61211,rebuilt
+2026-11-23,de,DE40 (DAX),-6,0,Macro only,25337.3,rebuilt
+2026-11-23,dow,US30 (Dow),-2,-6,Aligned,49595.3,rebuilt
+2026-11-23,eu,EU50 (Euro Stoxx 50),-6,-4,Aligned,6074.47,rebuilt
+2026-11-23,eurusd,EURUSD,-2,-8,Aligned,1.09715,rebuilt
+2026-11-23,gbpusd,GBPUSD,-5,-10,Aligned,1.30947,rebuilt
+2026-11-23,gold,Gold,-5,-10,Aligned,3651.4,rebuilt
+2026-11-23,jp,JP225 (Nikkei),-2,-6,Aligned,56436.7,rebuilt
+2026-11-23,ndx,USTEC (Nasdaq 100),-2,-6,Aligned,26746.1,rebuilt
+2026-11-23,rut,US2000 (Russell 2000),0,-10,Trend only,2669.66,rebuilt
+2026-11-23,silver,Silver,-7,-10,Aligned,43.15,rebuilt
+2026-11-23,sp,US500 (S&P 500),-2,-6,Aligned,7237.17,rebuilt
+2026-11-23,uk,UK100 (FTSE 100),-7,-4,Aligned,10480.8,rebuilt
+2026-11-23,usdjpy,USDJPY,0,2,Trend only,158.93,rebuilt
+2026-11-23,wti,WTI crude,-8,-6,Aligned,80.17,rebuilt
+2026-11-24,audusd,AUDUSD,-7,-10,Aligned,0.66297,rebuilt
+2026-11-24,brent,Brent crude,-8,-6,Aligned,91.4,rebuilt
+2026-11-24,btc,Bitcoin,-3,-6,Aligned,59747.8,rebuilt
+2026-11-24,de,DE40 (DAX),-6,0,Macro only,25017.8,rebuilt
+2026-11-24,dow,US30 (Dow),-2,-4,Aligned,50018.7,rebuilt
+2026-11-24,eu,EU50 (Euro Stoxx 50),-6,-4,Aligned,6003.76,rebuilt
+2026-11-24,eurusd,EURUSD,-2,-10,Aligned,1.09081,rebuilt
+2026-11-24,gbpusd,GBPUSD,-5,-10,Aligned,1.30348,rebuilt
+2026-11-24,gold,Gold,-5,-10,Aligned,3561.9,rebuilt
+2026-11-24,jp,JP225 (Nikkei),-2,-6,Aligned,58644.6,rebuilt
+2026-11-24,ndx,USTEC (Nasdaq 100),-2,-6,Aligned,26214.2,rebuilt
+2026-11-24,rut,US2000 (Russell 2000),0,-8,Trend only,2684.94,rebuilt
+2026-11-24,silver,Silver,-7,-10,Aligned,40.76,rebuilt
+2026-11-24,sp,US500 (S&P 500),-2,-6,Aligned,7201.09,rebuilt
+2026-11-24,uk,UK100 (FTSE 100),-7,-4,Aligned,10467.1,rebuilt
+2026-11-24,usdjpy,USDJPY,0,2,Trend only,159.01,rebuilt
+2026-11-24,wti,WTI crude,-8,-6,Aligned,82.05,rebuilt
+2026-11-25,audusd,AUDUSD,-7,-10,Aligned,0.6634,rebuilt
+2026-11-25,brent,Brent crude,-7,-2,Aligned,94.61,rebuilt
+2026-11-25,btc,Bitcoin,-3,-2,Aligned,60378.2,rebuilt
+2026-11-25,de,DE40 (DAX),-6,-6,Aligned,24702.1,rebuilt
+2026-11-25,dow,US30 (Dow),-2,-4,Aligned,50182.9,rebuilt
+2026-11-25,eu,EU50 (Euro Stoxx 50),-6,-6,Aligned,5894.46,rebuilt
+2026-11-25,eurusd,EURUSD,-2,-8,Aligned,1.09623,rebuilt
+2026-11-25,gbpusd,GBPUSD,-5,-6,Aligned,1.31118,rebuilt
+2026-11-25,gold,Gold,-5,-10,Aligned,3535.8,rebuilt
+2026-11-25,jp,JP225 (Nikkei),-4,-6,Aligned,57011.6,rebuilt
+2026-11-25,ndx,USTEC (Nasdaq 100),-2,-6,Aligned,26046.9,rebuilt
+2026-11-25,rut,US2000 (Russell 2000),0,-8,Trend only,2704.06,rebuilt
+2026-11-25,silver,Silver,-7,-10,Aligned,40.05,rebuilt
+2026-11-25,sp,US500 (S&P 500),-2,-6,Aligned,7182.78,rebuilt
+2026-11-25,uk,UK100 (FTSE 100),-7,-2,Aligned,10426.9,rebuilt
+2026-11-25,usdjpy,USDJPY,0,2,Trend only,159.26,rebuilt
+2026-11-25,wti,WTI crude,-7,-4,Aligned,83.68,rebuilt
+2026-11-26,audusd,AUDUSD,-7,-10,Aligned,0.66279,rebuilt
+2026-11-26,brent,Brent crude,-7,-2,Aligned,94.61,rebuilt
+2026-11-26,btc,Bitcoin,-3,-4,Aligned,60494.7,rebuilt
+2026-11-26,de,DE40 (DAX),-6,0,Macro only,25215.5,rebuilt
+2026-11-26,dow,US30 (Dow),-2,-4,Aligned,50182.9,rebuilt
+2026-11-26,eu,EU50 (Euro Stoxx 50),-6,-6,Aligned,6014.74,rebuilt
+2026-11-26,eurusd,EURUSD,-2,-8,Aligned,1.09701,rebuilt
+2026-11-26,gbpusd,GBPUSD,-5,-8,Aligned,1.3113,rebuilt
+2026-11-26,gold,Gold,-5,-10,Aligned,3535.8,rebuilt
+2026-11-26,jp,JP225 (Nikkei),-4,-6,Aligned,57499.2,rebuilt
+2026-11-26,ndx,USTEC (Nasdaq 100),-2,-6,Aligned,26046.9,rebuilt
+2026-11-26,rut,US2000 (Russell 2000),0,-8,Trend only,2704.06,rebuilt
+2026-11-26,silver,Silver,-7,-10,Aligned,40.05,rebuilt
+2026-11-26,sp,US500 (S&P 500),-2,-6,Aligned,7182.78,rebuilt
+2026-11-26,uk,UK100 (FTSE 100),-7,2,Conflict,10609.3,rebuilt
+2026-11-26,usdjpy,USDJPY,0,2,Trend only,159.21,rebuilt
+2026-11-26,wti,WTI crude,-7,-4,Aligned,83.68,rebuilt
+2026-11-27,audusd,AUDUSD,-2,-8,Aligned,0.6636,rebuilt
+2026-11-27,brent,Brent crude,-3,2,Conflict,95.44,rebuilt
+2026-11-27,btc,Bitcoin,0,-6,Trend only,59866.4,rebuilt
+2026-11-27,de,DE40 (DAX),-2,4,Conflict,25441.2,rebuilt
+2026-11-27,dow,US30 (Dow),2,0,Macro only,50774.9,rebuilt
+2026-11-27,eu,EU50 (Euro Stoxx 50),-2,0,Macro only,6089.2,rebuilt
+2026-11-27,eurusd,EURUSD,2,-8,Conflict,1.09721,rebuilt
+2026-11-27,gbpusd,GBPUSD,0,-8,Trend only,1.31074,rebuilt
+2026-11-27,gold,Gold,-2,-8,Aligned,3639.6,rebuilt
+2026-11-27,jp,JP225 (Nikkei),0,-4,Trend only,58711.1,rebuilt
+2026-11-27,ndx,USTEC (Nasdaq 100),2,-4,Conflict,26726.4,rebuilt
+2026-11-27,rut,US2000 (Russell 2000),3,-6,Conflict,2750.3,rebuilt
+2026-11-27,silver,Silver,-3,-10,Aligned,43.17,rebuilt
+2026-11-27,sp,US500 (S&P 500),2,-2,Conflict,7297.49,rebuilt
+2026-11-27,uk,UK100 (FTSE 100),-3,8,Conflict,10698.8,rebuilt
+2026-11-27,usdjpy,USDJPY,-2,2,Conflict,159.28,rebuilt
+2026-11-27,wti,WTI crude,-3,-4,Aligned,83.08,rebuilt
+2026-11-30,audusd,AUDUSD,-2,-8,Aligned,0.66477,rebuilt
+2026-11-30,brent,Brent crude,-2,2,Conflict,95.66,rebuilt
+2026-11-30,btc,Bitcoin,0,-4,Trend only,59535.7,rebuilt
+2026-11-30,de,DE40 (DAX),0,2,Trend only,25373.7,rebuilt
+2026-11-30,dow,US30 (Dow),4,4,Aligned,50823.7,rebuilt
+2026-11-30,eu,EU50 (Euro Stoxx 50),0,-2,Trend only,6092.09,rebuilt
+2026-11-30,eurusd,EURUSD,0,-8,Trend only,1.09333,rebuilt
+2026-11-30,gbpusd,GBPUSD,-2,-8,Aligned,1.30965,rebuilt
+2026-11-30,gold,Gold,-2,-6,Aligned,3665.8,rebuilt
+2026-11-30,jp,JP225 (Nikkei),2,-2,Conflict,60070.8,rebuilt
+2026-11-30,ndx,USTEC (Nasdaq 100),4,-2,Conflict,27065.4,rebuilt
+2026-11-30,rut,US2000 (Russell 2000),3,-4,Conflict,2751.26,rebuilt
+2026-11-30,silver,Silver,-5,-6,Aligned,42.92,rebuilt
+2026-11-30,sp,US500 (S&P 500),4,-2,Conflict,7344.73,rebuilt
+2026-11-30,uk,UK100 (FTSE 100),-2,8,Conflict,10695.2,rebuilt
+2026-11-30,usdjpy,USDJPY,0,2,Trend only,159.56,rebuilt
+2026-11-30,wti,WTI crude,-2,-6,Aligned,82.4,rebuilt
+2026-12-01,audusd,AUDUSD,-3,-8,Aligned,0.66137,rebuilt
+2026-12-01,brent,Brent crude,-2,-2,Aligned,94.79,rebuilt
+2026-12-01,btc,Bitcoin,0,-4,Trend only,59621.6,rebuilt
+2026-12-01,de,DE40 (DAX),0,4,Trend only,25558.8,rebuilt
+2026-12-01,dow,US30 (Dow),4,4,Aligned,50935.3,rebuilt
+2026-12-01,eu,EU50 (Euro Stoxx 50),0,4,Trend only,6137.36,rebuilt
+2026-12-01,eurusd,EURUSD,-2,-8,Aligned,1.08829,rebuilt
+2026-12-01,gbpusd,GBPUSD,-5,-8,Aligned,1.30412,rebuilt
+2026-12-01,gold,Gold,-2,-8,Aligned,3627.7,rebuilt
+2026-12-01,jp,JP225 (Nikkei),4,-2,Conflict,60355.8,rebuilt
+2026-12-01,ndx,USTEC (Nasdaq 100),4,0,Macro only,27523.8,rebuilt
+2026-12-01,rut,US2000 (Russell 2000),3,-4,Conflict,2766.06,rebuilt
+2026-12-01,silver,Silver,-5,-8,Aligned,42.8,rebuilt
+2026-12-01,sp,US500 (S&P 500),4,4,Aligned,7404.2,rebuilt
+2026-12-01,uk,UK100 (FTSE 100),-2,8,Conflict,10785.4,rebuilt
+2026-12-01,usdjpy,USDJPY,2,2,Aligned,159.61,rebuilt
+2026-12-01,wti,WTI crude,-2,-2,Aligned,86.41,rebuilt
+2026-12-02,audusd,AUDUSD,-2,-8,Aligned,0.66229,rebuilt
+2026-12-02,brent,Brent crude,-2,-2,Aligned,95.33,rebuilt
+2026-12-02,btc,Bitcoin,2,-6,Conflict,58868,rebuilt
+2026-12-02,de,DE40 (DAX),2,8,Aligned,25801.2,rebuilt
+2026-12-02,dow,US30 (Dow),6,4,Aligned,51257.3,rebuilt
+2026-12-02,eu,EU50 (Euro Stoxx 50),2,8,Aligned,6210.59,rebuilt
+2026-12-02,eurusd,EURUSD,-2,-10,Aligned,1.08585,rebuilt
+2026-12-02,gbpusd,GBPUSD,-5,-8,Aligned,1.30152,rebuilt
+2026-12-02,gold,Gold,0,-6,Trend only,3679.5,rebuilt
+2026-12-02,jp,JP225 (Nikkei),6,-2,Conflict,60632.7,rebuilt
+2026-12-02,ndx,USTEC (Nasdaq 100),6,0,Macro only,27367.6,rebuilt
+2026-12-02,rut,US2000 (Russell 2000),3,0,Macro only,2781.24,rebuilt
+2026-12-02,silver,Silver,-3,-6,Aligned,44.24,rebuilt
+2026-12-02,sp,US500 (S&P 500),6,4,Aligned,7401.26,rebuilt
+2026-12-02,uk,UK100 (FTSE 100),0,8,Trend only,10924.1,rebuilt
+2026-12-02,usdjpy,USDJPY,2,4,Aligned,160.71,rebuilt
+2026-12-02,wti,WTI crude,-2,-2,Aligned,86.99,rebuilt
+2026-12-03,audusd,AUDUSD,-2,-8,Aligned,0.66358,rebuilt
+2026-12-03,brent,Brent crude,-2,-4,Aligned,92.94,rebuilt
+2026-12-03,btc,Bitcoin,0,-6,Trend only,52760.9,rebuilt
+2026-12-03,de,DE40 (DAX),2,8,Aligned,25812.7,rebuilt
+2026-12-03,dow,US30 (Dow),6,2,Aligned,51156.9,rebuilt
+2026-12-03,eu,EU50 (Euro Stoxx 50),2,8,Aligned,6221.01,rebuilt
+2026-12-03,eurusd,EURUSD,-2,-10,Aligned,1.08441,rebuilt
+2026-12-03,gbpusd,GBPUSD,-5,-8,Aligned,1.30173,rebuilt
+2026-12-03,gold,Gold,-5,-6,Aligned,3770.9,rebuilt
+2026-12-03,jp,JP225 (Nikkei),6,0,Macro only,61609.9,rebuilt
+2026-12-03,ndx,USTEC (Nasdaq 100),6,0,Macro only,27611,rebuilt
+2026-12-03,rut,US2000 (Russell 2000),3,0,Macro only,2778.7,rebuilt
+2026-12-03,silver,Silver,-7,-6,Aligned,45.93,rebuilt
+2026-12-03,sp,US500 (S&P 500),6,2,Aligned,7405.98,rebuilt
+2026-12-03,uk,UK100 (FTSE 100),2,8,Aligned,10926.5,rebuilt
+2026-12-03,usdjpy,USDJPY,2,4,Aligned,160.58,rebuilt
+2026-12-03,wti,WTI crude,-2,-4,Aligned,84.36,rebuilt
+2026-12-04,audusd,AUDUSD,-3,-8,Aligned,0.66204,rebuilt
+2026-12-04,brent,Brent crude,-2,-6,Aligned,91.63,rebuilt
+2026-12-04,btc,Bitcoin,0,-10,Trend only,45358.3,rebuilt
+2026-12-04,de,DE40 (DAX),2,8,Aligned,25917,rebuilt
+2026-12-04,dow,US30 (Dow),6,-2,Conflict,50760.8,rebuilt
+2026-12-04,eu,EU50 (Euro Stoxx 50),2,8,Aligned,6201.54,rebuilt
+2026-12-04,eurusd,EURUSD,-5,-10,Aligned,1.08131,rebuilt
+2026-12-04,gbpusd,GBPUSD,-8,-10,Aligned,1.29658,rebuilt
+2026-12-04,gold,Gold,-8,-6,Aligned,3783.3,rebuilt
+2026-12-04,jp,JP225 (Nikkei),6,0,Macro only,59944.7,rebuilt
+2026-12-04,ndx,USTEC (Nasdaq 100),6,-2,Conflict,26895.4,rebuilt
+2026-12-04,rut,US2000 (Russell 2000),3,-6,Conflict,2772.91,rebuilt
+2026-12-04,silver,Silver,-5,-6,Aligned,45.68,rebuilt
+2026-12-04,sp,US500 (S&P 500),6,-2,Conflict,7297.07,rebuilt
+2026-12-04,uk,UK100 (FTSE 100),0,8,Trend only,10976.3,rebuilt
+2026-12-04,usdjpy,USDJPY,8,6,Aligned,160.93,rebuilt
+2026-12-04,wti,WTI crude,-2,-4,Aligned,83.15,rebuilt
+2026-12-07,audusd,AUDUSD,-5,-10,Aligned,0.65863,rebuilt
+2026-12-07,brent,Brent crude,-3,-6,Aligned,89.89,rebuilt
+2026-12-07,btc,Bitcoin,-2,-10,Aligned,47403.4,rebuilt
+2026-12-07,de,DE40 (DAX),0,8,Trend only,25799.4,rebuilt
+2026-12-07,dow,US30 (Dow),4,-2,Conflict,50420.6,rebuilt
+2026-12-07,eu,EU50 (Euro Stoxx 50),0,8,Trend only,6188.39,rebuilt
+2026-12-07,eurusd,EURUSD,-5,-10,Aligned,1.08216,rebuilt
+2026-12-07,gbpusd,GBPUSD,-8,-10,Aligned,1.29852,rebuilt
+2026-12-07,gold,Gold,-8,-6,Aligned,3784.8,rebuilt
+2026-12-07,jp,JP225 (Nikkei),4,0,Macro only,59623.4,rebuilt
+2026-12-07,ndx,USTEC (Nasdaq 100),4,-4,Conflict,26454.2,rebuilt
+2026-12-07,rut,US2000 (Russell 2000),3,-6,Conflict,2725.26,rebuilt
+2026-12-07,silver,Silver,-5,-6,Aligned,44.63,rebuilt
+2026-12-07,sp,US500 (S&P 500),4,-4,Conflict,7222.54,rebuilt
+2026-12-07,uk,UK100 (FTSE 100),-2,8,Conflict,10976.9,rebuilt
+2026-12-07,usdjpy,USDJPY,8,4,Aligned,160.74,rebuilt
+2026-12-07,wti,WTI crude,-3,-4,Aligned,81.59,rebuilt
+2026-12-08,audusd,AUDUSD,-3,-8,Aligned,0.658,rebuilt
+2026-12-08,brent,Brent crude,-3,-4,Aligned,90.75,rebuilt
+2026-12-08,btc,Bitcoin,-2,-10,Aligned,47297.5,rebuilt
+2026-12-08,de,DE40 (DAX),0,6,Trend only,25759,rebuilt
+2026-12-08,dow,US30 (Dow),4,-4,Conflict,50738.8,rebuilt
+2026-12-08,eu,EU50 (Euro Stoxx 50),0,2,Trend only,6173.87,rebuilt
+2026-12-08,eurusd,EURUSD,-2,-8,Aligned,1.08715,rebuilt
+2026-12-08,gbpusd,GBPUSD,-5,-8,Aligned,1.29983,rebuilt
+2026-12-08,gold,Gold,-8,-6,Aligned,3797.1,rebuilt
+2026-12-08,jp,JP225 (Nikkei),4,-2,Conflict,60012.3,rebuilt
+2026-12-08,ndx,USTEC (Nasdaq 100),4,-6,Conflict,26691.4,rebuilt
+2026-12-08,rut,US2000 (Russell 2000),3,-10,Conflict,2716.49,rebuilt
+2026-12-08,silver,Silver,-5,-6,Aligned,44.92,rebuilt
+2026-12-08,sp,US500 (S&P 500),4,-6,Conflict,7257.08,rebuilt
+2026-12-08,uk,UK100 (FTSE 100),-2,8,Conflict,10951.7,rebuilt
+2026-12-08,usdjpy,USDJPY,5,2,Aligned,160.33,rebuilt
+2026-12-08,wti,WTI crude,-3,-6,Aligned,82.29,rebuilt
+2026-12-09,audusd,AUDUSD,-3,-8,Aligned,0.6577,rebuilt
+2026-12-09,brent,Brent crude,-3,-4,Aligned,89.7,rebuilt
+2026-12-09,btc,Bitcoin,0,-6,Trend only,50420.1,rebuilt
+2026-12-09,de,DE40 (DAX),0,6,Trend only,25975.3,rebuilt
+2026-12-09,dow,US30 (Dow),4,-2,Conflict,50735.2,rebuilt
+2026-12-09,eu,EU50 (Euro Stoxx 50),0,6,Trend only,6210.3,rebuilt
+2026-12-09,eurusd,EURUSD,-2,-8,Aligned,1.0866,rebuilt
+2026-12-09,gbpusd,GBPUSD,-5,-8,Aligned,1.30164,rebuilt
+2026-12-09,gold,Gold,-8,-6,Aligned,3801.8,rebuilt
+2026-12-09,jp,JP225 (Nikkei),4,-4,Conflict,59355,rebuilt
+2026-12-09,ndx,USTEC (Nasdaq 100),4,-6,Conflict,26852.4,rebuilt
+2026-12-09,rut,US2000 (Russell 2000),3,-10,Conflict,2734.86,rebuilt
+2026-12-09,silver,Silver,-3,-6,Aligned,45.47,rebuilt
+2026-12-09,sp,US500 (S&P 500),4,-6,Conflict,7258.07,rebuilt
+2026-12-09,uk,UK100 (FTSE 100),0,6,Trend only,10978.2,rebuilt
+2026-12-09,usdjpy,USDJPY,5,2,Aligned,160.73,rebuilt
+2026-12-09,wti,WTI crude,-3,-6,Aligned,82.01,rebuilt
+2026-12-10,audusd,AUDUSD,-5,-8,Aligned,0.66008,rebuilt
+2026-12-10,brent,Brent crude,-7,-4,Aligned,90.18,rebuilt
+2026-12-10,btc,Bitcoin,-2,-6,Aligned,46876.6,rebuilt
+2026-12-10,de,DE40 (DAX),-4,0,Macro only,25605,rebuilt
+2026-12-10,dow,US30 (Dow),0,-6,Trend only,49148.6,rebuilt
+2026-12-10,eu,EU50 (Euro Stoxx 50),-4,-6,Aligned,6120.96,rebuilt
+2026-12-10,eurusd,EURUSD,-2,-8,Aligned,1.08921,rebuilt
+2026-12-10,gbpusd,GBPUSD,-5,-8,Aligned,1.30504,rebuilt
+2026-12-10,gold,Gold,-5,-8,Aligned,3745.8,rebuilt
+2026-12-10,jp,JP225 (Nikkei),0,-4,Trend only,59814,rebuilt
+2026-12-10,ndx,USTEC (Nasdaq 100),0,-6,Trend only,25980.1,rebuilt
+2026-12-10,rut,US2000 (Russell 2000),2,-10,Conflict,2653.03,rebuilt
+2026-12-10,silver,Silver,-5,-10,Aligned,43.9,rebuilt
+2026-12-10,sp,US500 (S&P 500),0,-6,Trend only,7046.57,rebuilt
+2026-12-10,uk,UK100 (FTSE 100),-5,6,Conflict,10877.3,rebuilt
+2026-12-10,usdjpy,USDJPY,0,2,Trend only,161.09,rebuilt
+2026-12-10,wti,WTI crude,-7,-6,Aligned,81.91,rebuilt
+2026-12-11,audusd,AUDUSD,-2,-10,Aligned,0.64927,rebuilt
+2026-12-11,brent,Brent crude,-5,-6,Aligned,83.04,rebuilt
+2026-12-11,btc,Bitcoin,0,-8,Trend only,46930.4,rebuilt
+2026-12-11,de,DE40 (DAX),-2,-2,Aligned,25315.6,rebuilt
+2026-12-11,dow,US30 (Dow),2,-6,Conflict,48993.9,rebuilt
+2026-12-11,eu,EU50 (Euro Stoxx 50),-2,-6,Aligned,6075.43,rebuilt
+2026-12-11,eurusd,EURUSD,-2,-8,Aligned,1.0791,rebuilt
+2026-12-11,gbpusd,GBPUSD,-2,-8,Aligned,1.29077,rebuilt
+2026-12-11,gold,Gold,2,-8,Conflict,3743.7,rebuilt
+2026-12-11,jp,JP225 (Nikkei),2,-10,Conflict,57564.6,rebuilt
+2026-12-11,ndx,USTEC (Nasdaq 100),2,-6,Conflict,26312.8,rebuilt
+2026-12-11,rut,US2000 (Russell 2000),3,-10,Conflict,2646.16,rebuilt
+2026-12-11,silver,Silver,-3,-10,Aligned,43.68,rebuilt
+2026-12-11,sp,US500 (S&P 500),2,-6,Conflict,7066.17,rebuilt
+2026-12-11,uk,UK100 (FTSE 100),-2,4,Conflict,10790.9,rebuilt
+2026-12-11,usdjpy,USDJPY,-2,2,Conflict,161.37,rebuilt
+2026-12-11,wti,WTI crude,-5,-6,Aligned,77.2,rebuilt
+2026-12-12,audusd,AUDUSD,-2,-10,Aligned,0.6526,live
+2026-12-12,brent,Brent crude,-5,-6,Aligned,83.04,live
+2026-12-12,btc,Bitcoin,0,-8,Trend only,47846.1,live
+2026-12-12,de,DE40 (DAX),-2,-2,Aligned,25315.6,live
+2026-12-12,dow,US30 (Dow),2,-6,Conflict,48993.9,live
+2026-12-12,eu,EU50 (Euro Stoxx 50),-2,-6,Aligned,6075.43,live
+2026-12-12,eurusd,EURUSD,-2,-8,Aligned,1.0791,live
+2026-12-12,gbpusd,GBPUSD,-2,-8,Aligned,1.2918,live
+2026-12-12,gold,Gold,2,-8,Conflict,3743.7,live
+2026-12-12,jp,JP225 (Nikkei),2,-10,Conflict,57564.6,live
+2026-12-12,ndx,USTEC (Nasdaq 100),2,-6,Conflict,26312.8,live
+2026-12-12,rut,US2000 (Russell 2000),3,-10,Conflict,2646.16,live
+2026-12-12,silver,Silver,-3,-10,Aligned,43.68,live
+2026-12-12,sp,US500 (S&P 500),2,-6,Conflict,7066.17,live
+2026-12-12,uk,UK100 (FTSE 100),-2,4,Conflict,10790.9,live
+2026-12-12,usdjpy,USDJPY,-2,2,Conflict,161.37,live
+2026-12-12,wti,WTI crude,-5,-6,Aligned,77.2,live

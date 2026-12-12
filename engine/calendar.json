@@ -1,11 +1,8 @@
 {
  "built": "2026-12-12",
  "warnings": [
-  "fomc: official page not read (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); using checked dates",
-  "jobs: official page not read (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); using checked dates",
-  "cpi: official page not read (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); using checked dates",
-  "ecb: official page not read (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); using checked dates",
-  "boe: official page not read (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); using checked dates"
+  "jobs: official page not read (HTTP Error 403: Forbidden); using checked dates",
+  "cpi: official page not read (HTTP Error 403: Forbidden); using checked dates"
  ],
  "events": [
   {
@@ -394,6 +391,13 @@
    "time": "7:00 PM"
   },
   {
+   "date": "2027-06-10",
+   "name": "ECB decision",
+   "region": "Euro area",
+   "importance": "High",
+   "time": "1:15 PM"
+  },
+  {
    "date": "2027-06-17",
    "name": "Bank of England decision",
    "region": "UK",
@@ -436,6 +440,13 @@
    "time": ""
   },
   {
+   "date": "2027-07-22",
+   "name": "ECB decision",
+   "region": "Euro area",
+   "importance": "High",
+   "time": "1:15 PM"
+  },
+  {
    "date": "2027-07-28",
    "name": "Fed decision",
    "region": "US",
@@ -476,6 +487,13 @@
    "region": "Oil",
    "importance": "Medium",
    "time": ""
+  },
+  {
+   "date": "2027-09-09",
+   "name": "ECB decision",
+   "region": "Euro area",
+   "importance": "High",
+   "time": "1:15 PM"
   },
   {
    "date": "2027-09-15",
@@ -527,6 +545,13 @@
    "time": ""
   },
   {
+   "date": "2027-10-28",
+   "name": "ECB decision",
+   "region": "Euro area",
+   "importance": "High",
+   "time": "1:15 PM"
+  },
+  {
    "date": "2027-10-29",
    "name": "Brent Dec futures expire",
    "region": "Oil",
@@ -574,6 +599,13 @@
    "region": "UK",
    "importance": "High",
    "time": "12:00 PM"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "ECB decision",
+   "region": "Euro area",
+   "importance": "High",
+   "time": "1:15 PM"
   },
   {
    "date": "2027-12-17",
