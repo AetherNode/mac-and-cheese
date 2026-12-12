@@ -8,20 +8,24 @@ Y={l.split('|')[0]:l.split('|')[1] for l in open(K+'data/yahoo_1y.psv').read().s
 need=['GC=F','SI=F','^FTSE','^GDAXI','^STOXX50E','^RUT','CL=F','BZ=F','^GSPC','^NDX','^DJI','^N225','BTC-USD','^VIX','DX-Y.NYB','EURUSD=X','GBPUSD=X','JPY=X','AUDUSD=X','HG=F']
 miss=[s for s in need if s not in Y]
 if miss: sys.exit('Missing Yahoo symbols: '+', '.join(miss))
-pxd=max(Y.values()); lag=[s for s in need if Y[s]<pxd]
+from collections import Counter
+pxd=Counter(Y[s] for s in need).most_common(1)[0][0]  # the date most prices are from
+lag=[s for s in need if Y[s]<pxd]; lead=[s for s in need if Y[s]>pxd]
 def fl(s):
     r=[x for x in csv.reader(open(K+'data/'+s+'.csv'))][1:]; r=[x for x in r if len(x)>1 and x[1] not in ('','.')]; return r[-1][0]
 fd=sorted({fl(s) for s in ['BAMLH0A0HYM2','DFII10','DGS10','T10YIE','DEXUSUK']})
 cot=json.load(open(K+'data/cot_d_088691.json'))[0]['report_date_as_yyyy_mm_dd'][:10]
 eia=json.load(open(K+'eia.json'))
 D=lambda s:dm(datetime.date.fromisoformat(s))
-names={'^N225':'Nikkei','^FTSE':'FTSE','^GDAXI':'DAX','^STOXX50E':'Euro Stoxx'}
-lagtxt=(' ('+', '.join(f"{names.get(s,s)}: {D(Y[s])} close" for s in lag)+')') if lag else ''
+names={'GC=F':'Gold','SI=F':'Silver','^FTSE':'UK100','^GDAXI':'DE40','^STOXX50E':'EU50','^RUT':'US2000','CL=F':'WTI','BZ=F':'Brent','^GSPC':'US500','^NDX':'USTEC','^DJI':'US30','^N225':'JP225','BTC-USD':'Bitcoin','^VIX':'VIX','DX-Y.NYB':'DXY','EURUSD=X':'EURUSD','GBPUSD=X':'GBPUSD','JPY=X':'USDJPY','AUDUSD=X':'AUDUSD','HG=F':'Copper'}
+notes_=[f"{names.get(s,s)}: {D(Y[s])} close" for s in lag]+[f"{names.get(s,s)}: {D(Y[s])}" for s in lead]
+lagtxt=(' ('+', '.join(notes_)+')') if notes_ else ''
+ptxt=f"{now.strftime('%-I:%M %p')} London" if pxd==now.date().isoformat() else f"{D(pxd)} close"
 fred=f"to {D(fd[0])}" if fd[0]==fd[-1] else f"{D(fd[0])} to {D(fd[-1])}"
 meta={"asof_iso":now.astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:00Z'),
 "asof_label":now.strftime('%a ')+str(now.day)+now.strftime(' %b %Y, %-I:%M %p London'),
 "yahoo_label":"live "+dm(now),
-"sources":f"Prices: Yahoo Finance, {now.strftime('%-I:%M %p')} London{lagtxt}. Rates, spreads and dollar: FRED, {fred}. Positioning: CFTC, {D(cot)}. Oil stocks: EIA, week to {eia['week_label']}. Fed odds: CBOT fed funds futures via Yahoo Finance. Calendar: Federal Reserve, BLS, ECB, Bank of England."}
+"sources":f"Prices: Yahoo Finance, {ptxt}{lagtxt}. Rates, spreads and dollar: FRED, {fred}. Positioning: CFTC, {D(cot)}. Oil stocks: EIA, week to {eia['week_label']}. Fed odds: CBOT fed funds futures via Yahoo Finance. Calendar: Federal Reserve, BLS, ECB, Bank of England."}
 json.dump(meta,open(K+'meta.json','w'),indent=1)
 n=json.load(open(K+'news.json')); assert 3<=len(n)<=10 and all(x['headline'] and x['url'].startswith('http') for x in n), 'news.json invalid'
 def opt(script,*args):  # optional steps: a failure is reported, never fatal
