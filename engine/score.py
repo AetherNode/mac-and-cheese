@@ -1,5 +1,5 @@
 import csv, json, datetime, os
-K=os.path.dirname(os.path.abspath(__file__))+'/'
+K=os.environ.get('MC_BASE') or os.path.dirname(os.path.abspath(__file__))+'/'  # MC_BASE lets history.py score past dates
 D=K+'data/'
 META=json.load(open(K+'meta.json'))
 EIA=json.load(open(K+'eia.json'))

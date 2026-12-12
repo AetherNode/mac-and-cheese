@@ -19,14 +19,22 @@ names={'^N225':'Nikkei','^FTSE':'FTSE','^GDAXI':'DAX','^STOXX50E':'Euro Stoxx'}
 lagtxt=(' ('+', '.join(f"{names.get(s,s)}: {D(Y[s])} close" for s in lag)+')') if lag else ''
 fred=f"to {D(fd[0])}" if fd[0]==fd[-1] else f"{D(fd[0])} to {D(fd[-1])}"
 meta={"asof_iso":now.astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:00Z'),
-"asof_label":now.strftime('%a ')+str(now.day)+now.strftime(' %b %Y, %H:%M London'),
+"asof_label":now.strftime('%a ')+str(now.day)+now.strftime(' %b %Y, %-I:%M %p London'),
 "yahoo_label":"live "+dm(now),
-"sources":f"Prices: Yahoo Finance, {now.strftime('%H:%M')} London{lagtxt}. Rates, spreads and dollar: FRED, {fred}. Positioning: CFTC, {D(cot)}. Oil stocks: EIA, week to {eia['week_label']}."}
+"sources":f"Prices: Yahoo Finance, {now.strftime('%-I:%M %p')} London{lagtxt}. Rates, spreads and dollar: FRED, {fred}. Positioning: CFTC, {D(cot)}. Oil stocks: EIA, week to {eia['week_label']}. Fed odds: CBOT fed funds futures via Yahoo Finance. Calendar: Federal Reserve, BLS, ECB, Bank of England."}
 json.dump(meta,open(K+'meta.json','w'),indent=1)
 n=json.load(open(K+'news.json')); assert 3<=len(n)<=10 and all(x['headline'] and x['url'].startswith('http') for x in n), 'news.json invalid'
+def opt(script,*args):  # optional steps: a failure is reported, never fatal
+    r=subprocess.run([sys.executable,'-I',K+script,*args])
+    if r.returncode: print(f'WARNING {script} failed; the page is built without it')
+opt('eco.py')
 subprocess.run([sys.executable,'-I',K+'score.py'],check=True,stdout=subprocess.DEVNULL)
 B=json.load(open(K+'out/board.json')); assert len(B['assets'])==17
-subprocess.run([sys.executable,'-I',K+'render4.py'],check=True)
+opt('history.py'); opt('alerts.py','plan'); opt('macro.py')
+subprocess.run([sys.executable,'-I',K+'render5.py'],check=True)
+P=open(K+'out/index.html').read()
+left=[x for x in ['%SCREENS%','%WEI%','%COT%','%ECO%','%ALERTS%','%DATA%','%TILES%','%DETS%','%MAP%'] if x in P]
+assert P.count('class="tile ')==17 and not left, f'page check failed: {left}'
 ev=json.load(open(K+'events.json')); today=now.date()
 for g,xs in ev.items():
     up=[x for x in xs if datetime.date.fromisoformat(x['date'])>=today]

@@ -1,77 +1,508 @@
 {
- "us_macro": [
-  {
-   "date": "2026-12-04",
-   "name": "US jobs report"
-  },
-  {
-   "date": "2026-12-09",
-   "name": "Fed decision"
-  },
-  {
-   "date": "2026-12-10",
-   "name": "US CPI"
-  }
- ],
- "us": [
-  {
-   "date": "2026-12-04",
-   "name": "US jobs report"
-  },
-  {
-   "date": "2026-12-09",
-   "name": "Fed decision"
-  },
-  {
-   "date": "2026-12-10",
-   "name": "US CPI"
-  },
-  {
-   "date": "2026-12-18",
-   "name": "US monthly options expiry"
-  }
- ],
  "oil": [
   {
-   "date": "2026-11-25",
-   "time": "19:30",
-   "name": "ICE Brent Jan options expire"
+   "date": "2026-12-16",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-21",
+   "name": "WTI Jan futures expire"
+  },
+  {
+   "date": "2026-12-23",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Brent Feb futures expire"
+  },
+  {
+   "date": "2027-01-06",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-01-13",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-01-20",
+   "name": "WTI Feb futures expire"
+  },
+  {
+   "date": "2027-01-21",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-01-27",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-01-29",
+   "name": "Brent Mar futures expire"
+  },
+  {
+   "date": "2027-02-03",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-02-10",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-02-18",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-02-22",
+   "name": "WTI Mar futures expire"
+  },
+  {
+   "date": "2027-02-24",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-02-26",
+   "name": "Brent Apr futures expire"
+  },
+  {
+   "date": "2027-03-03",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-03-17",
+   "name": "EIA crude stocks",
+   "time": "2:30 PM"
+  },
+  {
+   "date": "2027-03-22",
+   "name": "WTI Apr futures expire"
+  },
+  {
+   "date": "2027-03-24",
+   "name": "EIA crude stocks",
+   "time": "2:30 PM"
+  },
+  {
+   "date": "2027-03-31",
+   "name": "Brent May futures expire"
+  },
+  {
+   "date": "2027-03-31",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-04-07",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
+  },
+  {
+   "date": "2027-04-20",
+   "name": "WTI May futures expire"
+  },
+  {
+   "date": "2027-04-30",
+   "name": "Brent Jun futures expire"
+  },
+  {
+   "date": "2027-05-20",
+   "name": "WTI Jun futures expire"
+  },
+  {
+   "date": "2027-05-31",
+   "name": "Brent Jul futures expire"
+  },
+  {
+   "date": "2027-06-22",
+   "name": "WTI Jul futures expire"
+  },
+  {
+   "date": "2027-06-30",
+   "name": "Brent Aug futures expire"
+  },
+  {
+   "date": "2027-07-20",
+   "name": "WTI Aug futures expire"
+  },
+  {
+   "date": "2027-07-30",
+   "name": "Brent Sep futures expire"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "WTI Sep futures expire"
+  },
+  {
+   "date": "2027-08-31",
+   "name": "Brent Oct futures expire"
+  },
+  {
+   "date": "2027-09-21",
+   "name": "WTI Oct futures expire"
+  },
+  {
+   "date": "2027-09-30",
+   "name": "Brent Nov futures expire"
+  },
+  {
+   "date": "2027-10-20",
+   "name": "WTI Nov futures expire"
+  },
+  {
+   "date": "2027-10-29",
+   "name": "Brent Dec futures expire"
+  },
+  {
+   "date": "2027-11-19",
+   "name": "WTI Dec futures expire"
+  },
+  {
+   "date": "2027-11-30",
    "name": "Brent Jan futures expire"
   },
   {
-   "date": "2026-12-02",
-   "name": "EIA oil inventories (weekly)"
+   "date": "2027-12-20",
+   "name": "WTI Jan futures expire"
   },
   {
-   "date": "2026-12-09",
-   "name": "EIA oil inventories (weekly)"
-  },
-  {
-   "date": "2026-12-16",
-   "name": "WTI Jan options expire"
-  }
- ],
- "euro": [
-  {
-   "date": "2026-12-17",
-   "name": "ECB decision"
-  },
-  {
-   "date": "2026-12-18",
-   "name": "Quarterly expiry"
+   "date": "2027-12-31",
+   "name": "Brent Feb futures expire"
   }
  ],
  "uk": [
   {
    "date": "2026-12-17",
-   "name": "Bank of England decision"
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
   },
   {
    "date": "2026-12-18",
-   "name": "UK/US quarterly expiry"
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-02-04",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-03-18",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-04-29",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-07-29",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-09-16",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-11-04",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-12-17",
+   "name": "Quarterly expiry"
+  }
+ ],
+ "euro": [
+  {
+   "date": "2026-12-17",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-02-04",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-03-18",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-04-29",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-12-17",
+   "name": "Quarterly expiry"
+  }
+ ],
+ "us": [
+  {
+   "date": "2026-12-18",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-01-08",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-01-13",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-01-27",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-02-05",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-02-19",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-17",
+   "name": "Fed decision",
+   "time": "6:00 PM"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-04-02",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-13",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-16",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-04-28",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-05-21",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-06-09",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-07-16",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-07-28",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-11-19",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-12-17",
+   "name": "Quarterly expiry"
+  }
+ ],
+ "us_macro": [
+  {
+   "date": "2027-01-08",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-01-13",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-01-27",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-02-05",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-17",
+   "name": "Fed decision",
+   "time": "6:00 PM"
+  },
+  {
+   "date": "2027-04-02",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-13",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-28",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-06-09",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-07-28",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "Fed decision",
+   "time": "7:00 PM"
   }
  ]
 }
