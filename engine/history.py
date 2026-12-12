@@ -29,7 +29,7 @@ def hist(sym):
 def psv_line(s,pts):
     v=[p[1] for p in pts]; n=len(v); avg=lambda k:sum(v[-k:])/min(k,n); f=lambda x:f'{x:.5f}' if x<20 else f'{x:.2f}'; yr=v[-252:]
     return '|'.join([s,pts[-1][0],f(v[-1]),f(v[-2]),f(v[-6]),f(v[-21]),f(avg(50)),f(avg(200)),f(max(yr)),f(min(yr))])
-WINDOW=260
+WINDOW=275  # weekdays; a few more than the 260 trading days on the 1Y chart, to cover market holidays
 want=[];_d=today-datetime.timedelta(days=1)
 while len(want)<WINDOW:
     if _d.weekday()<5: want.append(_d)
@@ -83,11 +83,11 @@ try:
     rows=[r for r in rows if r['date']!=today.isoformat()]+board_rows(B,today.isoformat(),'live')
     write(rows)
 except Exception as e: print('WARNING history: today not saved:',e)
-# ---- page data: last 270 days per asset (covers the 1Y chart)
+# ---- page data: last 290 days per asset (covers the 1Y chart)
 per={}
 for r in sorted(rows,key=lambda r:r['date']):
     per.setdefault(r['key'],[]).append([r['date'],int(r['mac']),int(r['cheese'])])
-json.dump({k:v[-270:] for k,v in per.items()},open(K+'out/history.json','w'),separators=(',',':'))
+json.dump({k:v[-290:] for k,v in per.items()},open(K+'out/history.json','w'),separators=(',',':'))
 # ---- should this run save the history to the repository? Once a day: first run after 9 PM London on weekdays,
 # or the weekend run; plus any run that rebuilt past days.
 due=(not had_today and (now.hour>=21 or today.weekday()>=5)) or backfilled>0
