@@ -2,16 +2,16 @@ name: Refresh Mac and Cheese
 
 on:
   schedule:
-    - cron: '*/30 * * * 1-5'
-    - cron: '0 12 * * 0,6'
+    - cron: '*/30 * * * 1-5'   # every 30 minutes, Monday to Friday (UTC)
+    - cron: '0 12 * * 0,6'     # 12:00 UTC on Saturday and Sunday (for Bitcoin)
   workflow_dispatch:
   push:
     branches: [main]
     paths: ['engine/**', '.github/workflows/refresh.yml']
 
 permissions:
-  contents: read
-  actions: read
+  contents: write    # saves the daily score history and alert state back to the repository
+  actions: read      # REQUIRED: newer deploy-pages releases need this to find the artifact
   pages: write
   id-token: write
 
@@ -35,11 +35,14 @@ jobs:
       - name: Fetch news headlines
         run: python engine/news.py
       - name: Score and build page
+        id: build
         run: mkdir -p engine/out && python engine/refresh.py
       - name: Prepare site
         run: |
-          mkdir -p _site
+          mkdir -p _site/data
           cp engine/out/index.html _site/index.html
+          cp engine/out/board.json engine/out/macro.json engine/calendar.json _site/data/
+          cp history/scores.csv _site/data/scores.csv
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
@@ -47,3 +50,22 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+      # Once a day (and whenever alerts fire) the history, alert state and fresh fallback data are saved.
+      # This daily commit also stops GitHub pausing the schedule after 60 days without commits.
+      - name: Save score history and alert state
+        id: save
+        if: steps.build.outputs.snapshot == '1' || steps.build.outputs.alerts == '1'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history engine/data engine/eia.json engine/news.json engine/events.json engine/calendar.json
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -m "Daily data snapshot $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
+      - name: Send alerts
+        if: steps.build.outputs.alerts == '1' && steps.save.outcome == 'success'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python engine/alerts.py send
