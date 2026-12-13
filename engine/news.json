@@ -34,16 +34,5 @@
    "USD",
    "Gold"
   ]
- },
- {
-  "tag": "Commodities \u00b7 Oil",
-  "headline": "Oil price falls to lowest since August on US-Iran war peace hopes",
-  "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-  "affects": [
-   "WTI",
-   "Brent"
-  ]
  }
 ]
