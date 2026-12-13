@@ -62,6 +62,109 @@ def row(a,i):
       f'<span class="l5 {"u" if a["d5"]>0 else "d"}">{a["d5"]:+.1f}%</span></button>')
 def pnum(s):
     m=re.search(r'[-+]?\d+(\.\d+)?',s); return float(m.group()) if m else 0
+# ---- Cheese Pull: chart setups checked against the scores (out/setups.json, optional)
+SET=_load(K+'out/setups.json',{})
+SA=SET.get('assets',{}) if isinstance(SET,dict) else {}
+def _pp(v,ref):
+    return f"{v:,.0f}" if ref>=1000 else (f"{v:.4f}" if ref<20 else f"{v:,.2f}")
+def _tm(ts):
+    import datetime as _d
+    from zoneinfo import ZoneInfo as _Z
+    t=_d.datetime.fromtimestamp(ts,_d.timezone.utc).astimezone(_Z('Europe/London')); return t.strftime('%a ')+t.strftime('%-I:%M %p').lstrip('0')
+FAM={'pattern':'breakout','level':'key level','fib':'Fibonacci'}
+def pull_status(a,v):
+    s=v.get('setup')
+    if not s: return 'none'
+    if not s.get('callable'): return 'forming'
+    if s['agree']>=6: return 'idea'
+    d=s['dir']; m,c=a['score'],a['trend']
+    if d*(m+c)<0: return 'against'
+    if d*m<0 or d*c<0: return 'split'
+    return 'nolean'
+def _bars(n,v,col):
+    if v is None: return f'<div class="cppq"><span>{n}</span><i class="cppb">'+'<b></b>'*10+'</i><em>–</em></div>'
+    return f'<div class="cppq"><span>{n}</span><i class="cppb">'+''.join(f'<b style="background:{col}"></b>' if j<v else '<b></b>' for j in range(10))+f'</i><em>{v}/10</em></div>'
+def _chart(v):
+    ch=v['chart']; s=v.get('setup'); O,H,L,C=ch['o'],ch['h'],ch['l'],ch['c']; n=len(C); st=ch['start']
+    if n<10: return ''
+    lo,hi=min(L),max(H)
+    if s:
+        for y in (s['zone'][0],s['zone'][1],s['invalid']): lo,hi=min(lo,y),max(hi,y)
+    pad=(hi-lo)*.06 or 1; lo-=pad; hi+=pad
+    W,Hh,cw=640,200,470/n; X=lambda i:10+i*cw+cw/2; Y=lambda y:8+(hi-y)/(hi-lo)*(Hh-16)
+    g=[]
+    if s:
+        for (x0,y0,x1,y1) in s['lines']:
+            if x1==x0: continue
+            m=(y1-y0)/(x1-x0); a0=max(x0,st); y_=lambda x:y0+m*(x-x0)
+            col='var(--yellow)' if s['family']=='fib' else ('var(--lime)' if (y0+y1)/2<=sum(C[-5:])/5 else 'var(--red)')
+            g.append(f'<line x1="{X(a0-st):.1f}" y1="{Y(y_(a0)):.1f}" x2="{X(x1-st):.1f}" y2="{Y(y_(x1)):.1f}" stroke="{col}" stroke-width="1.4" opacity=".9"/>')
+    wk={True:[],False:[]}; bd={True:[],False:[]}; bw=cw*.64
+    for i in range(n):
+        up=C[i]>=O[i]; x=X(i)
+        wk[up].append(f'M{x:.1f} {Y(H[i]):.1f}V{Y(L[i]):.1f}')
+        bd[up].append(f'M{x-bw/2:.1f} {Y(max(O[i],C[i])):.1f}h{bw:.1f}v{max(1,abs(Y(O[i])-Y(C[i]))):.1f}h-{bw:.1f}z')
+    for up,col in ((True,'var(--lime)'),(False,'var(--red)')):
+        if wk[up]: g.append(f'<path d="{"".join(wk[up])}" stroke="{col}" fill="none"/><path d="{"".join(bd[up])}" fill="{col}"/>')
+    if s:
+        d=s['dir']; z0,z1=s['zone']; zc='var(--lime)' if d>0 else 'var(--red)'
+        g.append(f'<line x1="{X(n-1):.1f}" y1="{Y(C[-1]):.1f}" x2="520" y2="{Y((z0+z1)/2):.1f}" stroke="{zc}" stroke-dasharray="2 3"/>')
+        g.append(f'<rect x="520" y="{Y(z1):.1f}" width="110" height="{max(8,Y(z0)-Y(z1)):.1f}" rx="6" fill="{zc}" fill-opacity=".14" stroke="{zc}" stroke-dasharray="4 3"/>')
+        g.append(f'<text x="526" y="{Y(z1)-5:.1f}" class="cppzt" fill="{zc}">Target zone</text>')
+        g.append(f'<line x1="480" y1="{Y(s["invalid"]):.1f}" x2="630" y2="{Y(s["invalid"]):.1f}" stroke="var(--red)" stroke-dasharray="3 3"/><text x="630" y="{Y(s["invalid"])+(13 if d>0 else -5):.1f}" text-anchor="end" class="cppzt" fill="var(--red)">Invalid {"below" if d>0 else "above"} {_pp(s["invalid"],C[-1])}</text>')
+    return f'<svg viewBox="0 0 {W} {Hh}" class="cppch" role="img" aria-label="Hourly chart, last {n} hours, with the setup drawn on">{"".join(g)}</svg>'
+def _rec(x): return f"{x['hit']} of {x['n']} hit target · average {x['avgR']:+.2f}R" if x and x['n'] else 'none yet'
+def pull_card(a,full=True):
+    v=SA.get(a['key'])
+    if not v: return '<p class="pp">Chart setups are unavailable on this build.</p>' if full else ''
+    s=v.get('setup'); st=pull_status(a,v); ref=v['last']; lead='long' if lean(a)=='long' else ('short' if lean(a)=='short' else 'mixed')
+    tagc={'long':'lime','short':'red','mixed':'yel'}[lead]
+    inner=a["name"].split(" (")[-1].rstrip(")") if "(" in a["name"] else ""
+    head=(f'<div class="cpph"><div class="cppn">{e(short(a))}<span>{e(inner+" · " if inner else "")}1 hour</span></div>'
+          f'<div class="cpptg {tagc}">Mac {mi(a["score"])} · Cheese {mi(a["trend"])} · {e(statetxt(a))}</div></div>')
+    if not s:
+        return f'<div class="cppc{"" if full else " cppcb"}" data-k="{a["key"]}">{head}<p class="pp">No clear setup on the hourly chart right now.</p>{_chart(v) if full else ""}</div>'
+    d=s['dir']; side='Long' if d>0 else 'Short'
+    info=f'{e(s["name"])}'+(f' · {s["touches"]} touches' if s.get('touches') else '')
+    word='completed' if s['done'] else ('in play' if s.get('callable') else 'forming')
+    meta=f'Found {_tm(s["found_ts"])} · {word} · {s["candles"]} candles · {e(s["change"].lower())}'
+    z=f'{_pp(s["zone"][0],ref)} to {_pp(s["zone"][1],ref)}'
+    if st=='idea':
+        call=f'<div class="cppcall {"lime" if d>0 else "red"}">{side} idea · target {z} · invalid {"below" if d>0 else "above"} {_pp(s["invalid"],ref)} · about {s["window_h"]} hours</div>'
+    elif st=='against':
+        call=f'<div class="cppcall yel">No idea · the chart says {side.lower()}, Mac &amp; Cheese leans {"short" if d>0 else "long"}. Wait for them to agree.</div>'
+    elif st=='split':
+        call=f'<div class="cppcall yel">No idea · the chart says {side.lower()}, but Mac ({mi(a["score"])}) and Cheese ({mi(a["trend"])}) point different ways. Wait for both to agree.</div>'
+    elif st=='nolean':
+        call=f'<div class="cppcall yel">No idea · the chart says {side.lower()}, but Mac &amp; Cheese has no lean either way.</div>'
+    else:
+        call=f'<div class="cppcall cr">Forming · no idea until it breaks out. Expected break: {side.lower()}.</div>'
+    if not full:
+        return f'<button class="cppc cppcb {st}" data-k="{a["key"]}">{head}<div class="cppm">{info}</div><div class="cppmeta">{meta}</div>{call}<div class="cppmeta">Quality {s["overall"]}/10 · Mac &amp; Cheese agrees {s["agree"]}/10</div></button>'
+    q=s['q']; ev=v.get('event',{'v':1,'label':''})
+    bars=(_bars('Clarity',q['clarity'],'var(--fg)')+_bars('Uniformity',q['uniformity'],'var(--fg)')+_bars('Initial trend',q['initial'],'var(--fg)')+
+          _bars('Breakout',q['breakout'],'var(--fg)')+_bars('Mac &amp; Cheese agrees',s['agree'],'var(--lime)')+_bars('Event risk · '+e(ev['label']),ev['v'],'var(--yellow)'))
+    vo=v['vol']; rc=v.get('rec',{}); fam=FAM.get(s['family'],'')
+    side_=(f'<div class="cppk">Expected move from here</div><div class="cppv"><span>Next hour</span><span>± {_pp(vo["h1"],ref)}</span></div>'
+           f'<div class="cppv"><span>Next 4 hours</span><span>± {_pp(vo["h4"],ref)}</span></div><div class="cppv"><span>Typical day range</span><span>{_pp(vo["day"],ref)}</span></div>'
+           f'<div class="cppk">Track record, last {SET.get("summary",{}).get("days","")} days</div>'
+           f'<div class="cppr">{e(short(a))} {fam} ideas: {_rec(rc.get("family"))}</div>'
+           f'<div class="cppr">With the score agreeing: {_rec(rc.get("family_agree"))}</div>')
+    return (f'<div class="cppc" data-k="{a["key"]}">{head}<div class="cppm">{info}</div><div class="cppmeta">{meta}</div>{_chart(v)}{call}'
+            f'<div class="cppg"><div>{bars}<div class="cppmeta">Overall quality {s["overall"]}/10</div></div><div>{side_}</div></div></div>')
+def pull_board():
+    if not SA: return ''
+    order={'idea':0,'against':1,'split':1,'nolean':2,'forming':3,'none':4}
+    xs=sorted([a for a in A if a['key'] in SA],key=lambda a:(order[pull_status(a,SA[a['key']])],-(SA[a['key']].get('setup') or {}).get('overall',0)))
+    shown=[a for a in xs if pull_status(a,SA[a['key']])!='none']
+    ni=sum(1 for a in xs if pull_status(a,SA[a['key']])=='idea'); nw=sum(1 for a in xs if pull_status(a,SA[a['key']]) in ('against','split','nolean')); nf=sum(1 for a in xs if pull_status(a,SA[a['key']])=='forming')
+    S_=SET.get('summary',{})
+    rec=(f'Track record over the last {S_.get("days","")} days, worked out hour by hour with only what was known at the time: '
+         f'all chart ideas {_rec(S_.get("chart"))}; with Mac &amp; Cheese agreeing {_rec(S_.get("agree"))}; against the score {_rec(S_.get("against"))}.')
+    cards_=''.join(pull_card(a,False) for a in shown) or '<p class="pp">No setups on the hourly charts right now.</p>'
+    return (f'<section class="cppl" id="pull"><h2>Cheese Pull</h2><p class="cppls">Chart setups on the hourly charts, checked against the Mac &amp; Cheese score. '
+            f'{ni} idea{"s" if ni!=1 else ""} · {nw} waiting for the score to agree · {nf} forming</p><div class="cpplg">{cards_}</div>'
+            f'<p class="nt2">{rec} Information only, not advice. Setups are found automatically and are often wrong; the track record shows how often.</p></section>')
 def detail(a):
     c=tilecls(a)
     drv=''
@@ -83,6 +186,7 @@ def detail(a):
       f'<div class="verdict {c}"><b>{chk[0]}.</b> {chk[1]}</div><p class="pp why">{e(a["why"])}</p>'
       f'<div class="sec gps">Price</div><div class="gp" data-k="{a["key"]}"></div>'
       f'<div class="sec shs">Score history</div><div class="shc" data-k="{a["key"]}"></div>'
+      f'<div class="sec">Cheese Pull · chart setup</div>{pull_card(a)}'
       f'<div class="sec">Mac · economic drivers</div>{drv}<div class="sec">Cheese · price trend</div>{trd}'
       f'<div class="sec">Mac · driver sensitivity</div>{fl}'
       f'<div class="sec cts">Positioning</div><div class="ctc" data-k="{a["key"]}"></div>'
@@ -242,7 +346,7 @@ JS=open(K+'v5.js').read()
 TPL=open(K+'v5.html').read()
 rep={'%CSS%':CSS,'%JS%':JS,'%TICKER%':TKH+TKH,'%ASOF%':e(B['asof'].replace(', ',' · ')),'%TONE%':tone,'%LINE%':e(line),
 '%NS%':str(ns),'%NL%':str(nl),'%NM%':str(nm),'%NA%':str(len(A)),'%BOARD%':mi(board),'%AVGM%':f"{avgM:+.1f}".replace('-','−'),'%AVGC%':f"{avgC:+.1f}".replace('-','−'),
-'%BOARDP%':f"{(board+10)*5}%",'%MAP%':MAP,'%NEWS%':cards,'%NNEWS%':str(len(NEWS)),'%REGIME%':regime,'%TILES%':tiles,'%ROWS%':rows,'%DETS%':dets,'%ISO%':META['asof_iso'],'%SCREENS%':SCREENS,'%WEI%':WEI,'%COT%':COTR,'%ECO%':ECO,'%ALERTS%':AL,'%B5%':B5,'%DATA%':DATA,'%SOURCES%':e(META['sources'])}
+'%BOARDP%':f"{(board+10)*5}%",'%MAP%':MAP,'%NEWS%':cards,'%NNEWS%':str(len(NEWS)),'%REGIME%':regime,'%TILES%':tiles,'%ROWS%':rows,'%DETS%':dets,'%ISO%':META['asof_iso'],'%SCREENS%':SCREENS,'%WEI%':WEI,'%COT%':COTR,'%ECO%':ECO,'%ALERTS%':AL,'%B5%':B5,'%DATA%':DATA,'%SOURCES%':e(META['sources']),'%PULL%':pull_board()}
 for k,v in rep.items(): TPL=TPL.replace(k,v)
 open(K+'out/index.html','w').write(TPL)
 print(len(TPL), tone, line, board)

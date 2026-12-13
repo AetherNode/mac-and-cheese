@@ -21,7 +21,7 @@
 <kbd aria-hidden="true">/</kbd><button type="submit">Go</button>
 <ul class="sug" id="sug" role="listbox" hidden></ul>
 </form>
-<nav class="fn" id="fn" aria-label="Functions"><button data-go="top" class="on">Board</button><button data-go="assets">Assets</button><button data-go="wirp">Fed odds</button><button data-go="curve">Curve</button><button data-go="vol">Volatility</button><button data-go="cot">Positioning</button><button data-go="wei">World indices</button><button data-go="eco">Calendar</button><button data-go="alerts">Alerts</button></nav>
+<nav class="fn" id="fn" aria-label="Functions"><button data-go="top" class="on">Board</button><button data-go="assets">Assets</button><button data-go="pull">Cheese Pull</button><button data-go="wirp">Fed odds</button><button data-go="curve">Curve</button><button data-go="vol">Volatility</button><button data-go="cot">Positioning</button><button data-go="wei">World indices</button><button data-go="eco">Calendar</button><button data-go="alerts">Alerts</button></nav>
 </header>
 <main>
 <section class="hero rv">
@@ -54,6 +54,7 @@
 <div class="list" id="list" hidden><div class="lh"><span>Asset</span><span>Mac</span><span>Cheese</span><span>Reading</span><span>5d</span></div><div id="rows">%ROWS%</div></div>
 <p class="em" id="em" hidden>No assets in this group.</p>
 </section>
+%PULL%
 <section class="ms" id="screens"><h2>Macro screens</h2><div class="scrs">%SCREENS%</div></section>
 <section class="tw" id="wei"><h2>World indices</h2><div class="wt"><div class="wr wh"><span>Index</span><span>Last</span><span>1 day</span><span>5 days</span><span>20 days</span><span>Close</span></div>%WEI%</div></section>
 <section class="tw" id="cot"><h2>Positioning</h2><p class="nt2">Net futures positions as a share of open interest, from the weekly CFTC report. Bars show the last 12 weeks.</p><div class="wt kt"><div class="kr wh"><span>Market</span><span>Net</span><span>Week</span><span>12 weeks</span><span>Report</span></div>%COT%</div></section>
@@ -72,6 +73,7 @@
 <p>Not covered: options skew and CVOL, futures curve, gold ETF flows, PMIs and consensus forecasts, seasonality, UK and euro-area data releases. Oil rests mainly on the shared backdrop plus COT and EIA stocks.</p>
 <p>Score history: every asset's scores are saved once a day. Days before the history began were rebuilt by scoring each day with only the data published by then.</p>
 <p>Fed odds: implied rates from 30-day fed funds futures, worked out meeting by meeting as CME FedWatch describes; moves are measured from today's effective rate.</p>
+<p>Cheese Pull: hourly prices are scanned for channels, triangles, wedges, key levels touched three or more times, and Fibonacci pullbacks. Each setup is rated 1 to 10 for clarity, uniformity, the trend before it and the strength of any breakout, the way chart-pattern scanners do. Patterns still forming are shown but never called. A long or short idea is only shown when the setup is confirmed and the Mac and Cheese scores both lean the same way. The track record replays the last few months hour by hour, using only what was known at each point and the scores saved for that day; an idea counts as a hit when price reaches the target zone before the invalid level.</p>
 <p>Calendar: Fed, BLS, ECB and Bank of England dates are read from their official calendars on every build. Expiries follow the exchanges' rules. No consensus forecasts are shown.</p>
 </details>
 <p class="kb">Keyboard: / command bar · 1–4 filter · ← → move between assets · Esc close</p>

@@ -77,7 +77,7 @@ else if(to==='x')win('https://twitter.com/intent/tweet?text='+encodeURIComponent
 else if(to==='whatsapp')win('https://wa.me/?text='+encodeURIComponent(full));
 else if(to==='save'){dl(blob,fn);say('Image saved.')}
 else if(to==='copy'){(navigator.clipboard?navigator.clipboard.writeText(full):Promise.reject()).then(function(){say('Link copied.')},function(){say(full)})}})}});}
-document.addEventListener('click',function(ev){var t=ev.target.closest('.tile,.lr');if(t)open(t.dataset.k,t);var p=ev.target.closest('.pt');if(p)open(p.dataset.ks.split(',')[0],p);});
+document.addEventListener('click',function(ev){var t=ev.target.closest('.tile,.lr,.cppcb');if(t)open(t.dataset.k,t);var p=ev.target.closest('.pt');if(p)open(p.dataset.ks.split(',')[0],p);});
 document.querySelectorAll('.pt').forEach(function(p){p.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();open(p.dataset.ks.split(',')[0],p);}});});
 ov.addEventListener('click',function(ev){if(ev.target===ov)close();});
 var y0=null;sh.addEventListener('touchstart',function(ev){y0=sh.scrollTop<=0?ev.touches[0].clientY:null},{passive:true});
@@ -149,7 +149,7 @@ box.innerHTML='<p class="pp ctn">'+c.who+' net, '+c.name+' futures, % of open in
 /* command bar */
 var cq=document.getElementById('cq'),cmd=document.getElementById('cmd'),sug=document.getElementById('sug');
 var AL={gold:['gold','xau','xauusd','gc'],silver:['silver','xag','xagusd','si'],wti:['wti','oil','crude','usoil','cl'],brent:['brent','ukoil','bz'],sp:['us500','spx','sp500','s&p','spy','es'],ndx:['ustec','ndx','nasdaq','nq','nas100'],dow:['us30','dow','dji','ym','djia'],rut:['us2000','rut','russell','rty'],uk:['uk100','ftse'],de:['de40','dax','ger40','ger30'],eu:['eu50','stoxx','sx5e','eurostoxx'],jp:['jp225','nikkei','nky','n225'],eurusd:['eurusd','eur','euro','fiber'],gbpusd:['gbpusd','gbp','cable','sterling','pound'],usdjpy:['usdjpy','jpy','yen'],audusd:['audusd','aud','aussie'],btc:['bitcoin','btc','xbt','btcusd']};
-var FN=[['wirp','Fed odds',['wirp','fed','fed odds','fomc','rates']],['curve','Yield curve',['curve','gy','yields','yield curve','treasuries']],['vol','Volatility',['vol','volatility','vix','skew']],['cot','Positioning',['cot','positioning','cftc']],['wei','World indices',['wei','indices','world indices','world']],['eco','Calendar',['eco','calendar','events','wcal']],['alerts','Alerts',['alrt','alerts','alert']],['news','News',['news','headlines','top']],['assets','Assets',['assets','tiles','all']],['backdrop','Shared backdrop',['backdrop','regime']],['top','The board',['board','home','map']]];
+var FN=[['wirp','Fed odds',['wirp','fed','fed odds','fomc','rates']],['curve','Yield curve',['curve','gy','yields','yield curve','treasuries']],['vol','Volatility',['vol','volatility','vix','skew']],['cot','Positioning',['cot','positioning','cftc']],['wei','World indices',['wei','indices','world indices','world']],['eco','Calendar',['eco','calendar','events','wcal']],['alerts','Alerts',['alrt','alerts','alert']],['news','News',['news','headlines','top']],['assets','Assets',['assets','tiles','all']],['pull','Cheese Pull',['pull','cheese pull','setups','patterns','ideas','chart setups']],['backdrop','Shared backdrop',['backdrop','regime']],['top','The board',['board','home','map']]];
 var CH=['gp','hp','chart','graph','price'],DS=['des','detail','details','open'];
 function names(){var o={};[].forEach.call(document.querySelectorAll('template[id^="d-"]'),function(t){o[t.id.slice(2)]=t.dataset.name});return o}
 var NM=names();

@@ -35,6 +35,8 @@ opt('eco.py')
 subprocess.run([sys.executable,'-I',K+'score.py'],check=True,stdout=subprocess.DEVNULL)
 B=json.load(open(K+'out/board.json')); assert len(B['assets'])==17
 opt('history.py'); opt('alerts.py','plan'); opt('macro.py')
+if os.path.exists(K+'out/setups.json'): os.remove(K+'out/setups.json')  # never show an old run's setups
+opt('setups.py')
 subprocess.run([sys.executable,'-I',K+'render5.py'],check=True)
 P=open(K+'out/index.html').read()
 left=[x for x in ['%SCREENS%','%WEI%','%COT%','%ECO%','%ALERTS%','%DATA%','%TILES%','%DETS%','%MAP%'] if x in P]
