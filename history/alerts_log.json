@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "asset": "UK100",
+  "text": "Now Mac only, short \u00b7 Mac \u22122, Cheese 0",
+  "kind": "state",
+  "ts": "2026-12-15T11:01:39Z"
+ },
+ {
+  "asset": "EURUSD",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese \u221210",
+  "kind": "score",
+  "ts": "2026-12-15T11:01:39Z"
+ },
+ {
+  "asset": "GBPUSD",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese \u221210",
+  "kind": "score",
+  "ts": "2026-12-15T11:01:39Z"
+ },
+ {
+  "asset": "USDJPY",
+  "text": "Now Cheese only, long \u00b7 Mac 0, Cheese +4",
+  "kind": "state",
+  "ts": "2026-12-15T11:01:39Z"
+ }
+]

@@ -1,10 +1,10 @@
 [
  {
   "tag": "United States \u00b7 Fed",
-  "headline": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+  "headline": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
   "affects": [
    "US indices",
    "USD",
@@ -13,10 +13,46 @@
  },
  {
   "tag": "Equities",
-  "headline": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+  "headline": "A winning European hedge fund shares its top five stock picks \u2014 and the high-flying pharma it\u2019s betting against",
   "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Why this stock-market correction still hasn\u2019t hit bottom",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "What's happening with BP's sell-off in the North Sea?",
+  "summary": "",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
   "affects": [
    "US500",
    "USTEC",
@@ -25,14 +61,38 @@
  },
  {
   "tag": "United States \u00b7 Fed",
-  "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+  "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
   "summary": "",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+  "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
   "affects": [
    "US indices",
    "USD",
    "Gold"
+  ]
+ },
+ {
+  "tag": "United States \u00b7 Fed",
+  "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+  "affects": [
+   "US indices",
+   "USD",
+   "Gold"
+  ]
+ },
+ {
+  "tag": "Inflation",
+  "headline": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+  "affects": [
+   "Gold",
+   "US indices",
+   "Yields"
   ]
  }
 ]

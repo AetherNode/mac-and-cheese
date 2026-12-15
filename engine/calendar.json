@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13",
+ "built": "2026-12-15",
  "warnings": [
   "jobs: official page not read (HTTP Error 403: Forbidden); using checked dates",
   "cpi: official page not read (HTTP Error 403: Forbidden); using checked dates"
@@ -319,6 +319,13 @@
    "region": "US",
    "importance": "High",
    "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-14",
+   "name": "EIA crude stocks",
+   "region": "Oil",
+   "importance": "Medium",
+   "time": "3:30 PM"
   },
   {
    "date": "2027-04-16",
