@@ -1,58 +1,10 @@
 [
  {
-  "tag": "United States \u00b7 Fed",
-  "headline": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
+  "tag": "Equities",
+  "headline": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "A winning European hedge fund shares its top five stock picks \u2014 and the high-flying pharma it\u2019s betting against",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Why this stock-market correction still hasn\u2019t hit bottom",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "What's happening with BP's sell-off in the North Sea?",
-  "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+  "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -61,10 +13,10 @@
  },
  {
   "tag": "United States \u00b7 Fed",
-  "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+  "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
   "summary": "",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+  "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
   "affects": [
    "US indices",
    "USD",
@@ -72,27 +24,15 @@
   ]
  },
  {
-  "tag": "United States \u00b7 Fed",
-  "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+  "tag": "Equities",
+  "headline": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
   "summary": "",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+  "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
   "affects": [
-   "US indices",
-   "USD",
-   "Gold"
-  ]
- },
- {
-  "tag": "Inflation",
-  "headline": "India\u2019s retail inflation jumps to 6.17% in November, undershooting forecasts",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-  "affects": [
-   "Gold",
-   "US indices",
-   "Yields"
+   "US500",
+   "USTEC",
+   "US30"
   ]
  }
 ]

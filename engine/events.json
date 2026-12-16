@@ -193,6 +193,10 @@
   {
    "date": "2027-12-31",
    "name": "Brent Feb futures expire"
+  },
+  {
+   "date": "2028-01-20",
+   "name": "WTI Feb futures expire"
   }
  ],
  "uk": [

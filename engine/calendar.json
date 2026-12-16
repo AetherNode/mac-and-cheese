@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "warnings": [
   "jobs: official page not read (HTTP Error 403: Forbidden); using checked dates",
   "cpi: official page not read (HTTP Error 403: Forbidden); using checked dates"
@@ -631,6 +631,13 @@
   {
    "date": "2027-12-31",
    "name": "Brent Feb futures expire",
+   "region": "Oil",
+   "importance": "Medium",
+   "time": ""
+  },
+  {
+   "date": "2028-01-20",
+   "name": "WTI Feb futures expire",
    "region": "Oil",
    "importance": "Medium",
    "time": ""

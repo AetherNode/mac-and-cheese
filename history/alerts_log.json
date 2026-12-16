@@ -22,5 +22,83 @@
   "text": "Now Cheese only, long \u00b7 Mac 0, Cheese +4",
   "kind": "state",
   "ts": "2026-12-15T11:01:39Z"
+ },
+ {
+  "asset": "Gold",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u221210",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "Silver",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22127, Cheese \u221210",
+  "kind": "score",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "US500",
+  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22126",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "USTEC",
+  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u221210",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "US30",
+  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22126",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "US2000",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u221210",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese 0",
+  "kind": "score",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "DE40",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22126, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "EU50",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22126, Cheese \u22126",
+  "kind": "score",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "JP225",
+  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "USDJPY",
+  "text": "Now Conflict \u00b7 Mac \u22122, Cheese +6",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "AUDUSD",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22127, Cheese \u221210",
+  "kind": "score",
+  "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "Bitcoin",
+  "text": "Now Aligned short \u00b7 Mac \u22123, Cheese \u221210",
+  "kind": "state",
+  "ts": "2026-12-16T05:03:53Z"
  }
 ]
