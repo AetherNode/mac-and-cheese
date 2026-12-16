@@ -1,7 +1,19 @@
 [
  {
   "tag": "Equities",
-  "headline": "Nvidia\u2019s stock rallies, but the company\u2019s challenges are mounting",
+  "headline": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
   "summary": "",
   "source": "MarketWatch",
   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
@@ -12,22 +24,35 @@
   ]
  },
  {
-  "tag": "Commodities \u00b7 Metals",
-  "headline": "Two battered silver miners are joining forces in a $2.6 billion deal. Here\u2019s what it means for the beaten-down metal.",
+  "tag": "Equities",
+  "headline": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
   "affects": [
-   "Gold",
-   "Silver"
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
   "tag": "Equities",
-  "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+  "headline": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",

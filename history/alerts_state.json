@@ -2,88 +2,88 @@
  "tone": "Risk-off",
  "assets": {
   "gold": {
-   "state": "Cheese only, short",
-   "mac": 0,
+   "state": "Conflict",
+   "mac": 2,
    "cheese": -10
   },
   "silver": {
    "state": "Aligned short",
-   "mac": -7,
+   "mac": -2,
    "cheese": -10
   },
   "wti": {
    "state": "Aligned short",
-   "mac": -8,
+   "mac": -2,
    "cheese": -10
   },
   "brent": {
    "state": "Aligned short",
-   "mac": -8,
+   "mac": -2,
    "cheese": -6
   },
   "sp": {
-   "state": "Aligned short",
-   "mac": -2,
+   "state": "Conflict",
+   "mac": 2,
    "cheese": -6
   },
   "ndx": {
-   "state": "Aligned short",
-   "mac": -2,
-   "cheese": -10
+   "state": "Conflict",
+   "mac": 2,
+   "cheese": -8
   },
   "dow": {
-   "state": "Aligned short",
-   "mac": -2,
+   "state": "Conflict",
+   "mac": 2,
    "cheese": -6
   },
   "rut": {
-   "state": "Cheese only, short",
-   "mac": 0,
+   "state": "Conflict",
+   "mac": 3,
    "cheese": -10
   },
   "uk": {
    "state": "Aligned short",
-   "mac": -7,
+   "mac": -2,
    "cheese": -4
   },
   "de": {
    "state": "Aligned short",
-   "mac": -6,
+   "mac": -2,
    "cheese": -6
   },
   "eu": {
    "state": "Aligned short",
-   "mac": -6,
+   "mac": -2,
    "cheese": -6
   },
   "jp": {
-   "state": "Aligned short",
-   "mac": -2,
+   "state": "Conflict",
+   "mac": 2,
    "cheese": -8
   },
   "eurusd": {
-   "state": "Aligned short",
-   "mac": -8,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -10
   },
   "gbpusd": {
    "state": "Aligned short",
-   "mac": -8,
+   "mac": -2,
    "cheese": -10
   },
   "usdjpy": {
-   "state": "Conflict",
-   "mac": -2,
+   "state": "Aligned long",
+   "mac": 2,
    "cheese": 6
   },
   "audusd": {
-   "state": "Aligned short",
-   "mac": -7,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -10
   },
   "btc": {
-   "state": "Aligned short",
-   "mac": -3,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -10
   }
  }
