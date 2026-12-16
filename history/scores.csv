@@ -4742,20 +4742,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-15,uk,UK100 (FTSE 100),-2,0,Macro only,10685.6,live
 2026-12-15,usdjpy,USDJPY,0,4,Trend only,161.88,live
 2026-12-15,wti,WTI crude,-5,-6,Aligned,76.66,live
-2026-12-16,audusd,AUDUSD,-7,-10,Aligned,0.6425,live
-2026-12-16,brent,Brent crude,-8,-6,Aligned,82.42,live
-2026-12-16,btc,Bitcoin,-3,-10,Aligned,45146.3,live
-2026-12-16,de,DE40 (DAX),-6,-2,Aligned,25141.8,live
-2026-12-16,dow,US30 (Dow),-2,-6,Aligned,47713.5,live
-2026-12-16,eu,EU50 (Euro Stoxx 50),-6,-6,Aligned,6008.3,live
-2026-12-16,eurusd,EURUSD,-8,-10,Aligned,1.0743,live
-2026-12-16,gbpusd,GBPUSD,-8,-10,Aligned,1.2817,live
-2026-12-16,gold,Gold,0,-10,Trend only,3706.7,live
-2026-12-16,jp,JP225 (Nikkei),-2,-8,Aligned,58136.8,live
-2026-12-16,ndx,USTEC (Nasdaq 100),-2,-10,Aligned,25728.5,live
-2026-12-16,rut,US2000 (Russell 2000),0,-10,Trend only,2585.55,live
-2026-12-16,silver,Silver,-7,-10,Aligned,42.8,live
-2026-12-16,sp,US500 (S&P 500),-2,-6,Aligned,6893.46,live
-2026-12-16,uk,UK100 (FTSE 100),-5,0,Macro only,10604.9,live
-2026-12-16,usdjpy,USDJPY,-2,6,Conflict,162.01,live
-2026-12-16,wti,WTI crude,-8,-10,Aligned,76.57,live
+2026-12-16,audusd,AUDUSD,-7,-10,Aligned,0.6389,live
+2026-12-16,brent,Brent crude,-8,-6,Aligned,84.02,live
+2026-12-16,btc,Bitcoin,-3,-10,Aligned,42802.1,live
+2026-12-16,de,DE40 (DAX),-6,-6,Aligned,24816,live
+2026-12-16,dow,US30 (Dow),-2,-6,Aligned,47706.7,live
+2026-12-16,eu,EU50 (Euro Stoxx 50),-6,-6,Aligned,5951.72,live
+2026-12-16,eurusd,EURUSD,-8,-10,Aligned,1.0688,live
+2026-12-16,gbpusd,GBPUSD,-8,-10,Aligned,1.2745,live
+2026-12-16,gold,Gold,0,-10,Trend only,3648.4,live
+2026-12-16,jp,JP225 (Nikkei),-2,-8,Aligned,58033.1,live
+2026-12-16,ndx,USTEC (Nasdaq 100),-2,-10,Aligned,25955.4,live
+2026-12-16,rut,US2000 (Russell 2000),0,-10,Trend only,2579.09,live
+2026-12-16,silver,Silver,-7,-10,Aligned,41.9,live
+2026-12-16,sp,US500 (S&P 500),-2,-6,Aligned,6912.55,live
+2026-12-16,uk,UK100 (FTSE 100),-7,-4,Aligned,10503.6,live
+2026-12-16,usdjpy,USDJPY,-2,6,Conflict,162.11,live
+2026-12-16,wti,WTI crude,-8,-10,Aligned,77.96,live

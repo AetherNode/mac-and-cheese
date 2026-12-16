@@ -100,5 +100,17 @@
   "text": "Now Aligned short \u00b7 Mac \u22123, Cheese \u221210",
   "kind": "state",
   "ts": "2026-12-16T05:03:53Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Now Aligned short \u00b7 Mac \u22127, Cheese \u22124",
+  "kind": "state",
+  "ts": "2026-12-16T15:58:59Z"
+ },
+ {
+  "asset": "DE40",
+  "text": "Cheese crossed \u22124 \u00b7 Mac \u22126, Cheese \u22126",
+  "kind": "score",
+  "ts": "2026-12-16T15:58:59Z"
  }
 ]

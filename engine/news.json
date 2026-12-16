@@ -1,14 +1,49 @@
 [
  {
   "tag": "Equities",
-  "headline": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
+  "headline": "Nvidia\u2019s stock rallies, but the company\u2019s challenges are mounting",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
    "US30"
+  ]
+ },
+ {
+  "tag": "Commodities \u00b7 Metals",
+  "headline": "Two battered silver miners are joining forces in a $2.6 billion deal. Here\u2019s what it means for the beaten-down metal.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+  "affects": [
+   "Gold",
+   "Silver"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Inflation",
+  "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+  "summary": "",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+  "affects": [
+   "Gold",
+   "US indices",
+   "Yields"
   ]
  },
  {
