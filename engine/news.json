@@ -1,13 +1,62 @@
 [
  {
-  "tag": "Growth",
-  "headline": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+  "tag": "Equities",
+  "headline": "Why AMD and Broadcom are among Wells Fargo\u2019s top chip stocks for next year \u2014 but Micron isn\u2019t",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "United States \u00b7 Fed",
+  "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
   "affects": [
    "US indices",
-   "USD"
+   "USD",
+   "Gold"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "United States \u00b7 Fed",
+  "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+  "affects": [
+   "US indices",
+   "USD",
+   "Gold"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
@@ -35,61 +84,13 @@
  },
  {
   "tag": "Trade",
-  "headline": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+  "headline": "How Trump's tariffs are reshaping Irish whiskey sales",
   "summary": "",
   "source": "BBC News",
   "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
   "affects": [
    "USD",
    "US indices"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
   ]
  }
 ]

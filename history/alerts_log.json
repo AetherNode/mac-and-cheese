@@ -232,5 +232,41 @@
   "text": "Now Mac only, short \u00b7 Mac \u22122, Cheese 0",
   "kind": "state",
   "ts": "2026-12-17T10:26:24Z"
+ },
+ {
+  "asset": "Board",
+  "text": "Tone is now Two-way (reading \u22122)",
+  "kind": "tone",
+  "ts": "2026-12-17T16:54:34Z"
+ },
+ {
+  "asset": "US500",
+  "text": "Now Mac only, long \u00b7 Mac +2, Cheese 0",
+  "kind": "state",
+  "ts": "2026-12-17T16:54:34Z"
+ },
+ {
+  "asset": "US30",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac +2, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-17T16:54:34Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Now No lean \u00b7 Mac 0, Cheese 0",
+  "kind": "state",
+  "ts": "2026-12-17T16:54:34Z"
+ },
+ {
+  "asset": "EU50",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac \u22122, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-17T16:54:34Z"
+ },
+ {
+  "asset": "USDJPY",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac +2, Cheese +2",
+  "kind": "score",
+  "ts": "2026-12-17T16:54:34Z"
  }
 ]
