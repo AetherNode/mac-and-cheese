@@ -1,5 +1,17 @@
 [
  {
+  "tag": "United States \u00b7 Fed",
+  "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+  "affects": [
+   "US indices",
+   "USD",
+   "Gold"
+  ]
+ },
+ {
   "tag": "Equities",
   "headline": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
   "summary": "",
@@ -21,6 +33,18 @@
    "US500",
    "USTEC",
    "US30"
+  ]
+ },
+ {
+  "tag": "Rates",
+  "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+  "summary": "",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+  "affects": [
+   "Yields",
+   "Gold",
+   "USD"
   ]
  },
  {
@@ -69,30 +93,6 @@
    "Gold",
    "US indices",
    "Yields"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
   ]
  }
 ]

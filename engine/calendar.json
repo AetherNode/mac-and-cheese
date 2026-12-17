@@ -1,17 +1,10 @@
 {
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "warnings": [
   "jobs: official page not read (HTTP Error 403: Forbidden); using checked dates",
   "cpi: official page not read (HTTP Error 403: Forbidden); using checked dates"
  ],
  "events": [
-  {
-   "date": "2026-12-16",
-   "name": "EIA crude stocks",
-   "region": "Oil",
-   "importance": "Medium",
-   "time": "3:30 PM"
-  },
   {
    "date": "2026-12-17",
    "name": "Bank of England decision",
@@ -640,6 +633,13 @@
    "name": "WTI Feb futures expire",
    "region": "Oil",
    "importance": "Medium",
+   "time": ""
+  },
+  {
+   "date": "2028-01-21",
+   "name": "US monthly options expiry",
+   "region": "Indices",
+   "importance": "Low",
    "time": ""
   }
  ]
