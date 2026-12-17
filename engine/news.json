@@ -1,5 +1,50 @@
 [
  {
+  "tag": "Growth",
+  "headline": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+  "affects": [
+   "US indices",
+   "USD"
+  ]
+ },
+ {
+  "tag": "Rates",
+  "headline": "What we know about Andy Burnham's 10-year plan",
+  "summary": "",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+  "affects": [
+   "Yields",
+   "Gold",
+   "USD"
+  ]
+ },
+ {
+  "tag": "Commodities \u00b7 Oil",
+  "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+  "affects": [
+   "WTI",
+   "Brent"
+  ]
+ },
+ {
+  "tag": "Trade",
+  "headline": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+  "summary": "",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+  "affects": [
+   "USD",
+   "US indices"
+  ]
+ },
+ {
   "tag": "United States \u00b7 Fed",
   "headline": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
   "summary": "",
@@ -36,18 +81,6 @@
   ]
  },
  {
-  "tag": "Rates",
-  "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-  "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-  "affects": [
-   "Yields",
-   "Gold",
-   "USD"
-  ]
- },
- {
   "tag": "Equities",
   "headline": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
   "summary": "",
@@ -57,42 +90,6 @@
    "US500",
    "USTEC",
    "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Inflation",
-  "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-  "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-  "affects": [
-   "Gold",
-   "US indices",
-   "Yields"
   ]
  }
 ]

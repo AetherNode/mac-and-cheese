@@ -9,7 +9,7 @@
   "silver": {
    "state": "Cheese only, short",
    "mac": 0,
-   "cheese": -10
+   "cheese": -8
   },
   "wti": {
    "state": "Aligned short",
@@ -47,14 +47,14 @@
    "cheese": -4
   },
   "de": {
-   "state": "Aligned short",
+   "state": "Mac only, short",
    "mac": -2,
-   "cheese": -6
+   "cheese": 0
   },
   "eu": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -6
+   "cheese": -4
   },
   "jp": {
    "state": "Conflict",
