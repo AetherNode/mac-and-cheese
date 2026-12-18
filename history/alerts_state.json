@@ -2,13 +2,13 @@
  "tone": "Two-way",
  "assets": {
   "gold": {
-   "state": "Cheese only, short",
-   "mac": 0,
+   "state": "Aligned short",
+   "mac": -2,
    "cheese": -8
   },
   "silver": {
-   "state": "Aligned short",
-   "mac": -2,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -6
   },
   "wti": {
@@ -64,11 +64,11 @@
   "eurusd": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -8
+   "cheese": -10
   },
   "gbpusd": {
-   "state": "Aligned short",
-   "mac": -5,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -10
   },
   "usdjpy": {
@@ -77,8 +77,8 @@
    "cheese": 2
   },
   "audusd": {
-   "state": "Cheese only, short",
-   "mac": 0,
+   "state": "Conflict",
+   "mac": 2,
    "cheese": -8
   },
   "btc": {
