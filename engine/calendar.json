@@ -1,24 +1,10 @@
 {
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "warnings": [
   "jobs: official page not read (HTTP Error 403: Forbidden); using checked dates",
   "cpi: official page not read (HTTP Error 403: Forbidden); using checked dates"
  ],
  "events": [
-  {
-   "date": "2026-12-17",
-   "name": "Bank of England decision",
-   "region": "UK",
-   "importance": "High",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2026-12-17",
-   "name": "ECB decision",
-   "region": "Euro area",
-   "importance": "High",
-   "time": "1:15 PM"
-  },
   {
    "date": "2026-12-18",
    "name": "Quarterly expiry",

@@ -1,20 +1,20 @@
 {
- "tone": "Two-way",
+ "tone": "Risk-off",
  "assets": {
   "gold": {
-   "state": "Conflict",
-   "mac": 2,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -6
   },
   "silver": {
-   "state": "Cheese only, short",
-   "mac": 0,
-   "cheese": -10
+   "state": "Aligned short",
+   "mac": -2,
+   "cheese": -8
   },
   "wti": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -6
+   "cheese": -10
   },
   "brent": {
    "state": "Aligned short",
@@ -38,7 +38,7 @@
   },
   "rut": {
    "state": "Conflict",
-   "mac": 3,
+   "mac": 2,
    "cheese": -6
   },
   "uk": {
@@ -62,28 +62,28 @@
    "cheese": -6
   },
   "eurusd": {
-   "state": "Cheese only, short",
-   "mac": 0,
-   "cheese": -10
+   "state": "Aligned short",
+   "mac": -2,
+   "cheese": -8
   },
   "gbpusd": {
    "state": "Aligned short",
-   "mac": -2,
+   "mac": -5,
    "cheese": -10
   },
   "usdjpy": {
    "state": "Aligned long",
-   "mac": 2,
+   "mac": 5,
    "cheese": 2
   },
   "audusd": {
-   "state": "Cheese only, short",
-   "mac": 0,
-   "cheese": -10
+   "state": "Aligned short",
+   "mac": -2,
+   "cheese": -8
   },
   "btc": {
-   "state": "Cheese only, short",
-   "mac": 0,
+   "state": "Aligned short",
+   "mac": -2,
    "cheese": -10
   }
  }

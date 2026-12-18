@@ -1,10 +1,22 @@
 [
  {
+  "tag": "Inflation",
+  "headline": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+  "affects": [
+   "Gold",
+   "US indices",
+   "Yields"
+  ]
+ },
+ {
   "tag": "Equities",
-  "headline": "Why AMD and Broadcom are among Wells Fargo\u2019s top chip stocks for next year \u2014 but Micron isn\u2019t",
+  "headline": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -12,20 +24,20 @@
   ]
  },
  {
-  "tag": "United States \u00b7 Fed",
-  "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+  "tag": "Equities",
+  "headline": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
   "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
   "affects": [
-   "US indices",
-   "USD",
-   "Gold"
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
   "tag": "Equities",
-  "headline": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
+  "headline": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
   "summary": "",
   "source": "MarketWatch",
   "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
@@ -33,18 +45,6 @@
    "US500",
    "USTEC",
    "US30"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
   ]
  },
  {
@@ -61,10 +61,10 @@
  },
  {
   "tag": "Rates",
-  "headline": "What we know about Andy Burnham's 10-year plan",
+  "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
   "summary": "",
   "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+  "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
   "affects": [
    "Yields",
    "Gold",
@@ -72,25 +72,27 @@
   ]
  },
  {
-  "tag": "Commodities \u00b7 Oil",
-  "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+  "tag": "United States \u00b7 Fed",
+  "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
   "summary": "",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+  "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
   "affects": [
-   "WTI",
-   "Brent"
+   "US indices",
+   "USD",
+   "Gold"
   ]
  },
  {
-  "tag": "Trade",
-  "headline": "How Trump's tariffs are reshaping Irish whiskey sales",
+  "tag": "United States \u00b7 Fed",
+  "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
   "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
   "affects": [
+   "US indices",
    "USD",
-   "US indices"
+   "Gold"
   ]
  }
 ]
