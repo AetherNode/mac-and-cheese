@@ -1,53 +1,5 @@
 [
  {
-  "asset": "UK100",
-  "text": "Now Mac only, short \u00b7 Mac \u22122, Cheese 0",
-  "kind": "state",
-  "ts": "2026-12-15T11:01:39Z"
- },
- {
-  "asset": "EURUSD",
-  "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese \u221210",
-  "kind": "score",
-  "ts": "2026-12-15T11:01:39Z"
- },
- {
-  "asset": "GBPUSD",
-  "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese \u221210",
-  "kind": "score",
-  "ts": "2026-12-15T11:01:39Z"
- },
- {
-  "asset": "USDJPY",
-  "text": "Now Cheese only, long \u00b7 Mac 0, Cheese +4",
-  "kind": "state",
-  "ts": "2026-12-15T11:01:39Z"
- },
- {
-  "asset": "Gold",
-  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u221210",
-  "kind": "state",
-  "ts": "2026-12-16T05:03:53Z"
- },
- {
-  "asset": "Silver",
-  "text": "Mac crossed \u22124 \u00b7 Mac \u22127, Cheese \u221210",
-  "kind": "score",
-  "ts": "2026-12-16T05:03:53Z"
- },
- {
-  "asset": "US500",
-  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22126",
-  "kind": "state",
-  "ts": "2026-12-16T05:03:53Z"
- },
- {
-  "asset": "USTEC",
-  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u221210",
-  "kind": "state",
-  "ts": "2026-12-16T05:03:53Z"
- },
- {
   "asset": "US30",
   "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22126",
   "kind": "state",
@@ -340,5 +292,71 @@
   "text": "Now Conflict \u00b7 Mac \u22122, Cheese +2",
   "kind": "state",
   "ts": "2026-12-18T12:19:26Z"
+ },
+ {
+  "asset": "WTI",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u22124",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "Brent",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u22122",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "US500",
+  "text": "Mac crossed +4 \u00b7 Mac +4, Cheese 0",
+  "kind": "score",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "USTEC",
+  "text": "Mac crossed +4 \u00b7 Mac +4, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "US30",
+  "text": "Mac crossed +4 \u00b7 Mac +4, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Now Aligned long \u00b7 Mac +2, Cheese +4",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "DE40",
+  "text": "Now Cheese only, long \u00b7 Mac 0, Cheese +2",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "EU50",
+  "text": "Now No lean \u00b7 Mac 0, Cheese 0",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "JP225",
+  "text": "Mac crossed +4 \u00b7 Mac +4, Cheese \u22124",
+  "kind": "score",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "AUDUSD",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u22128",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
+ },
+ {
+  "asset": "Bitcoin",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u221210",
+  "kind": "state",
+  "ts": "2026-12-18T17:53:37Z"
  }
 ]

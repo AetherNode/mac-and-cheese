@@ -1,10 +1,10 @@
 [
  {
   "tag": "Equities",
-  "headline": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch\u2019s former head of technical analysis sees a 12% drop ahead.",
+  "headline": "Here\u2019s the setup for tech stocks to rally through the end of the year",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -12,32 +12,20 @@
   ]
  },
  {
-  "tag": "Equities",
-  "headline": "This week\u2019s sharp stock-market rally was right on schedule. Here\u2019s why it might not last, according to these strategists.",
+  "tag": "United States \u00b7 Fed",
+  "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
   "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
   "affects": [
-   "US500",
-   "USTEC",
-   "US30"
+   "US indices",
+   "USD",
+   "Gold"
   ]
  },
  {
   "tag": "Equities",
-  "headline": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Why Micron\u2019s stock is dropping after earnings \u2014\u00a0and weighing down the broader AI trade",
+  "headline": "Why Micron\u2019s stock is sliding after earnings \u2014\u00a0and weighing down the broader AI trade",
   "summary": "",
   "source": "MarketWatch",
   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
@@ -45,6 +33,18 @@
    "US500",
    "USTEC",
    "US30"
+  ]
+ },
+ {
+  "tag": "United States \u00b7 Fed",
+  "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+  "affects": [
+   "US indices",
+   "USD",
+   "Gold"
   ]
  },
  {
@@ -70,18 +70,6 @@
   ]
  },
  {
-  "tag": "Equities",
-  "headline": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
   "tag": "Rates",
   "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
   "summary": "",
@@ -91,6 +79,18 @@
    "Yields",
    "Gold",
    "USD"
+  ]
+ },
+ {
+  "tag": "United States \u00b7 Fed",
+  "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "affects": [
+   "US indices",
+   "USD",
+   "Gold"
   ]
  }
 ]

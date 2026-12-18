@@ -4776,20 +4776,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-17,uk,UK100 (FTSE 100),0,0,Neutral,10596.2,live
 2026-12-17,usdjpy,USDJPY,2,2,Aligned,161.64,live
 2026-12-17,wti,WTI crude,-2,-6,Aligned,81.27,live
-2026-12-18,audusd,AUDUSD,-2,-8,Aligned,0.6469,live
-2026-12-18,brent,Brent crude,-2,-2,Aligned,87.04,live
-2026-12-18,btc,Bitcoin,-2,-10,Aligned,44518.1,live
-2026-12-18,de,DE40 (DAX),-2,2,Conflict,25354.8,live
-2026-12-18,dow,US30 (Dow),2,-2,Conflict,48973.8,live
-2026-12-18,eu,EU50 (Euro Stoxx 50),-2,-2,Aligned,6090.92,live
-2026-12-18,eurusd,EURUSD,-2,-8,Aligned,1.0715,live
-2026-12-18,gbpusd,GBPUSD,-5,-10,Aligned,1.2794,live
-2026-12-18,gold,Gold,0,-8,Trend only,3671,live
-2026-12-18,jp,JP225 (Nikkei),2,-4,Conflict,60482.3,live
-2026-12-18,ndx,USTEC (Nasdaq 100),2,-4,Conflict,27406.3,live
-2026-12-18,rut,US2000 (Russell 2000),2,-6,Conflict,2667.86,live
-2026-12-18,silver,Silver,-2,-8,Aligned,42.73,live
-2026-12-18,sp,US500 (S&P 500),2,0,Macro only,7196.6,live
-2026-12-18,uk,UK100 (FTSE 100),0,2,Trend only,10638.3,live
-2026-12-18,usdjpy,USDJPY,5,2,Aligned,161.52,live
-2026-12-18,wti,WTI crude,-2,-6,Aligned,80.05,live
+2026-12-18,audusd,AUDUSD,0,-8,Trend only,0.6473,live
+2026-12-18,brent,Brent crude,0,-2,Trend only,88.1,live
+2026-12-18,btc,Bitcoin,0,-10,Trend only,45742.6,live
+2026-12-18,de,DE40 (DAX),0,2,Trend only,25464.9,live
+2026-12-18,dow,US30 (Dow),4,-2,Conflict,49621,live
+2026-12-18,eu,EU50 (Euro Stoxx 50),0,0,Neutral,6120.59,live
+2026-12-18,eurusd,EURUSD,-2,-8,Aligned,1.0688,live
+2026-12-18,gbpusd,GBPUSD,-5,-10,Aligned,1.2779,live
+2026-12-18,gold,Gold,0,-8,Trend only,3671.5,live
+2026-12-18,jp,JP225 (Nikkei),4,-4,Conflict,60482.3,live
+2026-12-18,ndx,USTEC (Nasdaq 100),4,-2,Conflict,27683,live
+2026-12-18,rut,US2000 (Russell 2000),3,-4,Conflict,2698.66,live
+2026-12-18,silver,Silver,-2,-6,Aligned,43.1,live
+2026-12-18,sp,US500 (S&P 500),4,0,Macro only,7286.06,live
+2026-12-18,uk,UK100 (FTSE 100),2,4,Aligned,10684.8,live
+2026-12-18,usdjpy,USDJPY,5,2,Aligned,161.63,live
+2026-12-18,wti,WTI crude,0,-4,Trend only,81.12,live
