@@ -1,5 +1,5 @@
 {
- "tone": "Risk-off",
+ "tone": "Two-way",
  "assets": {
   "gold": {
    "state": "Cheese only, short",
@@ -14,12 +14,12 @@
   "wti": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -10
+   "cheese": -4
   },
   "brent": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -6
+   "cheese": -2
   },
   "sp": {
    "state": "Mac only, long",
@@ -59,7 +59,7 @@
   "jp": {
    "state": "Conflict",
    "mac": 2,
-   "cheese": -6
+   "cheese": -4
   },
   "eurusd": {
    "state": "Aligned short",

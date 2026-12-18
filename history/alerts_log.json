@@ -316,5 +316,17 @@
   "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u221210",
   "kind": "state",
   "ts": "2026-12-18T00:29:17Z"
+ },
+ {
+  "asset": "Board",
+  "text": "Tone is now Two-way (reading \u22122)",
+  "kind": "tone",
+  "ts": "2026-12-18T05:51:35Z"
+ },
+ {
+  "asset": "Brent",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac \u22122, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-18T05:51:35Z"
  }
 ]

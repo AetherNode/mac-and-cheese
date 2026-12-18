@@ -1,7 +1,7 @@
 [
  {
   "tag": "Inflation",
-  "headline": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+  "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
   "summary": "",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
@@ -13,10 +13,32 @@
  },
  {
   "tag": "Equities",
-  "headline": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+  "headline": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Crypto",
+  "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+  "summary": "",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+  "affects": [
+   "Bitcoin"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -25,10 +47,10 @@
  },
  {
   "tag": "Equities",
-  "headline": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+  "headline": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -69,30 +91,6 @@
    "Yields",
    "Gold",
    "USD"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
   ]
  }
 ]
