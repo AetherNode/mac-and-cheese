@@ -4,7 +4,7 @@
   "gold": {
    "state": "Cheese only, short",
    "mac": 0,
-   "cheese": -6
+   "cheese": -8
   },
   "silver": {
    "state": "Aligned short",
@@ -14,7 +14,7 @@
   "wti": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -4
+   "cheese": -6
   },
   "brent": {
    "state": "Aligned short",
@@ -42,14 +42,14 @@
    "cheese": -6
   },
   "uk": {
-   "state": "No lean",
+   "state": "Cheese only, long",
    "mac": 0,
-   "cheese": 0
+   "cheese": 2
   },
   "de": {
-   "state": "Mac only, short",
+   "state": "Conflict",
    "mac": -2,
-   "cheese": 0
+   "cheese": 2
   },
   "eu": {
    "state": "Aligned short",

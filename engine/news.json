@@ -1,14 +1,26 @@
 [
  {
-  "tag": "Inflation",
-  "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+  "tag": "Equities",
+  "headline": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch\u2019s former head of technical analysis sees a 12% drop ahead.",
   "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
   "affects": [
-   "Gold",
-   "US indices",
-   "Yields"
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "This week\u2019s sharp stock-market rally was right on schedule. Here\u2019s why it might not last, according to these strategists.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
@@ -21,6 +33,30 @@
    "US500",
    "USTEC",
    "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Why Micron\u2019s stock is dropping after earnings \u2014\u00a0and weighing down the broader AI trade",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Inflation",
+  "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+  "affects": [
+   "Gold",
+   "US indices",
+   "Yields"
   ]
  },
  {
@@ -39,42 +75,6 @@
   "summary": "",
   "source": "MarketWatch",
   "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",

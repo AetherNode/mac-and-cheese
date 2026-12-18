@@ -328,5 +328,17 @@
   "text": "Cheese back inside \u00b14 \u00b7 Mac \u22122, Cheese \u22122",
   "kind": "score",
   "ts": "2026-12-18T05:51:35Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Now Cheese only, long \u00b7 Mac 0, Cheese +2",
+  "kind": "state",
+  "ts": "2026-12-18T12:19:26Z"
+ },
+ {
+  "asset": "DE40",
+  "text": "Now Conflict \u00b7 Mac \u22122, Cheese +2",
+  "kind": "state",
+  "ts": "2026-12-18T12:19:26Z"
  }
 ]
