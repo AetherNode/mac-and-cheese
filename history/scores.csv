@@ -4793,20 +4793,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-18,uk,UK100 (FTSE 100),2,4,Aligned,10684.8,live
 2026-12-18,usdjpy,USDJPY,5,2,Aligned,161.79,live
 2026-12-18,wti,WTI crude,0,-4,Trend only,80.95,live
-2026-12-19,audusd,AUDUSD,2,-10,Conflict,0.6462,live
-2026-12-19,brent,Brent crude,0,-2,Trend only,88.23,live
-2026-12-19,btc,Bitcoin,0,-10,Trend only,46270.6,live
+2026-12-19,audusd,AUDUSD,0,-10,Trend only,0.6462,live
+2026-12-19,brent,Brent crude,0,-2,Trend only,87.8,live
+2026-12-19,btc,Bitcoin,0,-6,Trend only,47160,live
 2026-12-19,de,DE40 (DAX),0,2,Trend only,25464.9,live
 2026-12-19,dow,US30 (Dow),4,-2,Conflict,49574.6,live
 2026-12-19,eu,EU50 (Euro Stoxx 50),0,0,Neutral,6120.59,live
-2026-12-19,eurusd,EURUSD,-2,-10,Aligned,1.0671,live
-2026-12-19,gbpusd,GBPUSD,0,-10,Trend only,1.277,live
-2026-12-19,gold,Gold,-2,-8,Aligned,3675.1,live
+2026-12-19,eurusd,EURUSD,-2,-10,Aligned,1.0669,live
+2026-12-19,gbpusd,GBPUSD,0,-10,Trend only,1.2772,live
+2026-12-19,gold,Gold,-2,-8,Aligned,3677.9,live
 2026-12-19,jp,JP225 (Nikkei),4,-4,Conflict,60482.3,live
 2026-12-19,ndx,USTEC (Nasdaq 100),4,-2,Conflict,27826.8,live
 2026-12-19,rut,US2000 (Russell 2000),3,-4,Conflict,2687.17,live
-2026-12-19,silver,Silver,0,-6,Trend only,43.1,live
+2026-12-19,silver,Silver,0,-6,Trend only,43.14,live
 2026-12-19,sp,US500 (S&P 500),4,0,Macro only,7301.33,live
 2026-12-19,uk,UK100 (FTSE 100),2,4,Aligned,10684.8,live
 2026-12-19,usdjpy,USDJPY,5,2,Aligned,161.78,live
-2026-12-19,wti,WTI crude,0,-4,Trend only,81.05,live
+2026-12-19,wti,WTI crude,0,-6,Trend only,80.69,live

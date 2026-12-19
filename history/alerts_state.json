@@ -14,7 +14,7 @@
   "wti": {
    "state": "Cheese only, short",
    "mac": 0,
-   "cheese": -4
+   "cheese": -6
   },
   "brent": {
    "state": "Cheese only, short",
@@ -77,14 +77,14 @@
    "cheese": 2
   },
   "audusd": {
-   "state": "Conflict",
-   "mac": 2,
+   "state": "Cheese only, short",
+   "mac": 0,
    "cheese": -10
   },
   "btc": {
    "state": "Cheese only, short",
    "mac": 0,
-   "cheese": -10
+   "cheese": -6
   }
  }
 }
