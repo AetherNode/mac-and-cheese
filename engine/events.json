@@ -1,256 +1,4 @@
 {
- "us": [
-  {
-   "date": "2026-12-18",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-01-08",
-   "name": "US jobs report",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-01-13",
-   "name": "US CPI",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-01-15",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-01-27",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
-   "date": "2027-02-05",
-   "name": "US jobs report",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-02-11",
-   "name": "US CPI",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-02-19",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-03-05",
-   "name": "US jobs report",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-03-10",
-   "name": "US CPI",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-03-17",
-   "name": "Fed decision",
-   "time": "6:00 PM"
-  },
-  {
-   "date": "2027-03-19",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-04-02",
-   "name": "US jobs report",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-04-13",
-   "name": "US CPI",
-   "time": "1:30 PM"
-  },
-  {
-   "date": "2027-04-16",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-04-28",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
-   "date": "2027-05-21",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-06-09",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
-   "date": "2027-06-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-07-16",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-07-28",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
-   "date": "2027-08-20",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-09-15",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
-   "date": "2027-09-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-10-15",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-11-17",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
-   "date": "2027-11-19",
-   "name": "US monthly options expiry"
-  },
-  {
-   "date": "2027-12-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2028-01-21",
-   "name": "US monthly options expiry"
-  }
- ],
- "euro": [
-  {
-   "date": "2026-12-18",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-02-04",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-03-18",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-03-19",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-04-29",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-06-10",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-06-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-07-22",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-09-09",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-09-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-12-16",
-   "name": "ECB decision",
-   "time": "1:15 PM"
-  },
-  {
-   "date": "2027-12-17",
-   "name": "Quarterly expiry"
-  }
- ],
- "uk": [
-  {
-   "date": "2026-12-18",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-02-04",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-03-18",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-03-19",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-04-29",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-06-17",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-06-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-07-29",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-09-16",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-09-17",
-   "name": "Quarterly expiry"
-  },
-  {
-   "date": "2027-11-04",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-12-16",
-   "name": "Bank of England decision",
-   "time": "12:00 PM"
-  },
-  {
-   "date": "2027-12-17",
-   "name": "Quarterly expiry"
-  }
- ],
  "oil": [
   {
    "date": "2026-12-21",
@@ -521,6 +269,246 @@
    "date": "2027-11-17",
    "name": "Fed decision",
    "time": "7:00 PM"
+  }
+ ],
+ "us": [
+  {
+   "date": "2027-01-08",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-01-13",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-01-27",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-02-05",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-02-11",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-02-19",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-03-05",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-10",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-03-17",
+   "name": "Fed decision",
+   "time": "6:00 PM"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-04-02",
+   "name": "US jobs report",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-13",
+   "name": "US CPI",
+   "time": "1:30 PM"
+  },
+  {
+   "date": "2027-04-16",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-04-28",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-05-21",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-06-09",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-07-16",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-07-28",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-08-20",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-09-15",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-10-15",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-11-17",
+   "name": "Fed decision",
+   "time": "7:00 PM"
+  },
+  {
+   "date": "2027-11-19",
+   "name": "US monthly options expiry"
+  },
+  {
+   "date": "2027-12-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2028-01-21",
+   "name": "US monthly options expiry"
+  }
+ ],
+ "uk": [
+  {
+   "date": "2027-02-04",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-03-18",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-04-29",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-07-29",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-09-16",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-11-04",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
+  },
+  {
+   "date": "2027-12-17",
+   "name": "Quarterly expiry"
+  }
+ ],
+ "euro": [
+  {
+   "date": "2027-02-04",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-03-18",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-03-19",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-04-29",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-06-10",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-06-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-07-22",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-09-09",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-09-17",
+   "name": "Quarterly expiry"
+  },
+  {
+   "date": "2027-12-16",
+   "name": "ECB decision",
+   "time": "1:15 PM"
+  },
+  {
+   "date": "2027-12-17",
+   "name": "Quarterly expiry"
   }
  ]
 }

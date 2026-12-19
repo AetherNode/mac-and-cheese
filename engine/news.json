@@ -1,6 +1,42 @@
 [
  {
   "tag": "Equities",
+  "headline": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
   "headline": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
   "summary": "",
   "source": "MarketWatch",
@@ -36,18 +72,6 @@
   ]
  },
  {
-  "tag": "Equities",
-  "headline": "Here\u2019s the setup for tech stocks to rally through the end of the year",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
   "tag": "United States \u00b7 Fed",
   "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
   "summary": "",
@@ -69,28 +93,6 @@
    "Gold",
    "US indices",
    "Yields"
-  ]
- },
- {
-  "tag": "Crypto",
-  "headline": "Crypto thefts soar past $9bn to new high, researchers say",
-  "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-  "affects": [
-   "Bitcoin"
-  ]
- },
- {
-  "tag": "Rates",
-  "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-  "summary": "",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-  "affects": [
-   "Yields",
-   "Gold",
-   "USD"
   ]
  }
 ]
