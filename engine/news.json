@@ -1,22 +1,10 @@
 [
  {
-  "tag": "Inflation",
-  "headline": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-  "affects": [
-   "Gold",
-   "US indices",
-   "Yields"
-  ]
- },
- {
   "tag": "Equities",
-  "headline": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go",
+  "headline": "Can stocks pull off the sort of Christmas miracle we haven\u2019t seen in 18 years?",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -24,37 +12,27 @@
   ]
  },
  {
-  "tag": "Currencies",
-  "headline": "Wall Street\u2019s new \u2018chipdollar\u2019 theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw",
+  "tag": "Equities",
+  "headline": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
   "affects": [
-   "USD"
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
-  "tag": "United States \u00b7 Fed",
-  "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+  "tag": "Equities",
+  "headline": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
   "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
   "affects": [
-   "US indices",
-   "USD",
-   "Gold"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-  "affects": [
-   "US indices",
-   "USD",
-   "Gold"
+   "US500",
+   "USTEC",
+   "US30"
   ]
  }
 ]
