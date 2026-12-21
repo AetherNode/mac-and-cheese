@@ -1,10 +1,10 @@
 [
  {
   "tag": "Equities",
-  "headline": "Can stocks pull off the sort of Christmas miracle we haven\u2019t seen in 18 years?",
+  "headline": "Look past the Santa Claus rally. Here\u2019s where two Wall Street strategists see buying opportunities for 2027.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -13,10 +13,10 @@
  },
  {
   "tag": "Equities",
-  "headline": "Stocks just surged out of correction territory \u2014 why that\u2019s actually bad news for the bulls",
+  "headline": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -25,10 +25,22 @@
  },
  {
   "tag": "Equities",
-  "headline": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+  "headline": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here\u2019s where to put your money next.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",

@@ -4827,20 +4827,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-20,uk,UK100 (FTSE 100),2,4,Aligned,10684.8,live
 2026-12-20,usdjpy,USDJPY,5,2,Aligned,161.78,live
 2026-12-20,wti,WTI crude,0,-6,Trend only,80.69,live
-2026-12-21,audusd,AUDUSD,2,-8,Conflict,0.6475,live
-2026-12-21,brent,Brent crude,0,-2,Trend only,88.32,live
-2026-12-21,btc,Bitcoin,0,-6,Trend only,45588.3,live
-2026-12-21,de,DE40 (DAX),0,2,Trend only,25464.9,live
+2026-12-21,audusd,AUDUSD,2,-8,Conflict,0.6486,live
+2026-12-21,brent,Brent crude,0,-2,Trend only,88.27,live
+2026-12-21,btc,Bitcoin,0,-6,Trend only,45076,live
+2026-12-21,de,DE40 (DAX),0,8,Trend only,25801,live
 2026-12-21,dow,US30 (Dow),4,-2,Conflict,49574.6,live
-2026-12-21,eu,EU50 (Euro Stoxx 50),0,0,Neutral,6120.59,live
-2026-12-21,eurusd,EURUSD,-2,-10,Aligned,1.0683,live
-2026-12-21,gbpusd,GBPUSD,0,-10,Trend only,1.2773,live
-2026-12-21,gold,Gold,-2,-4,Aligned,3684.9,live
-2026-12-21,jp,JP225 (Nikkei),4,2,Aligned,61458.1,live
+2026-12-21,eu,EU50 (Euro Stoxx 50),0,8,Trend only,6174.21,live
+2026-12-21,eurusd,EURUSD,-2,-8,Aligned,1.0711,live
+2026-12-21,gbpusd,GBPUSD,0,-10,Trend only,1.279,live
+2026-12-21,gold,Gold,-2,-4,Aligned,3652.5,live
+2026-12-21,jp,JP225 (Nikkei),4,2,Aligned,61438.8,live
 2026-12-21,ndx,USTEC (Nasdaq 100),4,-2,Conflict,27826.8,live
 2026-12-21,rut,US2000 (Russell 2000),3,-4,Conflict,2687.17,live
-2026-12-21,silver,Silver,0,-2,Trend only,43.55,live
+2026-12-21,silver,Silver,0,-2,Trend only,42.83,live
 2026-12-21,sp,US500 (S&P 500),4,0,Macro only,7301.33,live
-2026-12-21,uk,UK100 (FTSE 100),2,4,Aligned,10684.8,live
-2026-12-21,usdjpy,USDJPY,5,8,Aligned,161.82,live
-2026-12-21,wti,WTI crude,0,-6,Trend only,81.34,live
+2026-12-21,uk,UK100 (FTSE 100),2,2,Aligned,10724.7,live
+2026-12-21,usdjpy,USDJPY,5,8,Aligned,161.62,live
+2026-12-21,wti,WTI crude,0,-6,Trend only,81.23,live
