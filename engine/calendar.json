@@ -1,17 +1,10 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "warnings": [
   "jobs: official page not read (HTTP Error 403: Forbidden); using checked dates",
   "cpi: official page not read (HTTP Error 403: Forbidden); using checked dates"
  ],
  "events": [
-  {
-   "date": "2026-12-21",
-   "name": "WTI Jan futures expire",
-   "region": "Oil",
-   "importance": "Medium",
-   "time": ""
-  },
   {
    "date": "2026-12-23",
    "name": "EIA crude stocks",
@@ -314,6 +307,13 @@
    "time": ""
   },
   {
+   "date": "2027-04-21",
+   "name": "EIA crude stocks",
+   "region": "Oil",
+   "importance": "Medium",
+   "time": "3:30 PM"
+  },
+  {
    "date": "2027-04-28",
    "name": "Fed decision",
    "region": "US",
@@ -613,6 +613,13 @@
    "region": "Indices",
    "importance": "Low",
    "time": ""
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Fed decision",
+   "region": "US",
+   "importance": "High",
+   "time": "7:00 PM"
   }
  ]
 }

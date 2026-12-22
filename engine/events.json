@@ -1,10 +1,6 @@
 {
  "oil": [
   {
-   "date": "2026-12-21",
-   "name": "WTI Jan futures expire"
-  },
-  {
    "date": "2026-12-23",
    "name": "EIA crude stocks",
    "time": "3:30 PM"
@@ -120,6 +116,11 @@
   {
    "date": "2027-04-20",
    "name": "WTI May futures expire"
+  },
+  {
+   "date": "2027-04-21",
+   "name": "EIA crude stocks",
+   "time": "3:30 PM"
   },
   {
    "date": "2027-04-30",
@@ -269,6 +270,11 @@
    "date": "2027-11-17",
    "name": "Fed decision",
    "time": "7:00 PM"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Fed decision",
+   "time": "7:00 PM"
   }
  ],
  "us": [
@@ -398,6 +404,11 @@
   {
    "date": "2028-01-21",
    "name": "US monthly options expiry"
+  },
+  {
+   "date": "2028-01-26",
+   "name": "Fed decision",
+   "time": "7:00 PM"
   }
  ],
  "uk": [

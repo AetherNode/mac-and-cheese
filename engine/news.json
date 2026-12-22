@@ -1,10 +1,22 @@
 [
  {
+  "tag": "Rates",
+  "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+  "summary": "",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+  "affects": [
+   "Yields",
+   "Gold",
+   "USD"
+  ]
+ },
+ {
   "tag": "Equities",
-  "headline": "Look past the Santa Claus rally. Here\u2019s where two Wall Street strategists see buying opportunities for 2027.",
+  "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -13,34 +25,10 @@
  },
  {
   "tag": "Equities",
-  "headline": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+  "headline": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here\u2019s where to put your money next.",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",

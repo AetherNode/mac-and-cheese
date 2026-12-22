@@ -4844,3 +4844,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-21,uk,UK100 (FTSE 100),2,6,Aligned,10753.5,live
 2026-12-21,usdjpy,USDJPY,5,8,Aligned,161.68,live
 2026-12-21,wti,WTI crude,0,-4,Trend only,81.78,live
+2026-12-22,audusd,AUDUSD,2,-8,Conflict,0.6486,live
+2026-12-22,brent,Brent crude,0,0,Neutral,88.54,live
+2026-12-22,btc,Bitcoin,0,-6,Trend only,45527.4,live
+2026-12-22,de,DE40 (DAX),0,8,Trend only,25787,live
+2026-12-22,dow,US30 (Dow),4,2,Aligned,49799.8,live
+2026-12-22,eu,EU50 (Euro Stoxx 50),0,6,Trend only,6160.26,live
+2026-12-22,eurusd,EURUSD,-2,-8,Aligned,1.0689,live
+2026-12-22,gbpusd,GBPUSD,0,-8,Trend only,1.2754,live
+2026-12-22,gold,Gold,0,-8,Trend only,3626.4,live
+2026-12-22,jp,JP225 (Nikkei),4,2,Aligned,61489.3,live
+2026-12-22,ndx,USTEC (Nasdaq 100),4,2,Aligned,27897.9,live
+2026-12-22,rut,US2000 (Russell 2000),2,-2,Conflict,2695.66,live
+2026-12-22,silver,Silver,0,-8,Trend only,42.03,live
+2026-12-22,sp,US500 (S&P 500),4,2,Aligned,7349.16,live
+2026-12-22,uk,UK100 (FTSE 100),2,6,Aligned,10753.5,live
+2026-12-22,usdjpy,USDJPY,5,8,Aligned,161.72,live
+2026-12-22,wti,WTI crude,0,-4,Trend only,81.6,live
