@@ -1,10 +1,10 @@
 [
  {
   "tag": "Equities",
-  "headline": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+  "headline": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -12,13 +12,15 @@
   ]
  },
  {
-  "tag": "Currencies",
-  "headline": "\u2018Million Dollar Listing\u2019 star Josh Flagg\u2019s real estate empire grows with a $17.2 million NYC purchase",
+  "tag": "Equities",
+  "headline": "Humana\u2019s stock is surging thanks to Medicare Advantage. Here\u2019s what could test it next year.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
   "affects": [
-   "USD"
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
