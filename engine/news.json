@@ -13,10 +13,22 @@
  },
  {
   "tag": "Equities",
-  "headline": "Humana\u2019s stock is surging thanks to Medicare Advantage. Here\u2019s what could test it next year.",
+  "headline": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",

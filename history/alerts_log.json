@@ -1,17 +1,5 @@
 [
  {
-  "asset": "UK100",
-  "text": "Now No lean \u00b7 Mac 0, Cheese 0",
-  "kind": "state",
-  "ts": "2026-12-17T16:54:34Z"
- },
- {
-  "asset": "EU50",
-  "text": "Cheese back inside \u00b14 \u00b7 Mac \u22122, Cheese \u22122",
-  "kind": "score",
-  "ts": "2026-12-17T16:54:34Z"
- },
- {
   "asset": "USDJPY",
   "text": "Cheese back inside \u00b14 \u00b7 Mac +2, Cheese +2",
   "kind": "score",
@@ -358,5 +346,17 @@
   "text": "Now Conflict \u00b7 Mac +2, Cheese \u22128",
   "kind": "state",
   "ts": "2026-12-22T17:53:57Z"
+ },
+ {
+  "asset": "EURUSD",
+  "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese \u22128",
+  "kind": "score",
+  "ts": "2026-12-22T22:51:42Z"
+ },
+ {
+  "asset": "GBPUSD",
+  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
+  "kind": "state",
+  "ts": "2026-12-22T22:51:42Z"
  }
 ]
