@@ -1,23 +1,5 @@
 [
  {
-  "asset": "DE40",
-  "text": "Mac back inside \u00b14 \u00b7 Mac \u22122, Cheese \u22126",
-  "kind": "score",
-  "ts": "2026-12-16T23:01:55Z"
- },
- {
-  "asset": "EU50",
-  "text": "Mac back inside \u00b14 \u00b7 Mac \u22122, Cheese \u22126",
-  "kind": "score",
-  "ts": "2026-12-16T23:01:55Z"
- },
- {
-  "asset": "JP225",
-  "text": "Now Conflict \u00b7 Mac +2, Cheese \u22128",
-  "kind": "state",
-  "ts": "2026-12-16T23:01:55Z"
- },
- {
   "asset": "EURUSD",
   "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u221210",
   "kind": "state",
@@ -358,5 +340,23 @@
   "text": "Now No lean \u00b7 Mac 0, Cheese 0",
   "kind": "state",
   "ts": "2026-12-22T03:08:53Z"
+ },
+ {
+  "asset": "WTI",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac 0, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-22T10:40:26Z"
+ },
+ {
+  "asset": "JP225",
+  "text": "Now Conflict \u00b7 Mac +4, Cheese \u22122",
+  "kind": "state",
+  "ts": "2026-12-22T10:40:26Z"
+ },
+ {
+  "asset": "AUDUSD",
+  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u22126",
+  "kind": "state",
+  "ts": "2026-12-22T10:40:26Z"
  }
 ]

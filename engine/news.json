@@ -1,5 +1,27 @@
 [
  {
+  "tag": "Equities",
+  "headline": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Currencies",
+  "headline": "\u2018Million Dollar Listing\u2019 star Josh Flagg\u2019s real estate empire grows with a $17.2 million NYC purchase",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+  "affects": [
+   "USD"
+  ]
+ },
+ {
   "tag": "Rates",
   "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
   "summary": "",
@@ -9,30 +31,6 @@
    "Yields",
    "Gold",
    "USD"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
   ]
  }
 ]

@@ -9,12 +9,12 @@
   "silver": {
    "state": "Cheese only, short",
    "mac": 0,
-   "cheese": -8
+   "cheese": -10
   },
   "wti": {
    "state": "Cheese only, short",
    "mac": 0,
-   "cheese": -4
+   "cheese": -2
   },
   "brent": {
    "state": "No lean",
@@ -44,22 +44,22 @@
   "uk": {
    "state": "Aligned long",
    "mac": 2,
-   "cheese": 6
+   "cheese": 8
   },
   "de": {
    "state": "Cheese only, long",
    "mac": 0,
-   "cheese": 8
+   "cheese": 10
   },
   "eu": {
    "state": "Cheese only, long",
    "mac": 0,
-   "cheese": 6
+   "cheese": 8
   },
   "jp": {
-   "state": "Aligned long",
+   "state": "Conflict",
    "mac": 4,
-   "cheese": 2
+   "cheese": -2
   },
   "eurusd": {
    "state": "Aligned short",
@@ -77,9 +77,9 @@
    "cheese": 8
   },
   "audusd": {
-   "state": "Conflict",
-   "mac": 2,
-   "cheese": -8
+   "state": "Cheese only, short",
+   "mac": 0,
+   "cheese": -6
   },
   "btc": {
    "state": "Cheese only, short",
