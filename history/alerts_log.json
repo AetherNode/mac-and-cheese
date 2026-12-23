@@ -1,11 +1,5 @@
 [
  {
-  "asset": "Silver",
-  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
-  "kind": "state",
-  "ts": "2026-12-18T00:29:17Z"
- },
- {
   "asset": "EURUSD",
   "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
   "kind": "state",
@@ -358,5 +352,11 @@
   "text": "Cheese crossed \u22124 \u00b7 Mac +6, Cheese \u22124",
   "kind": "score",
   "ts": "2026-12-23T03:11:45Z"
+ },
+ {
+  "asset": "Brent",
+  "text": "Now Conflict \u00b7 Mac +2, Cheese \u22122",
+  "kind": "state",
+  "ts": "2026-12-23T10:43:30Z"
  }
 ]

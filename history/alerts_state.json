@@ -17,9 +17,9 @@
    "cheese": -4
   },
   "brent": {
-   "state": "Mac only, long",
+   "state": "Conflict",
    "mac": 2,
-   "cheese": 0
+   "cheese": -2
   },
   "sp": {
    "state": "Mac only, long",
@@ -54,7 +54,7 @@
   "eu": {
    "state": "Aligned long",
    "mac": 2,
-   "cheese": 8
+   "cheese": 10
   },
   "jp": {
    "state": "Conflict",
@@ -74,7 +74,7 @@
   "usdjpy": {
    "state": "Aligned long",
    "mac": 8,
-   "cheese": 6
+   "cheese": 8
   },
   "audusd": {
    "state": "Conflict",
