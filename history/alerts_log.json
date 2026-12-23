@@ -1,11 +1,5 @@
 [
  {
-  "asset": "EURUSD",
-  "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
-  "kind": "state",
-  "ts": "2026-12-18T00:29:17Z"
- },
- {
   "asset": "GBPUSD",
   "text": "Mac crossed \u22124 \u00b7 Mac \u22125, Cheese \u221210",
   "kind": "score",
@@ -358,5 +352,11 @@
   "text": "Now Conflict \u00b7 Mac +2, Cheese \u22122",
   "kind": "state",
   "ts": "2026-12-23T10:43:30Z"
+ },
+ {
+  "asset": "USTEC",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac +6, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-23T17:47:37Z"
  }
 ]
