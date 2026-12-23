@@ -1,23 +1,5 @@
 [
  {
-  "asset": "USDJPY",
-  "text": "Cheese back inside \u00b14 \u00b7 Mac +2, Cheese +2",
-  "kind": "score",
-  "ts": "2026-12-17T16:54:34Z"
- },
- {
-  "asset": "Board",
-  "text": "Tone is now Risk-off (reading \u22123)",
-  "kind": "tone",
-  "ts": "2026-12-18T00:29:17Z"
- },
- {
-  "asset": "Gold",
-  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u22126",
-  "kind": "state",
-  "ts": "2026-12-18T00:29:17Z"
- },
- {
   "asset": "Silver",
   "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
   "kind": "state",
@@ -358,5 +340,23 @@
   "text": "Now Aligned short \u00b7 Mac \u22122, Cheese \u22128",
   "kind": "state",
   "ts": "2026-12-22T22:51:42Z"
+ },
+ {
+  "asset": "WTI",
+  "text": "Cheese crossed \u22124 \u00b7 Mac +2, Cheese \u22124",
+  "kind": "score",
+  "ts": "2026-12-23T03:11:45Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Mac back inside \u00b14 \u00b7 Mac +3, Cheese +10",
+  "kind": "score",
+  "ts": "2026-12-23T03:11:45Z"
+ },
+ {
+  "asset": "JP225",
+  "text": "Cheese crossed \u22124 \u00b7 Mac +6, Cheese \u22124",
+  "kind": "score",
+  "ts": "2026-12-23T03:11:45Z"
  }
 ]
