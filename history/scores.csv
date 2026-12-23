@@ -4861,20 +4861,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-22,uk,UK100 (FTSE 100),5,10,Aligned,10802.3,live
 2026-12-22,usdjpy,USDJPY,8,8,Aligned,161.62,live
 2026-12-22,wti,WTI crude,2,-2,Conflict,84.52,live
-2026-12-23,audusd,AUDUSD,2,-6,Conflict,0.6504,live
-2026-12-23,brent,Brent crude,2,-2,Conflict,88.59,live
-2026-12-23,btc,Bitcoin,2,-6,Conflict,46942.4,live
-2026-12-23,de,DE40 (DAX),2,10,Aligned,26305.6,live
-2026-12-23,dow,US30 (Dow),6,0,Macro only,49943.5,live
-2026-12-23,eu,EU50 (Euro Stoxx 50),2,10,Aligned,6241.5,live
-2026-12-23,eurusd,EURUSD,-5,-8,Aligned,1.068,live
-2026-12-23,gbpusd,GBPUSD,-2,-8,Aligned,1.2751,live
-2026-12-23,gold,Gold,0,-6,Trend only,3618,live
-2026-12-23,jp,JP225 (Nikkei),6,-4,Conflict,60196.6,live
-2026-12-23,ndx,USTEC (Nasdaq 100),6,-2,Conflict,27722.1,live
-2026-12-23,rut,US2000 (Russell 2000),3,-4,Conflict,2675.59,live
-2026-12-23,silver,Silver,0,-6,Trend only,41.78,live
-2026-12-23,sp,US500 (S&P 500),6,0,Macro only,7348.31,live
-2026-12-23,uk,UK100 (FTSE 100),3,10,Aligned,10907.4,live
-2026-12-23,usdjpy,USDJPY,8,8,Aligned,161.66,live
-2026-12-23,wti,WTI crude,2,-4,Conflict,81.3,live
+2026-12-23,audusd,AUDUSD,3,-6,Conflict,0.6506,live
+2026-12-23,brent,Brent crude,3,-2,Conflict,88.3,live
+2026-12-23,btc,Bitcoin,5,-6,Conflict,47047,live
+2026-12-23,de,DE40 (DAX),6,10,Aligned,26305.6,live
+2026-12-23,dow,US30 (Dow),10,0,Macro only,50106.5,live
+2026-12-23,eu,EU50 (Euro Stoxx 50),6,10,Aligned,6241.5,live
+2026-12-23,eurusd,EURUSD,-2,-10,Aligned,1.0678,live
+2026-12-23,gbpusd,GBPUSD,-5,-8,Aligned,1.2757,live
+2026-12-23,gold,Gold,0,-6,Trend only,3641.4,live
+2026-12-23,jp,JP225 (Nikkei),10,-4,Conflict,60196.6,live
+2026-12-23,ndx,USTEC (Nasdaq 100),10,2,Aligned,27865,live
+2026-12-23,rut,US2000 (Russell 2000),7,-4,Conflict,2688.78,live
+2026-12-23,silver,Silver,2,-2,Conflict,42.29,live
+2026-12-23,sp,US500 (S&P 500),10,0,Macro only,7378.44,live
+2026-12-23,uk,UK100 (FTSE 100),7,10,Aligned,10907.4,live
+2026-12-23,usdjpy,USDJPY,5,8,Aligned,161.77,live
+2026-12-23,wti,WTI crude,3,-4,Conflict,81.18,live

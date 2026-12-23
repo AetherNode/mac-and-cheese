@@ -1,10 +1,10 @@
 [
  {
   "tag": "Equities",
-  "headline": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+  "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -12,14 +12,27 @@
   ]
  },
  {
-  "tag": "Trade",
-  "headline": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "tag": "Equities",
+  "headline": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
   "affects": [
-   "USD",
-   "US indices"
+   "US500",
+   "USTEC",
+   "US30"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+  "affects": [
+   "US500",
+   "USTEC",
+   "US30"
   ]
  },
  {
