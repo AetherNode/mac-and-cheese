@@ -1,5 +1,16 @@
 [
  {
+  "tag": "Commodities \u00b7 Metals",
+  "headline": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here\u2019s what could trigger it.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+  "affects": [
+   "Gold",
+   "Silver"
+  ]
+ },
+ {
   "tag": "Equities",
   "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
   "summary": "",
@@ -17,18 +28,6 @@
   "summary": "",
   "source": "MarketWatch",
   "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-  "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "Equities",
-  "headline": "Does the stock market close early tomorrow for Christmas Eve? What\u2019s open on Christmas Day?",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
