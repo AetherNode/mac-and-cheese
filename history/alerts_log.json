@@ -1,23 +1,5 @@
 [
  {
-  "asset": "Brent",
-  "text": "Now Cheese only, short \u00b7 Mac 0, Cheese \u22122",
-  "kind": "state",
-  "ts": "2026-12-18T17:53:37Z"
- },
- {
-  "asset": "US500",
-  "text": "Mac crossed +4 \u00b7 Mac +4, Cheese 0",
-  "kind": "score",
-  "ts": "2026-12-18T17:53:37Z"
- },
- {
-  "asset": "USTEC",
-  "text": "Mac crossed +4 \u00b7 Mac +4, Cheese \u22122",
-  "kind": "score",
-  "ts": "2026-12-18T17:53:37Z"
- },
- {
   "asset": "US30",
   "text": "Mac crossed +4 \u00b7 Mac +4, Cheese \u22122",
   "kind": "score",
@@ -358,5 +340,23 @@
   "text": "Mac crossed +4 \u00b7 Mac +5, Cheese \u22126",
   "kind": "score",
   "ts": "2026-12-23T22:43:22Z"
+ },
+ {
+  "asset": "Silver",
+  "text": "Cheese crossed \u22124 \u00b7 Mac +2, Cheese \u22126",
+  "kind": "score",
+  "ts": "2026-12-24T03:04:19Z"
+ },
+ {
+  "asset": "Brent",
+  "text": "Cheese crossed \u22124 \u00b7 Mac +3, Cheese \u22126",
+  "kind": "score",
+  "ts": "2026-12-24T03:04:19Z"
+ },
+ {
+  "asset": "AUDUSD",
+  "text": "Mac crossed +4 \u00b7 Mac +5, Cheese \u22126",
+  "kind": "score",
+  "ts": "2026-12-24T03:04:19Z"
  }
 ]
