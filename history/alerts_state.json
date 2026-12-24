@@ -19,12 +19,12 @@
   "brent": {
    "state": "Conflict",
    "mac": 3,
-   "cheese": -6
+   "cheese": -4
   },
   "sp": {
-   "state": "Mac only, long",
+   "state": "Aligned long",
    "mac": 10,
-   "cheese": 0
+   "cheese": 10
   },
   "ndx": {
    "state": "Aligned long",
@@ -39,7 +39,7 @@
   "rut": {
    "state": "Conflict",
    "mac": 7,
-   "cheese": -4
+   "cheese": -6
   },
   "uk": {
    "state": "Aligned long",

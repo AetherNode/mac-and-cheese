@@ -1,11 +1,5 @@
 [
  {
-  "asset": "UK100",
-  "text": "Now Aligned long \u00b7 Mac +2, Cheese +4",
-  "kind": "state",
-  "ts": "2026-12-18T17:53:37Z"
- },
- {
   "asset": "DE40",
   "text": "Now Cheese only, long \u00b7 Mac 0, Cheese +2",
   "kind": "state",
@@ -358,5 +352,11 @@
   "text": "Cheese back inside \u00b14 \u00b7 Mac +5, Cheese \u22122",
   "kind": "score",
   "ts": "2026-12-24T10:50:31Z"
+ },
+ {
+  "asset": "US500",
+  "text": "Now Aligned long \u00b7 Mac +10, Cheese +10",
+  "kind": "state",
+  "ts": "2026-12-24T17:36:49Z"
  }
 ]
