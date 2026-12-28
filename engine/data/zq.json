@@ -5,12 +5,12 @@
   "symbol": "ZQZ26.CBT"
  },
  "2027-01": {
-  "price": 95.83,
+  "price": 95.835,
   "date": "2026-12-28",
   "symbol": "ZQF27.CBT"
  },
  "2027-02": {
-  "price": 95.645,
+  "price": 95.65,
   "date": "2026-12-28",
   "symbol": "ZQG27.CBT"
  },
@@ -20,12 +20,12 @@
   "symbol": "ZQH27.CBT"
  },
  "2027-04": {
-  "price": 95.46,
+  "price": 95.465,
   "date": "2026-12-28",
   "symbol": "ZQJ27.CBT"
  },
  "2027-05": {
-  "price": 95.375,
+  "price": 95.38,
   "date": "2026-12-28",
   "symbol": "ZQK27.CBT"
  },
@@ -40,7 +40,7 @@
   "symbol": "ZQN27.CBT"
  },
  "2027-08": {
-  "price": 95.25,
+  "price": 95.245,
   "date": "2026-12-28",
   "symbol": "ZQQ27.CBT"
  }
