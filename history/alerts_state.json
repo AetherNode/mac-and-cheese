@@ -4,17 +4,17 @@
   "gold": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -6
+   "cheese": -8
   },
   "silver": {
    "state": "Conflict",
    "mac": 2,
-   "cheese": -4
+   "cheese": -6
   },
   "wti": {
    "state": "Conflict",
    "mac": 2,
-   "cheese": -6
+   "cheese": -10
   },
   "brent": {
    "state": "Conflict",
@@ -22,19 +22,19 @@
    "cheese": -6
   },
   "sp": {
-   "state": "Aligned long",
+   "state": "Conflict",
    "mac": 8,
-   "cheese": 8
+   "cheese": -2
   },
   "ndx": {
-   "state": "Mac only, long",
+   "state": "Conflict",
    "mac": 8,
-   "cheese": 0
+   "cheese": -2
   },
   "dow": {
-   "state": "Mac only, long",
+   "state": "Conflict",
    "mac": 8,
-   "cheese": 0
+   "cheese": -6
   },
   "rut": {
    "state": "Conflict",
@@ -44,7 +44,7 @@
   "uk": {
    "state": "Aligned long",
    "mac": 5,
-   "cheese": 10
+   "cheese": 8
   },
   "de": {
    "state": "Aligned long",
@@ -79,12 +79,12 @@
   "audusd": {
    "state": "Conflict",
    "mac": 3,
-   "cheese": -6
+   "cheese": -8
   },
   "btc": {
    "state": "Conflict",
    "mac": 3,
-   "cheese": -8
+   "cheese": -10
   }
  }
 }
