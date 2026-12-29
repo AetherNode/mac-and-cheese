@@ -9,7 +9,7 @@
   "silver": {
    "state": "Conflict",
    "mac": 2,
-   "cheese": -6
+   "cheese": -8
   },
   "wti": {
    "state": "Conflict",
@@ -24,7 +24,7 @@
   "sp": {
    "state": "Conflict",
    "mac": 8,
-   "cheese": -2
+   "cheese": -6
   },
   "ndx": {
    "state": "Conflict",
