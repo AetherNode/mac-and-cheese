@@ -1,17 +1,5 @@
 [
  {
-  "asset": "WTI",
-  "text": "Now Conflict \u00b7 Mac +2, Cheese \u22122",
-  "kind": "state",
-  "ts": "2026-12-22T17:53:57Z"
- },
- {
-  "asset": "Brent",
-  "text": "Now Mac only, long \u00b7 Mac +2, Cheese 0",
-  "kind": "state",
-  "ts": "2026-12-22T17:53:57Z"
- },
- {
   "asset": "US500",
   "text": "Now Mac only, long \u00b7 Mac +6, Cheese 0",
   "kind": "state",
@@ -358,5 +346,17 @@
   "text": "Cheese back inside \u00b14 \u00b7 Mac +3, Cheese \u22122",
   "kind": "score",
   "ts": "2026-12-29T00:08:10Z"
+ },
+ {
+  "asset": "JP225",
+  "text": "Cheese back inside \u00b14 \u00b7 Mac +8, Cheese \u22122",
+  "kind": "score",
+  "ts": "2026-12-29T07:35:26Z"
+ },
+ {
+  "asset": "Bitcoin",
+  "text": "Cheese crossed \u22124 \u00b7 Mac +3, Cheese \u22128",
+  "kind": "score",
+  "ts": "2026-12-29T07:35:26Z"
  }
 ]
