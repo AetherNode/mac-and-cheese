@@ -1,33 +1,22 @@
 [
  {
   "tag": "Equities",
-  "headline": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+  "headline": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
    "US30"
-  ]
- },
- {
-  "tag": "Growth",
-  "headline": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
-  "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-  "affects": [
-   "US indices",
-   "USD"
   ]
  },
  {
   "tag": "Equities",
-  "headline": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+  "headline": "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet.",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -35,14 +24,49 @@
   ]
  },
  {
-  "tag": "Commodities \u00b7 Oil",
-  "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+  "tag": "United States \u00b7 Fed",
+  "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
   "summary": "",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+  "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
   "affects": [
-   "WTI",
-   "Brent"
+   "US indices",
+   "USD",
+   "Gold"
+  ]
+ },
+ {
+  "tag": "United States \u00b7 Fed",
+  "headline": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "affects": [
+   "US indices",
+   "USD",
+   "Gold"
+  ]
+ },
+ {
+  "tag": "Rates",
+  "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+  "affects": [
+   "Yields",
+   "Gold",
+   "USD"
+  ]
+ },
+ {
+  "tag": "Currencies",
+  "headline": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+  "affects": [
+   "USD"
   ]
  }
 ]

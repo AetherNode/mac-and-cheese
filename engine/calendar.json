@@ -13,6 +13,13 @@
    "time": "3:30 PM"
   },
   {
+   "date": "2026-12-30",
+   "name": "Fed decision",
+   "region": "US",
+   "importance": "High",
+   "time": "7:00 PM"
+  },
+  {
    "date": "2026-12-31",
    "name": "Brent Feb futures expire",
    "region": "Oil",
