@@ -1,11 +1,5 @@
 [
  {
-  "asset": "UK100",
-  "text": "Mac crossed +4 \u00b7 Mac +5, Cheese +10",
-  "kind": "score",
-  "ts": "2026-12-22T17:53:57Z"
- },
- {
   "asset": "DE40",
   "text": "Now Aligned long \u00b7 Mac +2, Cheese +10",
   "kind": "state",
@@ -358,5 +352,11 @@
   "text": "Cheese crossed \u22124 \u00b7 Mac +8, Cheese \u22126",
   "kind": "score",
   "ts": "2026-12-29T22:20:43Z"
+ },
+ {
+  "asset": "UK100",
+  "text": "Mac back inside \u00b14 \u00b7 Mac +3, Cheese +8",
+  "kind": "score",
+  "ts": "2026-12-30T02:56:46Z"
  }
 ]

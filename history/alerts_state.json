@@ -4,7 +4,7 @@
   "gold": {
    "state": "Aligned short",
    "mac": -2,
-   "cheese": -8
+   "cheese": -6
   },
   "silver": {
    "state": "Conflict",
@@ -43,7 +43,7 @@
   },
   "uk": {
    "state": "Aligned long",
-   "mac": 5,
+   "mac": 3,
    "cheese": 8
   },
   "de": {

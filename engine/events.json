@@ -471,6 +471,11 @@
   {
    "date": "2027-12-17",
    "name": "Quarterly expiry"
+  },
+  {
+   "date": "2028-02-03",
+   "name": "Bank of England decision",
+   "time": "12:00 PM"
   }
  ],
  "euro": [
@@ -529,6 +534,11 @@
   {
    "date": "2027-12-17",
    "name": "Quarterly expiry"
+  },
+  {
+   "date": "2028-02-03",
+   "name": "ECB decision",
+   "time": "1:15 PM"
   }
  ]
 }
