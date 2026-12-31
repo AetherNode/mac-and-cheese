@@ -1,11 +1,6 @@
 {
  "oil": [
   {
-   "date": "2026-12-30",
-   "name": "EIA crude stocks",
-   "time": "3:30 PM"
-  },
-  {
    "date": "2026-12-31",
    "name": "Brent Feb futures expire"
   },
@@ -201,11 +196,6 @@
  ],
  "us_macro": [
   {
-   "date": "2026-12-30",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
-  {
    "date": "2027-01-08",
    "name": "US jobs report",
    "time": "1:30 PM"
@@ -287,11 +277,6 @@
   }
  ],
  "us": [
-  {
-   "date": "2026-12-30",
-   "name": "Fed decision",
-   "time": "7:00 PM"
-  },
   {
    "date": "2027-01-08",
    "name": "US jobs report",
