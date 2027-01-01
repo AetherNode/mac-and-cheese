@@ -5014,3 +5014,20 @@ date,key,name,mac,cheese,state,price,kind
 2026-12-31,uk,UK100 (FTSE 100),0,6,Trend only,10960.3,live
 2026-12-31,usdjpy,USDJPY,5,8,Aligned,162.93,live
 2026-12-31,wti,WTI crude,-3,-8,Aligned,80.98,live
+2027-01-01,audusd,AUDUSD,2,-8,Conflict,0.6478,live
+2027-01-01,brent,Brent crude,-3,-8,Aligned,90.26,live
+2027-01-01,btc,Bitcoin,0,-8,Trend only,47535.1,live
+2027-01-01,de,DE40 (DAX),0,10,Trend only,26585.1,live
+2027-01-01,dow,US30 (Dow),4,-8,Conflict,49520.8,live
+2027-01-01,eu,EU50 (Euro Stoxx 50),0,8,Trend only,6300.81,live
+2027-01-01,eurusd,EURUSD,-2,-10,Aligned,1.0544,live
+2027-01-01,gbpusd,GBPUSD,-5,-8,Aligned,1.2677,live
+2027-01-01,gold,Gold,-2,-6,Aligned,3588.9,live
+2027-01-01,jp,JP225 (Nikkei),4,-2,Conflict,61060.5,live
+2027-01-01,ndx,USTEC (Nasdaq 100),4,-8,Conflict,27264.4,live
+2027-01-01,rut,US2000 (Russell 2000),3,-10,Conflict,2621.44,live
+2027-01-01,silver,Silver,-2,-6,Aligned,42.54,live
+2027-01-01,sp,US500 (S&P 500),4,-8,Conflict,7265.61,live
+2027-01-01,uk,UK100 (FTSE 100),0,6,Trend only,10960.3,live
+2027-01-01,usdjpy,USDJPY,5,6,Aligned,162.55,live
+2027-01-01,wti,WTI crude,-3,-8,Aligned,80.64,live
