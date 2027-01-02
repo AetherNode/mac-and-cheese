@@ -1,10 +1,21 @@
 [
  {
-  "tag": "Equities",
-  "headline": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+  "tag": "Commodities \u00b7 Oil",
+  "headline": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
   "summary": "",
   "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+  "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "affects": [
+   "WTI",
+   "Brent"
+  ]
+ },
+ {
+  "tag": "Equities",
+  "headline": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+  "summary": "",
+  "source": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
   "affects": [
    "US500",
    "USTEC",
@@ -12,27 +23,14 @@
   ]
  },
  {
-  "tag": "Equities",
-  "headline": "How the stock market has been transformed heading into 2027",
+  "tag": "Trade",
+  "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
   "summary": "",
-  "source": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
   "affects": [
-   "US500",
-   "USTEC",
-   "US30"
-  ]
- },
- {
-  "tag": "United States \u00b7 Fed",
-  "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-  "summary": "",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-  "affects": [
-   "US indices",
    "USD",
-   "Gold"
+   "US indices"
   ]
  }
 ]
